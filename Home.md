@@ -22,3 +22,6 @@ XinaA15 is still currently in beta and is also in development. This would not ha
 
 # Will XinaA15 be free?
 XinaA15 is already released, and if you could tell, XinaA15 is completely free. We don't earn anything from developing this jailbreak, we don't put any "key systems" in our jailbreak, we don't ask people to "pay us on PayPal Family & Friends", we don't do any of that. XinaA15 is completely free and if you were told to pay for the jailbreak, report that user and get a refund. Pretty much every single jailbreak that has come out has always been free, and the same goes for XinaA15. No one will ever ask you to pay for a jailbreak, and if you did, always refund.
+
+***
+Learn how to install XinaA15 at the [Install Guide](https://github.com/NotDarkn/XinaA15/wiki/Installation)
