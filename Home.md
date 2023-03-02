@@ -7,5 +7,10 @@ Over the course of a few months of development, many beta testers, and one leake
 #### What is jailbreaking?
 "On Apple devices running iOS and iOS-based operating systems, jailbreaking is the use of a privilege escalation exploit to remove software restrictions imposed by the manufacturer. Jailbreaking lets you change feature limitations, customize the operating system, and personalize the look of your iOS device. Add custom icons, menu items, wallpapers, and screensavers. You're free to do whatever you want!"
 
+This definition was taken off of Google, however you can search it up for yourself and figure out what this is pretty easily.
+
 # Why would I want XinaA15?
 XinaA15 can allow you to modify your iOS device when you weren't normally supposed to. You'll be able to install tweaks that can allow you to remove app verifications, remove the 3-App Limit without MDC, change the home screen such as removing dock transparency, changing the notification bubbles, and more.
+
+# What are some of the downsides of XinaA15?
+XinaA15 is still currently in beta and is also in development. This would not have happened if a beta tester of ours leaked our IPA, which spread to the jailbreak community and we couldn't make it private anymore. When using XinaA15, you can encounter problems such as rebooting issues, incompatible tweaks, dependency errors, jailbreak app bugs because of XinaA15, and much more. XinaA15 is a rootless jailbreak so that also contributes to a lot of the problems for the jailbreak, but also because the jailbreak is in beta as stated prior.
