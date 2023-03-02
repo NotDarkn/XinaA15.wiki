@@ -9,7 +9,7 @@ _"On Apple devices running iOS and iOS-based operating systems, jailbreaking is 
 ##### Is jailbreaking legal?
 _"Yes, Jailbreaking is legal in the USA. U.S. Copyright Office approved exemptions to DMCA that allowed smartphone users to jailbreak their devices legally. " - Quora_
 
-# What does XinaA15 do?
+# What does or can XinaA15 do?
 XinaA15 can modify your iOS or iPadOS device to do things that it wasn't meant to do, for example:
 - Installing tweaks which remove app verifications, 3-app limits, changing animation speeds, and more.
 - Removing the home screen dock & folder transparency.
