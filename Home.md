@@ -1,6 +1,5 @@
 ![banner](https://user-images.githubusercontent.com/73033672/222476133-c336004f-8f7a-4125-8bff-b8baade820e6.png)
 
-
 # What is XinaA15?
 Over the course of a few months of development, many beta testers, and one leaker. XinaA15 is an iOS jailbreak that was released back on December 7th, 2022, and works with all A12+ devices that run iOS 15.0 up to 15.1.1. With XinaA15, you'll be able to access much more potential in your iOS device unlike anything before on iOS 15. XinaA15 supports installing tweaks on package managers like Sileo or Saily, it can allow you to SSH into your iPhone, you'll be able to use jailbroken apps like Filza, Apps Manager, etc, and so much more.
 
@@ -15,3 +14,6 @@ XinaA15 can allow you to modify your iOS device when you weren't normally suppos
 
 # What are some of the downsides of XinaA15?
 XinaA15 is still currently in beta and is also in development. This would not have happened if a beta tester of ours leaked our IPA, which spread to the jailbreak community and we couldn't make it private anymore. When using XinaA15, you can encounter problems such as rebooting issues, incompatible tweaks, dependency errors, jailbreak app bugs because of XinaA15, and much more. XinaA15 is a rootless jailbreak so that also contributes to a lot of the problems for the jailbreak, but also because the jailbreak is in beta as stated prior.
+
+# Will XinaA15 be free?
+XinaA15 is already released, and if you could tell, XinaA15 is completely free. We don't earn anything from developing this jailbreaking, we don't put any "key systems" in our jailbreak, we don't ask people to "pay us on PayPal Family & Friends", we don't do any of that. XinaA15 is completely free and if you were told to pay for the jailbreak, report that user and get a refund. Pretty much every single jailbreak that has come out has always been free, and the same goes for XinaA15. No one will ever ask you to pay for a jailbreak, and if you did, always refund.
