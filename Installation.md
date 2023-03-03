@@ -33,3 +33,21 @@ You can follow the guide on how to install TrollStore from here: <br>
        ‎  ‎  ‎  ‎  4. Tap [the Share icon](https://user-images.githubusercontent.com/73033672/222772411-e9015ebe-59bb-4382-976f-74a506f05dc2.PNG)<br>
        ‎  ‎  ‎  ‎  ‎5. Tap [TrollStore](https://user-images.githubusercontent.com/73033672/222771272-318d6b66-32d7-47c5-b803-a66342182903.PNG) <br>
        ‎  ‎  ‎  ‎  6. Tap [Install](https://user-images.githubusercontent.com/73033672/222771408-2a716cab-96ef-4de1-8462-6dc98d62b408.PNG) <br>
+
+- Go to your Home Screen and open XinaA15, then start the jailbreak. 
+
+  ‎  ‎1. Tap the `OpenJailbreak` button on the bottom. - [Picture](https://user-images.githubusercontent.com/73033672/222776992-cda62b9a-ebd0-4fce-9d6a-dc716d4b4be6.png) <br>
+     ‎ ‎‎2. Wait about 2 minutes for the jailbreak to finish. <br>
+    ‎‎ 3. A "jailbreak is about to be completed!" message, tap `OK` - [Picture](https://user-images.githubusercontent.com/73033672/222777507-271eba27-7cc7-4d56-afbe-4a4720d1dc73.png) <br>
+ ‎   ‎4. Your phone should now reboot or ldrestart. <br>
+
+- Re-open the XinaA15 app on your home screen.
+
+  ‎  ‎1. Look at the console and the jailbreak button. <br>
+     ‎ ‎‎2. Make sure the console says: [`Currently in jailbreak status...`](https://user-images.githubusercontent.com/73033672/222778350-fd08071e-26ef-4a39-be00-c3467e39cb25.PNG) <br>
+    ‎‎ 3. Make sure the button says: [`Re-jailbreak`](https://user-images.githubusercontent.com/73033672/222778467-1da92a03-fe21-4cac-a570-b98d9fe2a9fd.PNG) <br>
+‎ <br>
+       ‎  ‎  ‎  ‎  ‎- **If it doesn't state either of that:** <br>
+       ‎  ‎  ‎  ‎  ‎  ‎  ‎Repeat the jailbreak process again by tapping `OpenJailbreak`.
+
+# Installing Sileo
