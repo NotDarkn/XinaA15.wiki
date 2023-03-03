@@ -11,7 +11,7 @@ You can follow the guide on how to install TrollStore from here: <br>
 
 - Open TrollStore to start installing XinaA15.
   - **Method 1:** Opening the .ipa in TrollStore <br>
-       ‎  ‎  ‎  ‎  ‎1. Download the XinaA15 IPA.
+       ‎  ‎  ‎  ‎  ‎1. Download the XinaA15 IPA. <br>
        ‎  ‎  ‎  ‎  ‎2. Open TrollStore and [tap "+"](https://user-images.githubusercontent.com/73033672/222773079-325c3ccb-d80b-4f63-9937-9c8595c6eab0.JPEG) <br>
        ‎  ‎  ‎  ‎  ‎3. Tap ["Install IPA File"](https://user-images.githubusercontent.com/73033672/222773159-c8c319d6-83c3-4445-babe-cde5c43f944c.JPEG) <br>
        ‎  ‎  ‎  ‎  ‎4. Navigate to your Downloads <br>
