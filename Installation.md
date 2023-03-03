@@ -50,4 +50,4 @@ You can follow the guide on how to install TrollStore from here: <br>
        ‎  ‎  ‎  ‎  ‎- **If it doesn't state either of that:** <br>
        ‎  ‎  ‎  ‎  ‎  ‎  ‎Repeat the jailbreak process again by tapping `OpenJailbreak`.
 
-# Installing Sileo
+### Installing Sileo
