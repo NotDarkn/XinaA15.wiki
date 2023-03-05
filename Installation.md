@@ -59,4 +59,4 @@ You can follow the guide on how to install TrollStore from here: <br>
 3. Go to your Home Screen and open Sileo: Nightly. 
 
 ***
-### Congrats, you are now jailbroken. Learn how to fix XinaA15 issues at [Fixing Issues](https://github.com/NotDarkn/XinaA15/wiki/Fixing-Issues)
+### Learn how to update XinaA15 at the [Update Guide](https://github.com/NotDarkn/XinaA15/wiki/Updating)
