@@ -10,12 +10,11 @@ _"On Apple devices running iOS and iOS-based operating systems, jailbreaking is 
 _"Yes, Jailbreaking is legal in the USA. U.S. Copyright Office approved exemptions to DMCA that allowed smartphone users to jailbreak their devices legally. " - Quora_
 
 # What does or can XinaA15 do?
-XinaA15 can modify your iOS or iPadOS device to do things that it wasn't meant to do, for example:
-- Installing tweaks which remove app verifications, 3-app limits, changing animation speeds, and more.
-- Removing the home screen dock & folder transparency.
-- Customizing your home screen apps notification bubbles.
-- Adding themes to your iOS device, giving custom app icons, and more.
-- Changing your lock screen, the Control Center, etc. 
+XinaA15 can do many things just like any other jailbreak, that includes many of the following such as:
+- Installing tweaks that gives your phone features it normally couldn’t do.
+- Installing themes to make your device look much nicer than stock i(Pad)OS.
+- Using a Terminal to use commands on your device.
+- SSH’ing into your device so that you can use it through other devices.
 
 # What are some of the downsides of XinaA15?
 XinaA15 is still currently in beta and is also in development. This would not have happened if a beta tester of ours leaked our IPA, which spread to the jailbreak community and we couldn't make it private anymore. When using XinaA15, you can encounter problems such as rebooting issues, incompatible tweaks, dependency errors, jailbreak app bugs because of XinaA15, and much more. XinaA15 is a rootless jailbreak so that also contributes to a lot of the problems for the jailbreak, but also because the jailbreak is in beta as stated prior.
