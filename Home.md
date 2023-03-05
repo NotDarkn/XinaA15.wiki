@@ -15,6 +15,7 @@ XinaA15 can do many things just like any other jailbreak, that includes many of 
 - Installing themes to make your device look much nicer than stock i(Pad)OS.
 - Using a Terminal to use commands on your device.
 - SSH’ing into your device so that you can use it through other devices.
+- Using development libraries like theos, Frida, and more.
 
 # What are some of the downsides of XinaA15?
 XinaA15 is still currently in beta and is also in development. This would not have happened if a beta tester of ours leaked our IPA, which spread to the jailbreak community and we couldn't make it private anymore. When using XinaA15, you can encounter problems such as rebooting issues, incompatible tweaks, dependency errors, jailbreak app bugs because of XinaA15, and much more. XinaA15 is a rootless jailbreak so that also contributes to a lot of the problems for the jailbreak, but also because the jailbreak is in beta as stated prior.
