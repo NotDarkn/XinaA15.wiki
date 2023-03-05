@@ -54,7 +54,7 @@ You can follow the guide on how to install TrollStore from here: <br>
 1. Begin by downloading the latest version of Sileo: Xina from their GitHub: <br>
 [Sileo's GitHub for Downloads](https://github.com/Sileo/Sileo/releases)
 
-2. Start installing Sileo using TrollStore by using the three methods referenced prior.
+2. Start installing Sileo using TrollStore by using one of the three methods referenced prior.
 
 3. Go to your Home Screen and open Sileo: Nightly. 
 
