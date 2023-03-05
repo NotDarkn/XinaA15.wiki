@@ -1,7 +1,7 @@
 ![banner](https://user-images.githubusercontent.com/73033672/222476133-c336004f-8f7a-4125-8bff-b8baade820e6.png)
 
 # What is XinaA15?
-Over the course of a few months of development, many beta testers, and one leaker; XinaA15 is a iOS jailbreak released back on December 7th, 2022, and works with all A12+ devices that run iOS 15.0 up to 15.1.1. With XinaA15, you'll be able to access much more potential in your iOS device unlike anything before on iOS 15. XinaA15 supports installing tweaks on package managers like Sileo or Saily, it can allow you to SSH into your iPhone, you'll be able to use jailbroken apps like Filza, Apps Manager, etc, and so much more.
+Over the course of a few months of development, many beta testers, and one leaker; XinaA15 is a iOS jailbreak that released on December 7th, 2022, and works with all A12+ devices that run iOS 15.0 up to 15.1.1. With XinaA15, you'll be able to access much more potential in your iOS device unlike anything before on iOS 15. XinaA15 supports installing tweaks on package managers like Sileo or Saily, it can allow you to SSH into your iPhone, you'll be able to use jailbroken apps like Filza, Apps Manager, etc, and so much more.
 
 #### What is jailbreaking?
 _"On Apple devices running iOS and iOS-based operating systems, jailbreaking is the use of a privilege escalation exploit to remove software restrictions imposed by the manufacturer. Jailbreaking lets you change feature limitations, customize the operating system, and personalize the look of your iOS device. Add custom icons, menu items, wallpapers, and screensavers. You're free to do whatever you want!" - Google_
