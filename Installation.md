@@ -59,7 +59,7 @@ By default, a package manager such as a Cydia, Zebra, Installer 5, Sileo, Saily,
 1. Begin by downloading the latest version of Sileo: Xina from their GitHub: <br>
 [Sileo GitHub](https://github.com/Sileo/Sileo/releases)
 
-2. Install Sileo using TrollStore through the three methods mentioned prior.
+2. Install Sileo using TrollStore through one of the three methods mentioned prior.
 
 3. Go to your Home Screen and open Sileo: Nightly. 
 
@@ -68,7 +68,7 @@ By default, a package manager such as a Cydia, Zebra, Installer 5, Sileo, Saily,
 1. Begin by downloading the latest version of Saily from their GitHub: <br>
 [Saily GitHub](https://github.com/SailyTeam/Saily/releases)
 
-2. Install Saily using TrollStore through the three methods mentioned prior.
+2. Install Saily using TrollStore through one of the three methods mentioned prior.
 
 3. Go to your Home Screen and open Saily.
 
