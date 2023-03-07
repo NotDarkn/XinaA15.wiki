@@ -64,7 +64,7 @@ By default, a package manager such as a Cydia, Zebra, Installer 5, Sileo, Saily,
 3. Go to your Home Screen and open Sileo: Nightly. 
 
 ### Installing Saily 
-**Only use this as a last resort because using Saily is NOT RECOMMENDED.** This is because Saily can mess up your jailbreak installation due to issues such as allowing packages to install without their dependencies, installing _incorrect_ dependencies, and more.
+> **Only use this as a last resort because using Saily is NOT RECOMMENDED.** This is because Saily can mess up your jailbreak installation due to issues such as allowing packages to install without their dependencies, installing _incorrect_ dependencies, and more.
 1. Begin by downloading the latest version of Saily from their GitHub: <br>
 [Saily GitHub](https://github.com/SailyTeam/Saily/releases)
 
