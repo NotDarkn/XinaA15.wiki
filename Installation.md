@@ -50,13 +50,25 @@ You can follow the guide on how to install TrollStore from here: <br>
        ‎  ‎  ‎  ‎  ‎- **If it doesn't state either of that:** <br>
        ‎  ‎  ‎  ‎  ‎  ‎  ‎Repeat the jailbreak process again by tapping `OpenJailbreak`.
 
+# Installing a Package Manager
+By default, a package manager such as a Cydia, Zebra, Installer 5, Sileo, Saily, etc, are not installed by default on XinaA15. This was added then removed in older XinaA15 versions due to "issues".
+
 ### Installing Sileo
 1. Begin by downloading the latest version of Sileo: Xina from their GitHub: <br>
-[Sileo's GitHub for Downloads](https://github.com/Sileo/Sileo/releases)
+[Sileo GitHub](https://github.com/Sileo/Sileo/releases)
 
-2. Start installing Sileo using TrollStore by using one of the three methods referenced prior.
+2. Install Sileo using TrollStore through the three methods mentioned prior.
 
 3. Go to your Home Screen and open Sileo: Nightly. 
+
+### Installing Saily 
+**Only use this as a last resort because using Saily is NOT RECOMMENDED.** This is because Saily can mess up your jailbreak installation due to issues such as allowing packages to install without their dependencies, installing _incorrect_ dependencies, and more.
+1. Begin by downloading the latest version of Saily from their GitHub: <br>
+[Saily GitHub](https://github.com/SailyTeam/Saily/releases)
+
+2. Install Saily using TrollStore through the three methods mentioned prior.
+
+3. Go to your Home Screen and open Saily.
 
 ***
 ### Learn how to update XinaA15 at the [Update Guide](https://github.com/NotDarkn/XinaA15/wiki/Updating)
