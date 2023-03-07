@@ -18,7 +18,12 @@ XinaA15 can do many things just like any other jailbreak, that includes many of 
 - Using development libraries like theos, Frida, and more.
 
 # What are some of the downsides of XinaA15?
-XinaA15 is still currently in beta and is also in development. This would not have happened if a beta tester of ours leaked our IPA, which spread to the jailbreak community and we couldn't make it private anymore. When using XinaA15, you can encounter problems such as rebooting issues, incompatible tweaks, dependency errors, jailbreak app bugs because of XinaA15, and much more. XinaA15 is a rootless jailbreak so that also contributes to a lot of the problems for the jailbreak, but also because the jailbreak is in beta as stated prior.
+XinaA15 has many unfortunate downsides due to its unfortunate circumstances.
+- XinaA15 is a rootless jailbreak. This is mainly because of iOS 15+ and many people may see more iOS 15 jailbreaks which are rootless. 
+- Due to being rootless, many tweaks will not work. While iOS 14 (maybe 13) tweaks could work on Rootful jailbreaks, it may not work as likely with Rootless jailbreaks.
+- XinaA15 is a jailbreak which is both in public beta and in-development.
+- Due to being in beta & in-development, XinaA15 is not complete or fully stable. This would've not happened however one of our beta testers leaked our IPA, so now it's public.
+- There are many more downsides to XinaA15, which are also in the [Warnings](https://github.com/NotDarkn/XinaA15/wiki/Warnings) list.
 
 # Will XinaA15 be free?
 XinaA15 is already released, and if you could tell, XinaA15 is completely free. We don't earn anything from developing this jailbreak, we don't put any "key systems" in our jailbreak, we don't ask people to "pay us on PayPal Family & Friends", we don't do any of that. XinaA15 is completely free and if you were told to pay for the jailbreak, report that user and get a refund. Pretty much every single jailbreak that has come out has always been free, and the same goes for XinaA15. No one will ever ask you to pay for a jailbreak, and if you did, always refund.
