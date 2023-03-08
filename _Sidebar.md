@@ -1,6 +1,6 @@
 - [Home](https://github.com/NotDarkn/XinaA15/wiki/Home)
 - [Compatibility](https://github.com/NotDarkn/XinaA15/wiki/Compatibility)
-- [Warnings](https://github.com/NotDarkn/XinaA15/wiki/Warnings)
+- [Precautions](https://github.com/NotDarkn/XinaA15/wiki/Warnings)
 - [Installation](https://github.com/NotDarkn/XinaA15/wiki/Installation)
 - [Updating](https://github.com/NotDarkn/XinaA15/wiki/Updating)
 - [Uninstalling](https://github.com/NotDarkn/XinaA15/wiki/Uninstalling)
