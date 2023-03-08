@@ -4,4 +4,3 @@
 - [Installation](https://github.com/NotDarkn/XinaA15/wiki/Installation)
 - [Updating](https://github.com/NotDarkn/XinaA15/wiki/Updating)
 - [Uninstalling](https://github.com/NotDarkn/XinaA15/wiki/Uninstalling)
-- [Fixes](https://github.com/NotDarkn/XinaA15/wiki/Fixes)
