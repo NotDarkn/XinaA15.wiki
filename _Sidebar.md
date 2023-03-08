@@ -6,3 +6,6 @@
 - [Updating](https://github.com/NotDarkn/XinaA15/wiki/Updating)
 - [FAQ : Fixes](https://github.com/NotDarkn/XinaA15/wiki/Fixes)
 - [FAQ : General](https://github.com/NotDarkn/XinaA15/wiki/Questions)
+
+#### [Home](https://github.com/NotDarkn/XinaA15/wiki/Home)
+#### [Compatibility](https://github.com/NotDarkn/XinaA15/wiki/Compatibility)
