@@ -20,7 +20,7 @@ XinaA15 can do many things just like any other jailbreak, that includes many of 
 # What are some of the downsides of XinaA15?
 XinaA15 has many unfortunate downsides due to its unfortunate circumstances.
 - XinaA15 is a rootless jailbreak. This is mainly because of iOS 15 (and above), so you may see many more rootless jailbreaks in the future because of iOS 15.
-- Due to being rootless, many tweaks will not work. While iOS 14 (maybe 13) tweaks could work on Rootful jailbreaks, it may not work as likely with Rootless jailbreaks.
+- Due to being rootless, many tweaks will not work. While iOS 14 (maybe 13) tweaks could work on Rootful jailbreaks, it may not work _as likely_ with Rootless jailbreaks.
 - XinaA15 is a jailbreak which is both in public beta and in-development.
 - Due to being in beta & in-development, XinaA15 is not complete or fully stable. This would've not happened however one of our beta testers leaked our IPA, so now it's public.
 - There are many more downsides to XinaA15, which are also in the [Warnings](https://github.com/NotDarkn/XinaA15/wiki/Warnings) list.
