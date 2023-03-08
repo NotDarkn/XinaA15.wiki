@@ -18,11 +18,11 @@ XinaA15 can do many things just like any other jailbreak, that includes many of 
 - Using development libraries like theos, Frida, and more.
 
 # What are some of the downsides of XinaA15?
-XinaA15 has many unfortunate downsides due to its unfortunate circumstances.
-- XinaA15 is a rootless jailbreak. This is mainly because of iOS 15 (and above), so you may see many more rootless jailbreaks in the future because of iOS 15.
-- Due to being rootless, many tweaks will not work. While iOS 14 (maybe 13) tweaks could work on Rootful jailbreaks, it may not work _as likely_ with Rootless jailbreaks.
-- XinaA15 is a jailbreak which is both in public beta and in-development.
-- Due to being in beta & in-development, XinaA15 is not complete or fully stable. This would've not happened however one of our beta testers leaked our IPA, so now it's public.
+XinaA15 has many unfortunate downsides due to its unfortunate circumstances.\
+- XinaA15 is a rootless jailbreak which supports iOS 15. Due to this, it will not support as many iOS 14 (or lower) tweaks.
+- XinaA15 is in beta and is also still in development, so you may encounter some or many issues throughout your use of XinaA15.
+- XinaA15 does not include a package manager by default, and you will need to figure out or follow instructions on how to install one.
+- XinaA15 does not allow or recommend upgrading any of the packages from the Procursus repo after installing the jailbreak. This can cause issues.
 - There are many more downsides to XinaA15, which are also in the [Warnings](https://github.com/NotDarkn/XinaA15/wiki/Warnings) list.
 
 # Will XinaA15 be free?
