@@ -16,7 +16,7 @@ Upon clicking on any of the table of contents, look at the top of your screen to
 - [Why does XinaA15 get stuck when jailbreaking?](https://github.com/NotDarkn/XinaA15/wiki/Fixes/#why-does-xinaa15-get-stuck-when-jailbreaking)
 - [What do I do if I get "error 522" in Sileo?](https://github.com/NotDarkn/XinaA15/wiki/Fixes/#what-do-i-do-if-i-get-error-522-in-sileo)
 - [Why can't I log into my accounts in Sileo?](https://github.com/NotDarkn/XinaA15/wiki/Fixes/#why-cant-i-log-into-my-accounts-in-sileo)
-- [Using Sileo: Xina Beta 4 (or higher), why can't I get the Filza dependencies from the Procursus repo?](https://github.com/NotDarkn/XinaA15/wiki/Fixes/using-sileo-xina-beta-4-or-higher-why-cant-i-get-the-filza-dependencies-from-the-procursus-repo)
+- [Using Sileo: Xina Beta 4 (or higher), why can't I get the Filza dependencies from the Procursus repo?](https://github.com/NotDarkn/XinaA15/wiki/Fixes/#using-sileo-xina-beta-4-or-higher-why-cant-i-get-the-filza-dependencies-from-the-procursus-repo)
 - [TrollStore downgraded to 1.3.5, what do I do?](https://github.com/NotDarkn/XinaA15/wiki/Fixes/#trollstore-downgraded-to-135-what-do-i-do)
 - [Using XinaA15 1.1.5 (or higher), the 35 packages won't all update, what do I do?](https://github.com/NotDarkn/XinaA15/wiki/Fixes/#using-xinaa15-115-or-higher-the-35-packages-wont-all-update-what-do-i-do)
 - [When adding repos, errors: "Could not find release file", "Didn't find architecture" appear.](https://github.com/NotDarkn/XinaA15/wiki/Fixes/#when-adding-repos-errors-could-not-find-release-file-didnt-find-architecture-appear)
