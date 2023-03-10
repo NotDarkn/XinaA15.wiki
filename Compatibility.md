@@ -48,3 +48,5 @@ XinaA15 is a jailbreak that only works for a select amount of devices, and to ad
 - iPad Pro 12.9in 3rd Generation [**(A12X)**](https://en.wikipedia.org/wiki/Apple_A12X)
 - iPad Pro 12.9in 4th generation [**(A12Z)**](https://en.wikipedia.org/wiki/Apple_A12Z)
 - iPad Pro 12.9in 5th Generation [**(M1)**](https://en.wikipedia.org/wiki/Apple_M1)
+
+### Got a compatible device? Continue to the [List of Warnings](https://github.com/NotDarkn/XinaA15/wiki/Warnings)
