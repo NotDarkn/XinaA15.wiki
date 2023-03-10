@@ -1,2 +1,2 @@
-# Placeholder
-Placeholder: Questions
+# XinaA15 Quick Questions
+This is a page made to answer some quick questions about XinaA15. This includes answers such as if this is safe, if this is free, if this supports iOS 15, etc etc. It's just made to answer some small and quick questions that you might wanna see the answer for before using XinaA15.
