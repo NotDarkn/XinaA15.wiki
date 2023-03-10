@@ -6,12 +6,16 @@ Make sure that your device and version are compatible with XinaA15 as found in t
 
 ### List of Warnings
 - XinaA15 is a **rootless jailbreak.** <br> 
-Many tweaks will be unsupported unless they're updated to support rootless + iOS 15. Always make sure to check the [XinaA15 Tweak Compatibility List](https://docs.google.com/spreadsheets/d/1-VPAvqYYFdiRd2V8iXUNxz7gd9p4UcWsChNwuAU9zcI/htmlview) and the Tweak's depiction before installing it.
+Many tweaks will be unsupported unless they're updated to support rootless + iOS 15. Always check with tweak compatibility lists, other people, and the depiction of the tweak to confirm it works.
 
 - XinaA15 is in **public beta & development.** <br>
-Due to how XinaA15 is still in development & beta, the jailbreak is not fully stable and it should be always used with precaution. 
+Due to how XinaA15 is still in development & beta, the jailbreak is not fully stable and it should be always used with precaution.
 
-- XinaA15 is 
+- XinaA15 can **randomly reboot your device.** <br>
+This is hopefully to be fixed fully as updates keep rolling out, however as of `1.1.7.2`, random reboots can occur every now and then.
+
+- XinaA15 **installs tweaks at `/var/` instead of root (`/`).** <br>
+Since XinaA15 installs tweaks at a directory different than root, it can cause issues with tweaks that have not updated to support rootless yet.
 
 ### Encounterable Issues
 All of these issues are the worst case scenarios and possibly won't happen to most, however it can still occur.
@@ -36,3 +40,6 @@ When saving blobs you can downgrade your device back to a lower iOS version when
 
 - [**Do not install any dangerous tweaks.**](https://user-images.githubusercontent.com/73033672/211621673-bdaaec4b-9b8e-43e2-8d00-0c2fec1c962c.png) <br>
 If you download tweaks from unknown repos, piracy repos, or anywhere else that isn't trusted, you can endanger your phone.
+
+- [**Check the XinaA15 Tweak Compatibility List.**](https://docs.google.com/spreadsheets/d/1-VPAvqYYFdiRd2V8iXUNxz7gd9p4UcWsChNwuAU9zcI/htmlview) <br>
+XinaA15 is a rootless jailbreak so it's always best to check the Tweak Compatibility List to make sure what tweaks work with XinaA15 and what don't.
