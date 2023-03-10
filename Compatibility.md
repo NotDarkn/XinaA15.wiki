@@ -19,32 +19,32 @@ XinaA15 is a jailbreak that only works for a select amount of devices, and to ad
 
 ### Device Compatibility
 #### iPhones
-- iPhone XS (A12)
-- iPhone XR (A12)
-- iPhone 11 (A13)
-- iPhone 12 (A14)
-- iPhone 13 (A15)
+- iPhone XS [**(A12)**](https://en.wikipedia.org/wiki/Apple_A12)
+- iPhone XR [**(A12)**](https://en.wikipedia.org/wiki/Apple_A12)
+- iPhone 11 [**(A13)**](https://en.wikipedia.org/wiki/Apple_A13)
+- iPhone 12 [**(A14)**](https://en.wikipedia.org/wiki/Apple_A14)
+- iPhone 13 [**(A15)**](https://en.wikipedia.org/wiki/Apple_A15)
 
 #### iPads
-- iPad 8th Generation (A12)
-- iPad 9th Generation (A13)
-- iPad 10th Generation (A14)
+- iPad 8th Generation [**(A12)**](https://en.wikipedia.org/wiki/Apple_A12)
+- iPad 9th Generation [**(A13)**](https://en.wikipedia.org/wiki/Apple_A13)
+- iPad 10th Generation [**(A14)**](https://en.wikipedia.org/wiki/Apple_A14)
 
 #### iPad Minis
-- iPad Mini 5th Generation (A12)
-- iPad Mini 6th Generation (A15)
+- iPad Mini 5th Generation [**(A12)**](https://en.wikipedia.org/wiki/Apple_A12)
+- iPad Mini 6th Generation [**(A15)**](https://en.wikipedia.org/wiki/Apple_A15)
 
 #### iPad Airs
-- iPad Air 3rd Generation (A12)
-- iPad Air 4th Generation (A14)
-- iPad Air 5th Generation (M1)
+- iPad Air 3rd Generation [**(A12)**](https://en.wikipedia.org/wiki/Apple_A12)
+- iPad Air 4th Generation [**(A14)**](https://en.wikipedia.org/wiki/Apple_A14)
+- iPad Air 5th Generation [**(M1)**](https://en.wikipedia.org/wiki/Apple_M1)
 
 #### iPad Pros (11in)
-- iPad Pro 11in 1st Generation (A12X)
-- iPad Pro 11in 2nd Generation (A12Z)
-- iPad Pro 11in 3rd Generation (M1)
+- iPad Pro 11-inch 1st Generation [**(A12X)**](https://en.wikipedia.org/wiki/Apple_A12X)
+- iPad Pro 11-inch 2nd Generation [**(A12Z)**](https://en.wikipedia.org/wiki/Apple_A12Z)
+- iPad Pro 11-inch 3rd Generation [**(M1)**](https://en.wikipedia.org/wiki/Apple_M1)
 
 #### iPad Pros (12in)
-- iPad Pro 12.9in 3rd Generation (A12X)
-- iPad Pro 12.9in 4th generation (A12Z)
-- iPad Pro 12.9in 5th Generation (M1)
+- iPad Pro 12.9in 3rd Generation [**(A12X)**](https://en.wikipedia.org/wiki/Apple_A12X)
+- iPad Pro 12.9in 4th generation [**(A12Z)**](https://en.wikipedia.org/wiki/Apple_A12Z)
+- iPad Pro 12.9in 5th Generation [**(M1)**](https://en.wikipedia.org/wiki/Apple_M1)
