@@ -43,3 +43,7 @@ If you download tweaks from unknown repos, piracy repos, or anywhere else that i
 
 - [**Check the XinaA15 Tweak Compatibility List.**](https://docs.google.com/spreadsheets/d/1-VPAvqYYFdiRd2V8iXUNxz7gd9p4UcWsChNwuAU9zcI/htmlview) <br>
 XinaA15 is a rootless jailbreak so it's always best to check the Tweak Compatibility List to make sure what tweaks work with XinaA15 and what don't.
+
+***
+
+### Accepted the risks? Start reading the [Installation Guide](https://github.com/NotDarkn/XinaA15/wiki/Installation)
