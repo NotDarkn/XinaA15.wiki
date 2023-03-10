@@ -29,7 +29,7 @@ Unfortunately (and fortunately), **no.** The reason for this is because you'll b
 *** 
 
 ### Why doesn't XinaA15 support iOS 15.2 or over?
-As of `March 10, 2023,` XinaA15 does not support 15.2 or higher because of how the exploits that are used in XinaA15 are patched in versions like 15.2 or newer. Because of this, Xina520 would need to implement other exploits to support iOS 15.2 or higher.
+As of `March 10, 2023`, XinaA15 does not support 15.2 or higher because of how the exploits that are used in XinaA15 are patched in versions like 15.2 or newer. Because of this, Xina520 would need to implement other exploits to support iOS 15.2 or higher.
 
 *** 
 
@@ -43,7 +43,7 @@ As of version `1.1.7.x`, XinaA15 has gotten extremely more stable compared to lo
 
 *** 
 
-### Who is "jacksight" or "NotDarkn" and why do they make the XinaA15 GitHubs or downloads?
+### Who is "jacksight" or "NotDarkn" and why are they affiliated with XinaA15?
 - **jacksight** <br>
 jacksight is a person who knows Xina520 and has contact with them, they were given permission to make a public XinaA15 GitHub and also release the XinaA15 IPA's on the GitHub. They have been here since the start of XinaA15 and they still take care of the GitHub and downloads.
 
