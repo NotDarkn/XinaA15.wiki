@@ -29,6 +29,9 @@ If your device is stuck on the respring icon spinning forever, you are stuck in 
 - [**Corrupted Data**](https://support.apple.com/en-us/HT204184) <br>
 If you use the jailbreak incorrectly you can lose data such as: Photos, Documents, App Data, and much more.
 
+- [**Corrupted Jailbreak**](https://user-images.githubusercontent.com/73033672/222571264-2c262959-96a1-4c21-8373-83ba4b8d1104.png) <br>
+If you try stuff like: Installing bad tweaks, upgrading the 40+ packages, or anything else dangerous, it could break the jailbreak.
+
 ### Preventing Damage
 If you wish to reduce the amount of damage that encounters on your device, this list can help with that.
 - [**Backup your device.**](https://support.apple.com/en-us/HT203977) <br>
@@ -44,6 +47,8 @@ If you download tweaks from unknown repos, piracy repos, or anywhere else that i
 - [**Check the XinaA15 Tweak Compatibility List.**](https://docs.google.com/spreadsheets/d/1-VPAvqYYFdiRd2V8iXUNxz7gd9p4UcWsChNwuAU9zcI/htmlview) <br>
 XinaA15 is a rootless jailbreak so it's always best to check the Tweak Compatibility List to make sure what tweaks work with XinaA15 and what don't.
 
+- [**Do not update the 40+ packages in Sileo or Saily.**](https://user-images.githubusercontent.com/73033672/224748135-684c208d-7816-4aaf-9d2f-0af48e9f3273.png) <br>
+When using XinaA15, you must not update the 40+ packages when you add the Procursus repo. If you upgrade these, you will break the jailbreak.
 ***
 
 ### Accepted the risks? Start reading the [Installation Guide](https://github.com/NotDarkn/XinaA15/wiki/Installation)
