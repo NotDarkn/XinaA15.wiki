@@ -9,9 +9,9 @@ This is a page made to answer some quick questions about XinaA15. This includes 
 - [Why doesn't XinaA15 support iOS 15.2 or over?](https://github.com/NotDarkn/XinaA15/wiki/Questions#why-doesnt-xinaa15-support-ios-152-or-over)
 - [Why is TrollStore preferred over other sideloaders?](https://github.com/NotDarkn/XinaA15/wiki/Questions#why-is-trollstore-preferred-over-other-sideloaders)
 - [Why is XinaA15 so unstable?](https://github.com/NotDarkn/XinaA15/wiki/Questions#why-is-xinaa15-so-unstable)
-- [Who is "jacksight" or "NotDarkn" and why are they affiliated with XinaA15?](https://github.com/NotDarkn/XinaA15/wiki/Questions#who-is-jacksight-or-notdarkn-and-why-are-they-affiliated-with-xinaa15)
 - [How often does XinaA15 update?](https://github.com/NotDarkn/XinaA15/wiki/Questions#how-often-does-xinaa15-update)
 - [Does XinaA15 require a computer to jailbreak or boot?](https://github.com/NotDarkn/XinaA15/wiki/Questions#does-xinaa15-require-a-computer-to-jailbreak-or-boot)
+- [Who is "jacksight" or "NotDarkn" and why are they affiliated with XinaA15?](https://github.com/NotDarkn/XinaA15/wiki/Questions#who-is-jacksight-or-notdarkn-and-why-are-they-affiliated-with-xinaa15)
 
 *** 
 
