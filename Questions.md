@@ -19,7 +19,7 @@ XinaA15 only supports a few versions of iOS 15.x at the moment, which is 15.0 up
 *** 
 
 ### Is XinaA15 safe for end-users like me?
-The answer is quite subjective, depending on what you do with the jailbreak it could be completely safe and then completely dangerous. Just make sure to follow the precautions at the [Warnings Page](https://github.com/NotDarkn/XinaA15/wiki/Warnings].
+The answer is quite subjective, depending on what you do with the jailbreak it could be completely safe and then completely dangerous. Just make sure to follow the precautions at the [Warnings Page](https://github.com/NotDarkn/XinaA15/wiki/Warnings).
 
 *** 
 
@@ -39,7 +39,7 @@ TrollStore is more preferred than other sideloaders because it allows the XinaA1
 *** 
 
 ### Why is XinaA15 so unstable?
-As of version `1.1.7.x`, XinaA15 has gotten extremely more stable compared to lower versions such as `1.1.6.2` or `1.1.3.6.`. However that doesn't mean it's still fully stable. The reason it's unstable is because **it's still in-development and it's in public beta.** Everything isn't stable and won't be for quite a while.
+As of version `1.1.7.x`, XinaA15 has gotten extremely more stable compared to lower versions such as `1.1.6.2` or `1.1.3.6`. However that doesn't mean it's still fully stable. The reason it's unstable is because **it's still in-development and it's in public beta.** Everything isn't stable and won't be for quite a while.
 
 *** 
 
