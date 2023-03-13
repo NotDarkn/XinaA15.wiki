@@ -7,6 +7,7 @@ This is a page made to answer some quick questions about XinaA15. This includes 
 - [Is XinaA15 safe for end-users like me?](https://github.com/NotDarkn/XinaA15/wiki/Questions#is-xinaa15-safe-for-end-users-like-me)
 - [Will XinaA15 support A11 devices and lower?](https://github.com/NotDarkn/XinaA15/wiki/Questions#will-xinaa15-support-a11-devices-and-lower)
 - [Why doesn't XinaA15 support iOS 15.2 or over?](https://github.com/NotDarkn/XinaA15/wiki/Questions#why-doesnt-xinaa15-support-ios-152-or-over)
+- [What tweaks are compatible?](https://github.com/NotDarkn/XinaA15/wiki/Questions#what-tweaks-are-compatible-with-XinaA15)
 - [Why is TrollStore preferred over other sideloaders?](https://github.com/NotDarkn/XinaA15/wiki/Questions#why-is-trollstore-preferred-over-other-sideloaders)
 - [Why is XinaA15 so unstable?](https://github.com/NotDarkn/XinaA15/wiki/Questions#why-is-xinaa15-so-unstable)
 - [How often does XinaA15 update?](https://github.com/NotDarkn/XinaA15/wiki/Questions#how-often-does-xinaa15-update)
@@ -37,6 +38,11 @@ Unfortunately (and fortunately), **no.** The reason for this is because you'll b
 
 ### Why doesn't XinaA15 support iOS 15.2 or over?
 As of `March 10, 2023`, XinaA15 does not support 15.2 or higher because of how the exploits that are used in XinaA15 are patched in versions like 15.2 or newer. Because of this, Xina520 would need to implement other exploits to support iOS 15.2 or higher.
+
+***
+
+### What tweaks are compatible with XinaA15?
+There aren't many tweaks that are compatible with iOS 15 or rootless jailbreaks (like XinaA15), however there is a tweak compatibility list that is made by the Xina Community [here](https://docs.google.com/spreadsheets/u/0/d/1-VPAvqYYFdiRd2V8iXUNxz7gd9p4UcWsChNwuAU9zcI/htmlview).
 
 *** 
 
