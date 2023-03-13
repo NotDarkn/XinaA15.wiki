@@ -5,7 +5,6 @@ If the fixes do not work, ask for support in the [XinaA15 Support Server](https:
 
 # Table of Contents
 Upon clicking on any of the table of contents, look at the top of your screen to find the fix.
-- [What tweaks are compatible?](https://github.com/NotDarkn/XinaA15/wiki/Fixes#what-tweaks-are-compatible-with-XinaA15)
 - [Why are my tweaks not working or taking effect?](https://github.com/NotDarkn/XinaA15/wiki/Fixes#why-are-my-tweaks-not-working-or-taking-effect)
 - [What can I do if Sileo won't open?](https://github.com/NotDarkn/XinaA15//wiki/Fixes#what-can-i-do-if-Sileo-wont-open)
 - [What can I do if the jailbreak is broken?](https://github.com/NotDarkn/XinaA15/wiki/Fixes#what-can-i-do-if-the-jailbreak-is-broken)
@@ -30,12 +29,6 @@ Upon clicking on any of the table of contents, look at the top of your screen to
 - [After installing a tweak that worked on a previous version of XinaA15, it freezes my phone after using it!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#after-installing-a-tweak-that-worked-on-a-previous-version-of-xinaa15-it-freezes-my-phone-after-using-it)
 - [Tapping Rebuild Icon Cache in TrollStore deleted my jailbreak apps!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#tapping-rebuild-icon-cache-in-trollstore-deleted-my-jailbreak-apps)
 - [Installing XinaA15 v1.1.7.1 is all just gray and full of "Button"](https://github.com/NotDarkn/XinaA15/wiki/Fixes#installing-xinaa15-v1171-is-all-just-gray-and-full-of-button)
-
-***
-
-### What tweaks are compatible with XinaA15?
-There aren't many tweaks that are compatible with iOS 15 or rootless jailbreaks (like XinaA15), however there is a tweak compatibility list that is made by the Xina Community.
-- **Redirect to the** [XinaA15 Compatibility List - Google Sheets](https://docs.google.com/spreadsheets/u/0/d/1-VPAvqYYFdiRd2V8iXUNxz7gd9p4UcWsChNwuAU9zcI/htmlview)
 
 ***
 
