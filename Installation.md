@@ -72,5 +72,29 @@ By default, a package manager such as a Cydia, Zebra, Installer 5, Sileo, Saily,
 
 3. Go to your Home Screen and open Saily.
 
+# Installing Post-Install Tweaks
+When you install XinaA15 for the first time, there are a couple things that you must do to have a smoother experience. This includes stuff such as a new PreferenceLoader, RocketBootstrap, and more.
+
+### Installing a new PreferenceLoader
+1. Open your package manager, that could be Sileo, Saily, and etc.
+
+2. Go to your `Sources` tab and add: [`https://artikushg.github.io`](https://artikushg.github.io)
+
+3. Go to the repo, and install `PreferenceLoader`.
+
+4. Tap on "Queued: 1 Package" and tap "Confirm"
+
+5. Let it install, then respring your device through the XinaA15 app.
+
+### Installing a new RocketBootstrap
+1. Open your package manager, that could be Sileo, Saily, and etc.
+
+2. Go to your `Sources` tab and add: [`https://apt.xina.vip`](https://apt.xina.vip)
+
+3. Go to the repo, and install `RocketBootstrap`, this should be version `1.0.10~beta2`
+
+4. Tap on "Queued: 1 Package" and tap "Confirm"
+
+5. Let it install, then respring your device through the XinaA15 app.
 ***
 ### Learn how to update XinaA15 at the [Update Guide](https://github.com/NotDarkn/XinaA15/wiki/Updating)
