@@ -2,9 +2,16 @@
 This is a page made to answer some quick questions about XinaA15. This includes answers such as if this is safe, if this is free, if this supports iOS 15, etc etc. It's just made to answer some small and quick questions that you might wanna see the answer for before using XinaA15.
 
 ## Table of Contents
-- placeholder
-- placeholder
-- placeholder
+- [Is XinaA15 free?](https://github.com/NotDarkn/XinaA15/wiki/Questions#is-xinaa15-free)
+- [Does XinaA15 support iOS 15.x?](https://github.com/NotDarkn/XinaA15/wiki/Questions#does-xinaa15-support-ios-15x)
+- [Is XinaA15 safe for end-users like me?](https://github.com/NotDarkn/XinaA15/wiki/Questions#is-xinaa15-safe-for-end-users-like-me)
+- [Will XinaA15 support A11 devices and lower?](https://github.com/NotDarkn/XinaA15/wiki/Questions#will-xinaa15-support-a11-devices-and-lower)
+- [Why doesn't XinaA15 support iOS 15.2 or over?](https://github.com/NotDarkn/XinaA15/wiki/Questions#why-doesnt-xinaa15-support-ios-152-or-over)
+- [Why is TrollStore preferred over other sideloaders?](https://github.com/NotDarkn/XinaA15/wiki/Questions#why-is-trollstore-preferred-over-other-sideloaders)
+- [Why is XinaA15 so unstable?](https://github.com/NotDarkn/XinaA15/wiki/Questions#why-is-xinaa15-so-unstable)
+- [Who is "jacksight" or "NotDarkn" and why are they affiliated with XinaA15?](https://github.com/NotDarkn/XinaA15/wiki/Questions#who-is-jacksight-or-notdarkn-and-why-are-they-affiliated-with-xinaa15)
+- [How often does XinaA15 update?](https://github.com/NotDarkn/XinaA15/wiki/Questions#how-often-does-xinaa15-update)
+- [Does XinaA15 require a computer to jailbreak or boot?](https://github.com/NotDarkn/XinaA15/wiki/Questions#does-xinaa15-require-a-computer-to-jailbreak-or-boot)
 
 *** 
 
@@ -42,6 +49,16 @@ TrollStore is more preferred than other sideloaders because it allows the XinaA1
 As of version `1.1.7.x`, XinaA15 has gotten extremely more stable compared to lower versions such as `1.1.6.2` or `1.1.3.6`. However that doesn't mean it's still fully stable. The reason it's unstable is because **it's still in-development and it's in public beta.** Everything isn't stable and won't be for quite a while.
 
 *** 
+
+### How often does XinaA15 update?
+There isn't really a guaranteed answer for how often XinaA15 updates. It could update once every month, it could update once every week, or twice every 3 days, it really varies. You could take a look at the [GitHub Releases](https://github.com/jacksight/xina520_official_jailbreak/relases) and think of an answer yourself.
+
+***
+
+### Does XinaA15 require a computer to jailbreak or boot?
+No, it doesn't! XinaA15 is a [semi-untethered jailbreak](https://ios.cfw.guide/types-of-jailbreak/#semi-untethered-jailbreaks) which allows you to install the jailbreak app on a phone, and also jailbreak on that phone. Not only that, but you can boot perfectly fine if your phone ever turns off or reboots.
+
+***
 
 ### Who is "jacksight" or "NotDarkn" and why are they affiliated with XinaA15?
 - **jacksight** <br>
