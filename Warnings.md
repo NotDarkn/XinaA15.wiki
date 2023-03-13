@@ -30,7 +30,7 @@ If your device is stuck on the respring icon spinning forever, you are stuck in 
 If you use the jailbreak incorrectly you can lose data such as: Photos, Documents, App Data, and much more.
 
 - [**Corrupted Jailbreak**](https://user-images.githubusercontent.com/73033672/222571264-2c262959-96a1-4c21-8373-83ba4b8d1104.png) <br>
-If you try stuff like: Installing bad tweaks, upgrading the 40+ packages, or anything else dangerous, it could break the jailbreak.
+Installing bad tweaks, upgrading the 40+ packages, or anything else dangerous, it could break the jailbreak.
 
 ### Preventing Damage
 If you wish to reduce the amount of damage that encounters on your device, this list can help with that.
