@@ -30,7 +30,7 @@ This is the updating guide for XinaA15. This will teach you how to update XinaA1
 This is the list of Fixes for XinaA15. You can fix any issues you have with this Wiki page, you can't fix all of them but you can fix any common issues.
 
 ***
-### [**FAQ:** General](https://github.com/NotDarkn/XinaA15/wiki/General)
+### [**FAQ:** General](https://github.com/NotDarkn/XinaA15/wiki/Questions)
 This is a list of questions that are quickly answered. If you want to know an answer about a quick question, you can go here.
 
 ***
