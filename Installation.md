@@ -36,9 +36,9 @@ You can follow the guide on how to install TrollStore from here: <br>
 
 - Go to your Home Screen and open XinaA15, then start the jailbreak. 
 
-  ‎  ‎1. Tap the `OpenJailbreak` button on the bottom. - [Picture](https://user-images.githubusercontent.com/73033672/222776992-cda62b9a-ebd0-4fce-9d6a-dc716d4b4be6.png) <br>
+  ‎  ‎1. Tap the [`OpenJailbreak`](https://user-images.githubusercontent.com/73033672/222776992-cda62b9a-ebd0-4fce-9d6a-dc716d4b4be6.png) button on the bottom. <br>
   ‎  ‎2. Wait about 2 minutes for the jailbreak to finish. <br>
-  ‎  ‎3. A "jailbreak is about to be completed!" message, tap `OK` - [Picture](https://user-images.githubusercontent.com/73033672/222777507-271eba27-7cc7-4d56-afbe-4a4720d1dc73.png) <br>
+  ‎  ‎3. A "jailbreak is about to be completed!" message, tap [`OK`](https://user-images.githubusercontent.com/73033672/222777507-271eba27-7cc7-4d56-afbe-4a4720d1dc73.png) <br>
   ‎  ‎‎4. Your phone should now reboot or ldrestart. <br>
 
 - Re-open the XinaA15 app on your home screen.
