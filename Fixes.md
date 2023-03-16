@@ -53,8 +53,9 @@ This is either a case of an incompatible tweak or you haven't respringed your de
 ***
 
 ### Why does XinaA15 keep respringing randomly?
-- **Try uninstalling any tweaks that you've recently installed**, or tweaks that are used 24/7.
-- **Try fixing the dylib**: Open XinaA15 → Enable "Fix Dylib" (it'll be blue) → Tap `OpenJailbreak` → Wait till it says "Done." → Tap `Ldrestart`
+- **Uninstall recently installed tweaks:** <br>1. Open Sileo (or Saily)<br>2. Go to Packages<br>3. Delete any recently installed tweaks.
+
+- **Try fixing the dylib**: <br>1. Open the XinaA15 app<br>2. Go into Settings and tap `Fixdylib`<br>3. Wait for a message to say `Tips: Repair of dylib completed!`
 
 ***
 
