@@ -77,16 +77,19 @@ You are in safe mode. This happens when you have bad tweaks, or (sometimes) you'
 
 ### Why does XinaA15 break rotation on my device?
 Main cause(s) of this could be because: You used Ldrestart, XinaA15 automatically did a Ldrestart, or you need to update XinaA15.
-- **Update XinaA15:** Foloow the update guide from [here](https://github.com/NotDarkn/XinaA15/blob/main/-UPDATE.md)
-- **Try rebooting:** Restart your phone → Open XinaA15 → Tap `OpenJailbreak` to re-jailbreak.
-- **If it's still broken, check the guide here**: [Issue #16](https://github.com/jacksight/xina520_official_jailbreak/issues/16)
+- **Update XinaA15:** <br>Follow the update guide from [here](https://github.com/NotDarkn/XinaA15/wiki/Updating)
+
+- **Reboot your device:** <br>1. Restart your device<br>2. Open the XinaA15 app<br>3. Tap `OpenJailbreak` to re-jailbreak.
+
+- **If it's still broken:** <br>Check the issue [here](https://github.com/jacksight/xina520_official_jailbreak/issues/16).
 
 ***
 
 ### Why does XinaA15 get stuck when jailbreaking?
 Unsure for what the reason for this is, however the fix is quite simple.
-- **Try rebooting:** Reboot your phone → Open XinaA15 → Try jailbreaking again
-- **Try reopening:** Fully close XinaA15 in the app switcher → Reopen XinaA15 → Try jailbreaking again
+- **Try rebooting:** <br>1. Reboot your device<br>2. Open the XinaA15 app<br> 3. Try jailbreaking again
+
+- **Try reopening:** <br>1. Fully close XinaA15 in the app switcher<br>2. Reopen the XinaA15 app<br>3. Try jailbreaking again
 
 ***
 
