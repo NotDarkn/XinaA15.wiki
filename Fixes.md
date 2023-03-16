@@ -34,19 +34,21 @@ Upon clicking on any of the table of contents, look at the top of your screen to
 
 ### Why are my tweaks not working or taking effect?
 This is either a case of an incompatible tweak or you haven't respringed your device yet.
-- **Respring**: Open XinaA15 → Tap "Respring"
-- **Incompatible**: Open Sileo (or Saily) → Check the tweak's depiction/changelogs → Make sure it supports iOS 15 & XinaA15 
+- **Respring your device**: <br>1. Open the XinaA15 app<br>2. Tap `Respring`
+
+- **Incompatible Tweak**: <br>1. Open Sileo (or Saily)<br>2. Check the tweak's depiction/changelogs, make sure it supports iOS 15 & XinaA15. 
 
 ***
 
 ### What can I do if Sileo won't open?
-- **Try rejailbreaking the device**: Reboot → Open XinaA15 → Tap `OpenJailbreak`
-- **Try reinstalling Sileo**: Download Sileo x Xina from [here](https://github.com/Sileo/Sileo/releases)
+- **Try rejailbreaking the device**: <br>1. Reboot your device<br>2. Open the XinaA15 app.<br>3. Tap `OpenJailbreak`
+
+- **Try reinstalling Sileo**: <br>1. Download Sileo: Xina from [here](https://github.com/Sileo/Sileo/releases)<br>2. Uninstall the old Sileo from TrollStore<br>3. Install the new Sileo: Xina IPA in TrollStore<br>4. Launch Sileo from your Home Screen.
 
 ***
 
 ### What can I do if the jailbreak is broken?
-- **Try reinstalling the jailbreak environment**: Reboot → Open XinaA15 → Go into Settings and enable `Reinstall the jailbreak environment` → Tap `OpenJailbreak`
+- **Try reinstalling the jailbreak environment**: <br>1. Reboot your device.<br>2. Open the XinaA15 app<br>3. Go into Settings and enable `Reinstall the jailbreak environment`<br>4. Tap `OpenJailbreak`
 
 ***
 
@@ -179,7 +181,7 @@ This doesn't actually delete your apps, however it does make them disappear for 
 ### Installing XinaA15 v1.1.7.1 is all just [gray and full of "Button"](https://user-images.githubusercontent.com/73033672/222571264-2c262959-96a1-4c21-8373-83ba4b8d1104.png)
 This is because the unicode bugged out when trying to read Chinese file names. 
 - **Reinstall the XinaA15 App:** Open TrollStore → Tap XinaA15 → Tap "Uninstall App" and "Uninstall" → Re-download the XinaA15 IPA → Re-install XinaA15.
-- **Rename The Files back to Normal:** 
+- **Rename The Files back to Normal:**
 1. Download & Install Filza File Manager (TrollStore or Tweak Version)
 2. Navigate to `/var/containers/Bundle/Application/XinaA15/XinaA12.app/Base.Iproj` 
 3. Rename the files back using the list below and this [Reference Picture](https://user-images.githubusercontent.com/73033672/222572362-d28accb9-c2b5-4861-bec3-cb612917c1bb.jpeg)
