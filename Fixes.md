@@ -61,14 +61,17 @@ This is either a case of an incompatible tweak or you haven't respringed your de
 
 ### Why does XinaA15 keep rebooting randomly?
 This does not have a guaranteed fix as XinaA15 isn't the most stable jailbreak, however you can still try the fixes below.
-- **Update** to XinaA15 `1.1.6.2` or later.
-- **Remove recently installed tweaks:** Open Sileo (or Saily) → Go to the "installed" section → Uninstall any tweaks you just or recently installed.
+- **Update XinaA15**: <br>Learn how to update [here](https://github.com/NotDarkn/XinaA15/wiki/Updating).
+
+- **Uninstall recently installed tweaks:** <br>1. Open Sileo (or Saily)<br>2. Go to Packages<br>3. Delete any recently installed tweaks.
 
 ***
 
 ### Why does XinaA15 respring & show colored Chinese text at the top?
-- **You are currently in safe mode:** Tap the text to respring back to normal mode.
-- **If it goes back to safe mode**: Open Sileo → Uninstall any tweaks you've recently installed.
+You are in safe mode. This happens when you have bad tweaks, or (sometimes) you're installing too many things at once.
+- **Exit Safe Mode:** <br>1. Look at the top of your screen<br>2. Tap the text at the top to respring out of safe mode.
+
+- **If you re-enter Safe Mode**: <br>1. Open Sileo<br>2. Uninstall any tweaks you've recently installed.
 
 ***
 
