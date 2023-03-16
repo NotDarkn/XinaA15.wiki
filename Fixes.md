@@ -94,49 +94,53 @@ Unsure for what the reason for this is, however the fix is quite simple.
 ***
 
 ### What do I do if I get "error 522" in Sileo?
-- **Clear Sileo's cache**: Open Sileo → Settings → Tap Cache Size → Press `OK` to Clear
-- **Try resetting your device's settings**: Open Settings → General → Transfer or Reset iPhone → Reset All Settings
+- **Clear Sileo's Cache**: <br>1. Open Sileo<br>2. Go to Sileo Setting<br>3. Scroll down and tap `Cache Size`<br>4. Press `OK` to Clear
+
+- **Try resetting your device's settings**: <br>1. Open Settings<br>2. Go to "General"<br>3. Go to "Transfer or Reset iPhone"<br>3. Tap "Reset All Settings"
 
 ***
 
 ### Why can't I log into my accounts in Sileo?
-- **Install Sileo: Nightly** from [Amy's Repo](https://repo.anamy.gay)
-- **Install Sileo: Xina Beta** from [here](https://github.com/Sileo/Sileo/releases)
+- **Install Sileo: Nightly:** <br>1. Open a package manager.<br>2. Add [Amy's Repo](https://repo.anamy.gay)<br>3. Install "Sileo (Nightly Channel)"<br>4. Check your Home Screen.
+
+- **Install Sileo: Xina Beta** <br>1. Download from [here](https://github.com/Sileo/Sileo/releases)<br>2. Install the IPA through TrollStore<br>3. Check your Home Screen.
 
 ***
 
 ### Using Sileo: Xina Beta 4 (or higher), why can't I get the Filza dependencies from the Procursus repo?
 In the new versions of Sileo: Xina, they disabled installing or removing packages from the Proscurus repo, and they have removed the Proscurus repo.
-- **Please install the Filza File Manager IPA from here:** [TIGI Software Website](https://www.tigisoftware.com/default/?p=439)
+- **Install the Filza: File Manager IPA:** <br>1. Go to the [TIGI Software Website](https://www.tigisoftware.com/default/?p=439)<br>2. Scroll down and download the TrollStore IPA.<br>3. Install the IPA through TrollStore.<br>4. Check your Home Screen.
 
 ***
 
 ### TrollStore downgraded to 1.3.5, what do I do?
-- **Update TrollStore through the app:** Open TrollStore → Tap "Update TrollStore to x.x.x"
-- **Update TrollStore through the .tar** files [here](https://github.com/opa334/TrollStore/releases)
+- **Update TrollStore through the app:** <br>1. Open TrollStore<br>2. Go into Settings<br>3. Tap "Update TrollStore to x.x.x"
+
+- **Update TrollStore through the .tar** <br>1. Download the .tar from [here](https://github.com/opa334/TrollStore/releases)<br>2. Open the .tar with TrollStore<br>3. Let it automatically update for you.
 
 ***
 
 ### Using XinaA15 1.1.5 (or higher), the 35 packages won't all update, what do I do?
 Don't update any of those packages when using version `1.1.5` or higher, this will break the jailbreak.
-- **If you upgraded some of them already**: Reboot → Open XinaA15 → Go into Settings and enable `Reinstall the jailbreak environment` → Tap `OpenJailbreak` 
+- **Already upgraded:** <br> 1. Reboot your device.<br>2. Open the XinaA15 app.<br> 3. Go into Settings and enable `Reinstall the jailbreak environment`<br>4. Tap `OpenJailbreak` 
 
 ***
 
 ### When adding repos, errors: "Could not find release file", "Didn't find architecture" appear.
-- **Use a different repo**/use the .deb of the tweak
-- **Wait for the repo to update** and support rootless targets.
+- **Use a different repo.** <br>
+- **Wait for the repo to support Rootless targets.**
 
 ***
 
 ### When installing tweaks, I get the error "depends firmware"
-- **Update XinaA15 to version**: `1.1.4` or higher.
-- **Update Sileo** to the Nightly version or the Xina Beta.
+- **Update XinaA15 to version** `1.1.4` or higher: <br>Follow the update guide [here](https://github.com/NotDarkn/XinaA15/wiki/Updating).
+
+- **Update Sileo: Xina** <br>1. Download from [here](https://github.com/Sileo/Sileo/releases)<br>2. Install the IPA through TrollStore<br>3. Check your Home Screen.
 
 ***
 
 ### When installing RocketBootstrap from `apt.xina.vip`, I get `Failed with status 404`
-- **Install the `RocketBootstrap.deb` from Xina's GitHub:** [Zhuxinlang GitHub: RocketBootstrap](https://github.com/zhuxinlang/zhuxinlang.github.io/blob/main/debs/com.rpetrich.rocketbootstrap_1.0.10~beta2_iphoneos-arm.deb)
+- **Install the `RocketBootstrap.deb`:** <br> 1. Download RocketBootstrap [here](https://github.com/zhuxinlang/zhuxinlang.github.io/blob/main/debs/com.rpetrich.rocketbootstrap_1.0.10~beta2_iphoneos-arm.deb)<br>2. Open the .deb in Sileo<br>3. Install RocketBootstrap<br>4. Respring your device through the XinaA15 app or anything else.
 
 ***
 
