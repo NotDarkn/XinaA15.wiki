@@ -50,7 +50,7 @@ You can follow the guide on how to install TrollStore from here: <br>
        ‎  ‎  ‎  ‎  ‎- **If it doesn't state either of that:** <br>
        ‎  ‎  ‎  ‎  ‎  ‎  ‎Repeat the jailbreak process again by tapping `OpenJailbreak`. <br>
 
-  ‎  ‎4. If the console & button both imply that you're jailbroken, you may continue to [Installing a Package Manager](https://github.com/NotDarkn/XinaA15/wiki/Installation/#installing-a-package-manager)
+  ‎  ‎4. If the console & button both imply that you're jailbroken, you may continue to [Installing a Package Manager](https://github.com/NotDarkn/XinaA15/wiki/Installation#installing-a-package-manager)
 
 # Installing a Package Manager
 By default, a package manager such as a Cydia, Zebra, Installer 5, Sileo, Saily, etc, are not installed by default on XinaA15. This was added then removed in older XinaA15 versions due to "issues".
