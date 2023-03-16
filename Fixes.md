@@ -145,53 +145,58 @@ Don't update any of those packages when using version `1.1.5` or higher, this wi
 ***
 
 ### Why doesn't Sileo automatically respring or reboot the device?
-- **Install Sileo: Nightly through the repo here:** [Amy's Repo](https://repo.anamy.gay/)
-- **Install the Sileo: Nightly .deb through Filza from here:** [Sileo: Xina Beta](https://github.com/Sileo/Sileo/releases)
+- **Install Sileo: Nightly by a repo:** <br>1. Open your Package Manager<br>2. Go to Sources and add [Amy's Repo](https://repo.anamy.gay/)<br>3. Go into the Repo and install "Sileo (Nightly Channel)"<br>4. Check your Home Screen.
+
+- **Install the Sileo: Nightly by a .deb:** <br>1. Go to the [Sileo: Xina GitHub](https://github.com/Sileo/Sileo/releases)<br>2. Download the `org.coolstar.sileonightly.deb` in the releases<br>3. Open the .deb in Filza or a package manager<br>4. Install Sileo: Nightly and check your home screen.
 
 ***
 
 ### When installing XinaA15 through TrollStore, the error ["Install Error 173"](https://user-images.githubusercontent.com/73033672/216380882-1e6dc245-65f1-42ed-b1e1-18a55e624aa9.png) pops up.
 You are currently missing Idid on TrollStore, this can be simply installed however.
-- **Install TrollStore `1.5.0`** or later from [here](https://github.com/opa334/TrollStore/releases)
-- **Install Idid through TrollStore:** Open TrollStore → Tap Settings → Tap "Install Idid"
+- **Install TrollStore `1.5.0` or later:** <br>1. Download the latest TrollStore.tar from [here](https://github.com/opa334/TrollStore/releases)<br>2. Open the .tar with TrollStore<br>3. Let it automatically update for you.
+
+- **Install Idid through TrollStore:** <br>1. Open TrollStore<br>2. Tap Settings<br>3. Tap "Install Idid"<br>4. Idid should automatically install.
 
 ***
 
 ### Installing a tweak on Sileo I get the error ["An unknown error occured... Problem with /var/.../lists/unclutter.anamy.gay"](https://user-images.githubusercontent.com/73033672/216381984-1b05b9cc-4da6-40c8-b402-623b82360457.jpg)
 When you have the `unclutter.anamy.gay` repo, have something installed from it, and refresh it with no internet, installing anything will break. You can fix this by:
-- **Remove the repo or/and re-add it:** Go to Sources → Tap `Edit` → Remove the **RepoUnclutter** Repo → Try installing your tweak again.
+- **Remove the repo or/and re-add it:** <br>1. Open your Package Manager.<br>2. Go to Sources<br>3.  Tap `Edit` <br>4. Remove the **RepoUnclutter** Repo<br>5. Try installing your tweak again.
 
 ***
 
 ### Turning off my phone after rejailbreaking makes my phone go black!
 For some odd rare cases, if you rejailbreak your phone with XinaA15 and then go to turn off your phone right after, the screen goes black. Follow the fix below.
-- **Force reboot your phone:** [Redirect to Apple's Guide](https://support.apple.com/guide/iphone/force-restart-iphone-iph8903c3ee6) → Open the XinaA15 app → Tap `OpenJailbreak` to rejailbreak.
+- **Force reboot your phone:** <br>1. Go to [Apple's Guide](https://support.apple.com/guide/iphone/force-restart-iphone-iph8903c3ee6) <br>2. Open the XinaA15 app<br>3. Tap `OpenJailbreak` to rejailbreak.
 
 ***
 
 ### The latest XinaA15 app states that ["your jailbreak environment is lower than the latest version"](https://user-images.githubusercontent.com/73033672/221590481-c5a0cf9a-6123-498c-b69c-35c8910e6528.PNG)
 This happens when you're updating from versions lower than 1.1.7/latest, and because of that it'll state that you need to reinstall the environment.
-- **Enable `Reinstall the jailbreak environment` and re-jailbreak**: Open XinaA15 → Tap the Gear icon (Settings) → Toggle `Reinstall the jailbreak environment` → Exit back to the main page → Tap "OpenJailbreak" or "Re-Jailbreak"
+- **Enable `Reinstall the jailbreak environment` and re-jailbreak**: <br>1. Open the XinaA15 app<br>2. Tap the Gear icon (Settings)<br>3. Toggle `Reinstall the jailbreak environment`<br>4. Exit back to the main page<br>4. Tap "OpenJailbreak" or "Re-Jailbreak"
 
 ***
 
 ### After installing a tweak that worked on a previous version of XinaA15, it freezes my phone after using it!
 This is a rare occurence that can happen with tweaks like BigSurCenter and CCSupport.
-- **Enable Safe Mode and Uninstall Your Tweak**: Reboot → Open XinaA15 → Tap `OpenJailbreak` → Tap `Cancel` to enter Safe Mode → Uninstall your tweak → Tap `ldrestart` in the XinaA15 app to exit out of safe mode.
-- **Reinstall the jailbreak environment**: Reboot → Open XinaA15 → Tap the gear icon (Settings) and enable `Reinstall the jailbreak environment` → Tap `OpenJailbreak` → Tap `OK` after it finished.
+- **Enable Safe Mode and Uninstall Your Tweak**: <br>1. Reboot your device<br>2. Open the XinaA15 app<br>3. Tap `OpenJailbreak`<br>4. Tap `Cancel` to enter Safe Mode<br>5. Uninstall your tweak in a package mananger<br>6. Tap `ldrestart` in the XinaA15 app to exit out of safe mode.
+
+- **Reinstall the jailbreak environment**: <br>1. Reboot your device <br>2. Open the XinaA15 app<br>3. Tap the gear icon (Settings)<br> 4. Enable `Reinstall the jailbreak environment`<br>5. Tap `OpenJailbreak`<br>6. Tap `OK` after it finished.
 
 ***
 
 ### Tapping `Rebuild Icon Cache` in TrollStore deleted my jailbreak apps!
 This doesn't actually delete your apps, however it does make them disappear for a short period of time.
-- **Rebuild Icons in Saily**: Install & Open Saily → Tap the gear icon (Settings) → Scroll down and tap the arrow for `Rebuild Icons`
-- **Reinstall the Apps**: Open your package manager of choice → Find the missing apps → Reinstall the apps
+- **Rebuild Icons in Saily**: <br>1. Install & Open Saily<br>2. Tap the gear icon (Settings)<br>3. Scroll down and tap the arrow for `Rebuild Icons`
+
+- **Reinstall the Apps**: <br>1. Open your package manager<br>2. Find the missing apps<br>3. Reinstall the apps
 
 ***
 
 ### Installing XinaA15 v1.1.7.1 is all just [gray and full of "Button"](https://user-images.githubusercontent.com/73033672/222571264-2c262959-96a1-4c21-8373-83ba4b8d1104.png)
 This is because the unicode bugged out when trying to read Chinese file names. 
-- **Reinstall the XinaA15 App:** Open TrollStore → Tap XinaA15 → Tap "Uninstall App" and "Uninstall" → Re-download the XinaA15 IPA → Re-install XinaA15.
+- **Reinstall the XinaA15 App:** <br>1. Open TrollStore<br>2. Tap XinaA15<br>3. Tap "Uninstall App" and "Uninstall"<br>4. Re-download the XinaA15 IPA<br>5. Re-install XinaA15.
+
 - **Rename The Files back to Normal:**
 1. Download & Install Filza File Manager (TrollStore or Tweak Version)
 2. Navigate to `/var/containers/Bundle/Application/XinaA15/XinaA12.app/Base.Iproj` 
