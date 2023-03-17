@@ -62,7 +62,7 @@ By default, a package manager such as a Cydia, Zebra, Installer 5, Sileo, Saily,
 2. Install Sileo using TrollStore through one of the three methods mentioned prior.
 
 3. Go to your Home Screen and open Sileo: Nightly. 
-
+***
 ### Installing Saily 
 > **Only use this as a last resort because using Saily is NOT RECOMMENDED.** This is because Saily can mess up your jailbreak installation due to issues such as allowing packages to install without their dependencies, installing _incorrect_ dependencies, and more.
 1. Begin by downloading the latest version of Saily from their GitHub: <br>
@@ -85,7 +85,7 @@ When you install XinaA15 for the first time, there are a couple things that you 
 4. Tap on "Queued: 1 Package" and tap "Confirm"
 
 5. Let it install, then respring your device through the XinaA15 app.
-
+***
 ### Installing a New RocketBootstrap
 1. Open your package manager: Sileo, Saily, and etc.
 
