@@ -17,14 +17,14 @@ Upon uninstalling, you acknowledge that:
        ‎  ‎  ‎  ‎  ‎1. Hold the [button combination](https://support.apple.com/en-us/HT201559) to go to the Power Menu.<br>
        ‎  ‎  ‎  ‎  ‎2. Look at the top and drag the slider to power off your phone.<br>
        ‎  ‎  ‎  ‎  ‎3. Wait about 10 to 15 seconds for your phone to fully turn off. <br> 
+       ‎  ‎  ‎  ‎  4. Hold the power button till the Apple Logo shows up.
 
   - **Method 2:** [Force Rebooting](https://support.apple.com/guide/iphone/force-restart-iphone-iph8903c3ee6/ios) <br>
        ‎  ‎  ‎  ‎  ‎1. Hold the [button combination](https://support.apple.com/guide/iphone/force-restart-iphone-iph8903c3ee6/ios). <br>
        ‎  ‎  ‎  ‎  ‎2. Hold the combination until the phone turns off. <br>
+       ‎  ‎  ‎  ‎  3. Keep holding the combination till the Apple Logo shows up.
 
-- Power on your device and go to the home screen.
-
-- Open XinaA15 and uninstall the jailbreak. <br>
+- Go to your home screen, open XinaA15, and uninstall the jailbreak. <br>
   ‎  ‎1. Open the XinaA15 app. <br>
   ‎  ‎2. Go into [Settings](https://user-images.githubusercontent.com/73033672/225799443-b3bf693c-83a8-4dd3-aae9-fa496ef64033.jpeg) <br>
   ‎  ‎3. Tap the trash icon on [`Unintall Xina Jailbreak`](https://user-images.githubusercontent.com/73033672/225799895-6dd6039a-624e-4061-b012-d959dd1a4d3b.jpeg)
