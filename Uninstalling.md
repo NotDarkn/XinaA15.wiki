@@ -11,3 +11,21 @@ Upon uninstalling, you acknowledge that:
 - This action is **IRREVERSIBLE** and **cannot be recovered.**
 - You will no longer be able to install or use the jailbreak after uninstalling, and will need to [re-install](https://github.com/NotDarkn/XinaA15/wiki/Installation).
 
+### Uninstalling XinaA15 (Jailbreak)
+- Begin by turning off your device. You can reboot by using [`Power Off`](https://user-images.githubusercontent.com/73033672/225798629-6c463482-f087-4fd5-a682-9c3ca8b55fda.png) or [Force Restarting](https://support.apple.com/guide/iphone/force-restart-iphone-iph8903c3ee6/ios).
+
+- Turn back on your device by holding the power button. Unlock your device and go to the home screen afterwards.
+
+- Open the XinaA15 app. and go into [Settings](https://user-images.githubusercontent.com/73033672/225799443-b3bf693c-83a8-4dd3-aae9-fa496ef64033.jpeg). Tap the trash icon on [`Unintall Xina Jailbreak`](https://user-images.githubusercontent.com/73033672/225799895-6dd6039a-624e-4061-b012-d959dd1a4d3b.jpeg)
+
+- Let XinaA15 complete the process, then your device should reboot and all jailbreak contents should be gone.
+
+### Uninstalling XinaA15 (App)
+- Open TrollStore and find the XinaA15 app.
+
+- Tap on the XinaA15 app and tap: `Uninstall App`. <br>
+→ If requested, tap `Uninstall` to confirm the uninstall.
+
+- Wait a few seconds and then the XinaA15 app should be gone.
+
+
