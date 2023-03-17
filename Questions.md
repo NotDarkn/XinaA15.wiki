@@ -74,4 +74,4 @@ jacksight is a person who knows Xina520 and has contact with them, they were giv
 NotDarkn is a contributor to the XinaA15 GitHub, he has been using XinaA15 since the day it was publicly released, and he wanted to make the XinaA15 GitHub more "fancy". He went on to make the XinaA15 Reworded GitHub, and now he contributes to the official GitHub with Pull Requests.
 
 ***
-### Had enough questions? Go back to [Home](https://github.com/NotDarkn/XinaA15/wiki/Home)!
+### Had enough questions? Go back to [Home](https://github.com/NotDarkn/XinaA15/wiki/Home)
