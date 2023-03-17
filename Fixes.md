@@ -214,3 +214,6 @@ Settings Background: 背景1.png
 Homescreen Background: 背景.png
 ```
 4. After renaming them all, fully close XinaA15 and then re-open it.
+
+***
+### Finished fixing XinaA15? Check out the _actual_ [FAQ](https://github.com/NotDarkn/XinaA15/wiki/Questions)!
