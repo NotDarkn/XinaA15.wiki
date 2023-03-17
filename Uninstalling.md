@@ -29,13 +29,37 @@ Upon uninstalling, you acknowledge that:
 - Wait a few seconds and then the XinaA15 app should be gone.
 
 # Uninstalling TrollStore
-Removing TrollStore **is not recommended**, as it is very helpful and useful for people who like to sideload IPA's, like you! However, uninstalling it will fully remove everything that was related to XinaA15, even if it was just the app.
+Removing TrollStore **is not recommended**, as it is very helpful and useful for people who like to sideload IPA's, like you! However, uninstalling it will fully remove everything that was related to XinaA15, even if it was just the app.<br>
+**Only one method is required!**
  
-> **Only one method is required!**
-
 ### Uninstalling through TrollStore
-
-### Uninstalling through GTA Car Tracker
+> _Uninstalling through TrollStore is the easiest option._
+1. Open TrollStore and go into Settings.
+2. Scroll down and tap `Uninstall TrollStore`
+3. Choose one of the options: <br>
+→ **Preserve all** of your apps and uninstall. <br>
+→ **Uninstall all** of your apps alongside TrollStore.
+4. After tapping one of them, TrollStore should be uninstalled.
 
 ### Uninstalling through Persistence Helper
+> _The Persistence Helper could be Tips, Calculator, etc._
+#### TrollStore
+1. Open your Persistence Helper (ex: Tips).
+2. Tap `Uninstall TrollStore`
+3. Choose one of the options: <br>
+→ **Preserve all** of your apps and uninstall. <br>
+→ **Uninstall all** of your apps alongside TrollStore.
+4. After tapping one of them, TrollStore should be uninstalled.
+
+#### Persistence Helper
+
+
+### Uninstalling through GTA Car Tracker
+> _GTA Car Tracker is the app that lets you install TrollStore_
+1. Open GTA Car Tracker.
+2. Tap `Uninstall TrollStore`
+3. Choose one of the options: <br>
+→ **Preserve all** of your apps and uninstall. <br>
+→ **Uninstall all** of your apps alongside TrollStore.
+4. After tapping one of them, TrollStore should be uninstalled.
 
