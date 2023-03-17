@@ -77,3 +77,5 @@ Removing TrollStore **is not recommended**, as it is very helpful and useful for
 → **Uninstall all** of your apps alongside TrollStore.
 4. After tapping one of them, TrollStore should be uninstalled.
 
+***
+### Finished uninstalling? Go to the [Table of Contents](https://github.com/NotDarkn/XinaA15/wiki/Table-Of-Contents)!
