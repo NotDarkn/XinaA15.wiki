@@ -1,7 +1,7 @@
 # Uninstalling XinaA15
 XinaA15 is not the best jailbreak and it's completely understandable that you wanna uninstall the jailbreak. However if you do uninstall the jailbreak, you agree that **this is irreversible and cannot be recovered.**
 
-### Disclaimer
+### Important Disclaimer
 The following (and more) will be deleted:
 - **ALL** of your tweaks, themes, etc.
 - **ALL** of your repos, jailbreak apps, etc.
