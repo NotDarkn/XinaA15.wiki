@@ -25,6 +25,7 @@ Upon uninstalling, you acknowledge that:
        ‎  ‎  ‎  ‎  3. Keep holding the combination till the Apple Logo shows up.
 
 - Go to your home screen, open XinaA15, and uninstall the jailbreak. <br>
+
   ‎  ‎1. Open the XinaA15 app. <br>
   ‎  ‎2. Go into [Settings](https://user-images.githubusercontent.com/73033672/225799443-b3bf693c-83a8-4dd3-aae9-fa496ef64033.jpeg) <br>
   ‎  ‎3. Tap the trash icon on [`Unintall Xina Jailbreak`](https://user-images.githubusercontent.com/73033672/225799895-6dd6039a-624e-4061-b012-d959dd1a4d3b.jpeg)
