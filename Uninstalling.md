@@ -52,7 +52,10 @@ Removing TrollStore **is not recommended**, as it is very helpful and useful for
 4. After tapping one of them, TrollStore should be uninstalled.
 
 #### Persistence Helper
-
+1. Open your Persistence Helper (ex: Calendar)
+2. Tap `Uninstall Persistence Helper`
+3. Tap `Continue`
+4. After tapping, it should almost instantly close and remove the Persistence Helper.
 
 ### Uninstalling through GTA Car Tracker
 > _GTA Car Tracker is the app that lets you install TrollStore_
