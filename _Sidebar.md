@@ -5,5 +5,5 @@
 - [Uninstalling](/NotDarkn/XinaA15/wiki/Uninstalling)
 - [Updating](/NotDarkn/XinaA15/wiki/Updating)
 - [FAQ : Fixes](/NotDarkn/XinaA15/wiki/Fixes)
-- [FAQ : General](/NotDarkn/XinaA15/wiki/Questions)
+- [FAQ : Questions](/NotDarkn/XinaA15/wiki/Questions)
 - [FAQ : Table of Contents](/NotDarkn/XinaA15/wiki/Table-of-Contents)
