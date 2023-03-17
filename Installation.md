@@ -98,4 +98,5 @@ When you install XinaA15 for the first time, there are a couple things that you 
 5. Let it install, then respring your device through the XinaA15 app.
 
 ***
-### Finished installing? Go to the [Table of Contents](https://github.com/NotDarkn/XinaA15/wiki/Table-of-Contents)!
+#### Need to update XinaA15? Go to the [Update Guide](https://github.com/NotDarkn/XinaA15/wiki/Updating).
+#### Want to uninstall? Go to the [Uninstallation Guide](https://github.com/NotDarkn/XinaA15/wiki/Uninstalling).
