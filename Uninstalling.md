@@ -29,7 +29,7 @@ Upon uninstalling, you acknowledge that:
 - Wait a few seconds and then the XinaA15 app should be gone.
 
 # Uninstalling TrollStore
-Removing TrollStore isn't something that is recommended, as it is very helpful and useful for people who like to sideload IPA's, like you! However, uninstalling it will fully remove everything that was related to XinaA15, even if it was just the app.
+Removing TrollStore **is not recommended**, as it is very helpful and useful for people who like to sideload IPA's, like you! However, uninstalling it will fully remove everything that was related to XinaA15, even if it was just the app.
 
 ### Uninstalling through TrollStore
 
