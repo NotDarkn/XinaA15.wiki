@@ -96,5 +96,6 @@ When you install XinaA15 for the first time, there are a couple things that you 
 4. Tap on "Queued: 1 Package" and tap "Confirm"
 
 5. Let it install, then respring your device through the XinaA15 app.
+
 ***
-### Learn how to update XinaA15 at the [Update Guide](https://github.com/NotDarkn/XinaA15/wiki/Updating)
+### Finished installing? Go to the [Table of Contents](https://github.com/NotDarkn/XinaA15/wiki/Table-of-Contents)!
