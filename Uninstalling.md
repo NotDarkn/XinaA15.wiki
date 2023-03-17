@@ -13,16 +13,21 @@ Upon uninstalling, you acknowledge that:
 
 ### Uninstalling XinaA15 (Jailbreak)
 - Begin by turning off your device. 
-  - **Method 1:** Slide to Power Off <br>
-       ‎  ‎  ‎  ‎  ‎1. testing<br>
-       ‎  ‎  ‎  ‎  ‎
-       ‎  ‎  ‎  ‎  ‎
-       ‎  ‎  ‎  ‎  ‎
-You can reboot by using [`Power Off`](https://user-images.githubusercontent.com/73033672/225798629-6c463482-f087-4fd5-a682-9c3ca8b55fda.png) or [Force Restarting](https://support.apple.com/guide/iphone/force-restart-iphone-iph8903c3ee6/ios).
+  - **Method 1:** [Slide to Power Off](https://user-images.githubusercontent.com/73033672/225798629-6c463482-f087-4fd5-a682-9c3ca8b55fda.png) <br>
+       ‎  ‎  ‎  ‎  ‎1. Hold the [button combination](https://support.apple.com/en-us/HT201559) to go to the Power Menu.<br>
+       ‎  ‎  ‎  ‎  ‎2. Look at the top and drag the slider to power off your phone.<br>
+       ‎  ‎  ‎  ‎  ‎3. Wait about 10 to 15 seconds for your phone to fully turn off. <br> 
 
-- Turn back on your device by holding the power button. Unlock your device and go to the home screen.
+  - **Method 2:** [Force Rebooting](https://support.apple.com/guide/iphone/force-restart-iphone-iph8903c3ee6/ios) <br>
+       ‎  ‎  ‎  ‎  ‎1. Hold the [button combination](https://support.apple.com/guide/iphone/force-restart-iphone-iph8903c3ee6/ios). <br>
+       ‎  ‎  ‎  ‎  ‎2. Hold the combination until the phone turns off. <br>
 
-- Open the XinaA15 app. and go into [Settings](https://user-images.githubusercontent.com/73033672/225799443-b3bf693c-83a8-4dd3-aae9-fa496ef64033.jpeg). Tap the trash icon on [`Unintall Xina Jailbreak`](https://user-images.githubusercontent.com/73033672/225799895-6dd6039a-624e-4061-b012-d959dd1a4d3b.jpeg)
+- Power on your device and go to the home screen.
+
+- Open XinaA15 and uninstall the jailbreak. <br>
+  ‎  ‎1. Open the XinaA15 app. <br>
+  ‎  ‎2. Go into [Settings](https://user-images.githubusercontent.com/73033672/225799443-b3bf693c-83a8-4dd3-aae9-fa496ef64033.jpeg) <br>
+  ‎  ‎3. Tap the trash icon on [`Unintall Xina Jailbreak`](https://user-images.githubusercontent.com/73033672/225799895-6dd6039a-624e-4061-b012-d959dd1a4d3b.jpeg)
 
 - Let XinaA15 complete the process, then your device should reboot and all of the jailbreak contents should be gone.
 
