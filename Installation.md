@@ -4,7 +4,7 @@ XinaA15 should be fairly easy to download, install, and use on any [compatible d
 ### Installing TrollStore
 You can follow the guide on how to install TrollStore from here: <br>
 [Installing TrollHelperOTA (iOS 15)](https://github.com/opa334/TrollStore/blob/main/install_trollhelperota_ios15.md)
-
+***
 ### Installing XinaA15
 - Begin by downloading the latest XinaA15 IPA from the GitHub Releases: <br>
 [XinaA15 Downloads](https://github.com/jacksight/xina520_official_jailbreak/releases)
