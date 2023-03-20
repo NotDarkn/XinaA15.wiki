@@ -10,7 +10,7 @@ Upon or before updating, the following will be kept:
 - Currently existing tweak preferences.
 - Currently existing files in `/var/jb`
 ***
-### Updating XinaA15 (app)
+### Updating XinaA15 (App)
 - Open TrollStore and find the XinaA15 app.
 
 - Tap on the XinaA15 app and tap: `Uninstall App` <br>
@@ -24,5 +24,12 @@ Upon or before updating, the following will be kept:
 → [**Method 2**](https://user-images.githubusercontent.com/73033672/226402463-3603898d-7032-4209-ba01-b078f1a3e3af.png) - Sharing the .ipa with TrollStore in Safari <br>
 → [**Method 3**](https://user-images.githubusercontent.com/73033672/226402534-2ad29306-7738-4351-a7eb-faf6ad4a4773.png) - Sharing the .ipa with TrollStore in Files<br>
 
+- After installing, proceed to [Updating XinaA15 (Jailbreak)]https://github.com/NotDarkn/XinaA15/wiki/Updating#updating-xinaa15-jailbreak
+***
+### Updating XinaA15 (Jailbreak)
+PLACEHOLDER
+PLACEHOLDER
+PLACEHOLDER
+RAHHHHHHHHHHHHH
 ***
 ### Finished updating? Go to the [Table of Contents](/NotDarkn/XinaA15/wiki/Table-of-Contents)
