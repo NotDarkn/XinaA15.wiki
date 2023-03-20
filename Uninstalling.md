@@ -35,8 +35,8 @@ Upon uninstalling, you acknowledge that:
 ### Uninstalling XinaA15 (App)
 - Open TrollStore and find the XinaA15 app.
 
-- Tap on the XinaA15 app and tap: `Uninstall App`. <br>
-→ If requested, tap `Uninstall` to confirm the uninstall.
+- Tap on the XinaA15 app and tap: **`Uninstall App`** <br>
+→ If requested, tap **`Uninstall`** to confirm the uninstall.
 
 - Wait a few seconds and then the XinaA15 app should be gone.
 
