@@ -45,10 +45,10 @@ You can follow the guide on how to install TrollStore from here: <br>
 
   ‎  ‎1. Look at the console and the jailbreak button. <br>
   ‎  ‎2. Make sure the console says: [`Currently in jailbreak status...`](https://user-images.githubusercontent.com/73033672/222778350-fd08071e-26ef-4a39-be00-c3467e39cb25.PNG) <br>
-  ‎  ‎3. Make sure the button says: [`Re-jailbreak`](https://user-images.githubusercontent.com/73033672/222778467-1da92a03-fe21-4cac-a570-b98d9fe2a9fd.PNG) <br>
+  ‎  ‎3. Make sure the button says: [`Re-Jailbreak`](https://user-images.githubusercontent.com/73033672/222778467-1da92a03-fe21-4cac-a570-b98d9fe2a9fd.PNG) <br>
 ‎ <br>
        ‎  ‎  ‎  ‎  ‎- **If it doesn't state either of that:** <br>
-       ‎  ‎  ‎  ‎  ‎  ‎  ‎Repeat the jailbreak process again by tapping `OpenJailbreak`. <br>
+       ‎  ‎  ‎  ‎  ‎  ‎  ‎Repeat the jailbreak process again by tapping [`OpenJailbreak`](https://user-images.githubusercontent.com/73033672/222776992-cda62b9a-ebd0-4fce-9d6a-dc716d4b4be6.png). <br>
 
   ‎  ‎4. If the console & button both imply that you're jailbroken, you may continue to [Installing a Package Manager](https://github.com/NotDarkn/XinaA15/wiki/Installation#installing-a-package-manager)
 
