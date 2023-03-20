@@ -7,7 +7,7 @@ You can follow the guide on how to install TrollStore from here: <br>
 
 ### Installing XinaA15
 - Begin by downloading the latest XinaA15 IPA from the GitHub Releases: <br>
-[XinaA15 Downloads](https://github.com/jacksight/xina520_official_jailbreak/releases)
+[**XinaA15 Downloads**](https://github.com/jacksight/xina520_official_jailbreak/releases)
 
 - Start installing XinaA15 using one of the methods below.
   - **Method 1:** Opening the .ipa in TrollStore <br>
