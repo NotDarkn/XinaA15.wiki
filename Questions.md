@@ -68,7 +68,7 @@ No, it doesn't! XinaA15 is a [semi-untethered jailbreak](https://ios.cfw.guide/t
 ***
 
 ### Why are there two GitHubs for XinaA15?
-There is only one main GitHub and it's [jacksight's GitHub](https://github.com/jacksight/xina520_official_jailbreak). The main reason why there is two, such as one that shows up on Google and another that is used by the r/jb community, is because of how this GitHub used to be an edit of the official GitHub. This was meant to be a GitHub that simply reworded everything and I used to state that this was the "unofficial GitHub". Soon after though, I've started making Pull Requests to the official XinaA15 GitHub and now there are two that are mainly used.
+There is only one official GitHub and it's [jacksight's GitHub](https://github.com/jacksight/xina520_official_jailbreak). The main reason why there is two, such as one that shows up on Google and another that is used by the r/jb community, is because of how this GitHub used to be an edit of the official GitHub. This was meant to be a GitHub that simply reworded everything and I used to state that this was the "unofficial GitHub". Soon after though, I've started making Pull Requests to the official XinaA15 GitHub and now there are two that are mainly used.
 
 ***
 ### Who is "jacksight" or "NotDarkn" and why are they affiliated with XinaA15?
