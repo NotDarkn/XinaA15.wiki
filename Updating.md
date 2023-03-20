@@ -13,8 +13,8 @@ Upon or before updating, the following will be kept:
 ### Updating XinaA15 (app)
 - Open TrollStore and find the XinaA15 app.
 
-- Tap on the XinaA15 app and tap: Uninstall App. <br>
-→ If requested, tap Uninstall to confirm the uninstall.
+- Tap on the XinaA15 app and tap: `Uninstall App` <br>
+→ If requested, tap `Uninstall` to confirm the uninstall.
 
 - After uninstalling, download the latest XinaA15 IPA from the GitHub Releases: <br>
 [XinaA15 Downloads](https://github.com/jacksight/xina520_official_jailbreak/releases)
