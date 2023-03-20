@@ -3,7 +3,7 @@ XinaA15 is a jailbreak that comes with risks, just like any other jailbreak. Whe
 
 ### Compatibility Reminder
 Make sure that your device and version are compatible with XinaA15 as found in the [Compatibility List](https://github.com/NotDarkn/XinaA15/wiki/Compatibility). Without checking this, the jailbreak will seize to function or the jailbreak could damage your device if you try to proceed with an unsupported device.
-
+***
 ### List of Warnings
 - XinaA15 is a **rootless jailbreak.** <br> 
 Many tweaks will be unsupported unless they're updated to support rootless + iOS 15. Always check with tweak compatibility lists, other people, and the depiction of the tweak to confirm it works.
@@ -16,7 +16,7 @@ This is hopefully to be fixed fully as updates keep rolling out, however as of `
 
 - XinaA15 **installs tweaks at `/var/` instead of root (`/`).** <br>
 Since XinaA15 installs tweaks at a directory different than root, it can cause issues with tweaks that have not updated to support rootless yet.
-
+***
 ### Encounterable Issues
 All of these issues are the worst case scenarios and possibly won't happen to most, however it can still occur.
 
@@ -31,7 +31,7 @@ If you use the jailbreak incorrectly you can lose data such as: Photos, Document
 
 - [**Corrupted Jailbreak**](https://user-images.githubusercontent.com/73033672/222571264-2c262959-96a1-4c21-8373-83ba4b8d1104.png) <br>
 Installing bad tweaks, upgrading the 40+ packages, or anything else dangerous, it could break the jailbreak.
-
+***
 ### Preventing Damage
 If you wish to reduce the amount of damage that encounters on your device, this list can help with that.
 - [**Backup your device.**](https://support.apple.com/en-us/HT203977) <br>
