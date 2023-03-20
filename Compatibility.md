@@ -16,7 +16,7 @@ XinaA15 is a jailbreak that only works for a select amount of devices, and to ad
 
 - [**iOS + iPadOS 15.1.1**](https://support.apple.com/en-us/HT212788#1511) <br>
 **15.1.1** was released on November 17, 2021, and the build number was `19B81`
-
+***
 ### Device Compatibility
 #### iPhones
 - iPhone XS [**(A12)**](https://en.wikipedia.org/wiki/Apple_A12)
