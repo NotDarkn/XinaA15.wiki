@@ -74,7 +74,7 @@ There is only one official GitHub and it's [jacksight's GitHub](https://github.c
 ***
 
 ### Why is there the wiki and normal guides? Can't I use one?
-Yes exactly! You can use just one of them and it'll still work out for you. The option I do recommend using however is the Wiki, as it provides much more information and in-depth steps compared to the simple nature of the normal guides. Of course like with any normal human being, the normal guides will be updated alongside the Wiki. This is just in case if people still prefer the simple nature of the guides, or if it's still more commonly used.
+Yes exactly! You can use just one of them and it'll still work out for you. The option I do however recommend using is the Wiki, as it provides much more information and in-depth steps compared to the simple nature of the normal guides. Of course just like with any normal human being, the normal guides will still be updated alongside the Wiki. This is just in case if people still prefer the simple nature of the guides, or if it's still more commonly used.
 
 ***
 ### Who is "jacksight" or "NotDarkn" and why are they affiliated with XinaA15?
