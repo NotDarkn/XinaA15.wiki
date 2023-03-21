@@ -45,7 +45,7 @@ Upon or before updating, the following will be kept:
   ‎  ‎2. Go into [Settings](https://user-images.githubusercontent.com/73033672/225799443-b3bf693c-83a8-4dd3-aae9-fa496ef64033.jpeg) <br>
   ‎  ‎3. Enable the [`Reinstall the jailbreak environment`](https://user-images.githubusercontent.com/73033672/226413481-451c3382-b908-42db-913c-93c580ea7bf7.jpeg) option.
 
-- Exit out of the XinaA15 settings, and start the jailbreak. <br>
+- Exit out of the XinaA15 settings, start the jailbreak, and let it finish. <br>
 
   ‎  1. Tap the [back arrow icon](https://user-images.githubusercontent.com/73033672/226414407-a0b6b976-1af3-46d2-9175-fc3a8003ff43.jpeg) to exit out of settings. <br>
   ‎  2. Tap [`OpenJailbreak`](https://user-images.githubusercontent.com/73033672/222776992-cda62b9a-ebd0-4fce-9d6a-dc716d4b4be6.png) to start the jailbreak. <br>
