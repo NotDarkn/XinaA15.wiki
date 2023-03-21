@@ -90,7 +90,7 @@ Yes exactly! You can use just one of them and it'll still work out for you. The 
 → The majority of information and ideas for text was taken or inspired from the official iOS Guide.
 
 - [**The Community**](https://discord.gg/jb) <br>
-→ A lot of feedback was taken from multiple different communities, most notably the r/jailbreak community.
+→ Feedback was taken from multiple communities, most notably the r/Jailbreak community.
 
 
 ***
