@@ -13,7 +13,7 @@ This is a page made to answer some quick questions about XinaA15. This includes 
 - [How often does XinaA15 update?](https://github.com/NotDarkn/XinaA15/wiki/Questions#how-often-does-xinaa15-update)
 - [Does XinaA15 require a computer to jailbreak or boot?](https://github.com/NotDarkn/XinaA15/wiki/Questions#does-xinaa15-require-a-computer-to-jailbreak-or-boot)
 - [Why are there two GitHubs for XinaA15?](https://github.com/NotDarkn/XinaA15/wiki/Questions#why-are-there-two-githubs-for-xinaa15)
-- [Why is there the wiki and normal guides? Can't I use one?](https://github.com/NotDarkn/XinaA15/wiki/Questions/_edit#why-is-there-the-wiki-and-normal-guides-cant-i-use-one)
+- [Why is there the wiki and normal guides? Can't I use one?](https://github.com/NotDarkn/XinaA15/wiki/Questions#why-is-there-the-wiki-and-normal-guides-cant-i-use-one)
 - [Who is "jacksight" or "NotDarkn" and why are they affiliated with XinaA15?](https://github.com/NotDarkn/XinaA15/wiki/Questions#who-is-jacksight-or-notdarkn-and-why-are-they-affiliated-with-xinaa15)
 
 *** 
