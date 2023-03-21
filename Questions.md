@@ -13,6 +13,7 @@ This is a page made to answer some quick questions about XinaA15. This includes 
 - [How often does XinaA15 update?](https://github.com/NotDarkn/XinaA15/wiki/Questions#how-often-does-xinaa15-update)
 - [Does XinaA15 require a computer to jailbreak or boot?](https://github.com/NotDarkn/XinaA15/wiki/Questions#does-xinaa15-require-a-computer-to-jailbreak-or-boot)
 - [Why are there two GitHubs for XinaA15?](https://github.com/NotDarkn/XinaA15/wiki/Questions#why-are-there-two-githubs-for-xinaa15)
+- [Why is there the wiki and normal guides? Can't I use one?](https://github.com/NotDarkn/XinaA15/wiki/Questions/_edit#why-is-there-the-wiki-and-normal-guides-cant-i-use-one)
 - [Who is "jacksight" or "NotDarkn" and why are they affiliated with XinaA15?](https://github.com/NotDarkn/XinaA15/wiki/Questions#who-is-jacksight-or-notdarkn-and-why-are-they-affiliated-with-xinaa15)
 
 *** 
@@ -69,6 +70,11 @@ No, it doesn't! XinaA15 is a [semi-untethered jailbreak](https://ios.cfw.guide/t
 
 ### Why are there two GitHubs for XinaA15?
 There is only one official GitHub and it's [jacksight's GitHub](https://github.com/jacksight/xina520_official_jailbreak). The main reason why there is two, such as one that shows up on Google and another that is used by the r/jb community, is because of how this GitHub used to be an edit of the official GitHub. This was meant to be a GitHub that simply reworded everything and I used to state that this was the "unofficial GitHub". Soon after though, I've started making Pull Requests to the official XinaA15 GitHub and now there are two that are mainly used.
+
+***
+
+### Why is there the wiki and normal guides? Can't I use one?
+Yes exactly! You can use just one of them and it'll still work out for you. The option I do recommend using however is the Wiki, as it provides much more information and in-depth steps compared to the simple nature of the normal guides. Of course like with any normal human being, the normal guides will be updated alongside the Wiki. This is just in case if people still prefer the simple nature of the guides, or if it's still more commonly used.
 
 ***
 ### Who is "jacksight" or "NotDarkn" and why are they affiliated with XinaA15?
