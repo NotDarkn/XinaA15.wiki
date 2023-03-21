@@ -14,7 +14,8 @@ This is a page made to answer some quick questions about XinaA15. This includes 
 - [Does XinaA15 require a computer to jailbreak or boot?](https://github.com/NotDarkn/XinaA15/wiki/Questions#does-xinaa15-require-a-computer-to-jailbreak-or-boot)
 - [Why are there two GitHubs for XinaA15?](https://github.com/NotDarkn/XinaA15/wiki/Questions#why-are-there-two-githubs-for-xinaa15)
 - [Why is there the wiki and normal guides? Can't I use one?](https://github.com/NotDarkn/XinaA15/wiki/Questions#why-is-there-the-wiki-and-normal-guides-cant-i-use-one)
-- [Who is "jacksight" or "NotDarkn" and why are they affiliated with XinaA15?](https://github.com/NotDarkn/XinaA15/wiki/Questions#who-is-jacksight-or-notdarkn-and-why-are-they-affiliated-with-xinaa15)
+- [Who made this Wiki? Any people to credit?](https://github.com/NotDarkn/XinaA15/wiki/Questions#who-made-this-wiki-any-people-to-credit)
+- [Who is "xina520" or "jacksight" and why are they affiliated with XinaA15?](https://github.com/NotDarkn/XinaA15/wiki/Questions#who-is-xina529-or-jacksight-and-why-are-they-affiliated-with-xinaa15)
 
 *** 
 
@@ -77,12 +78,28 @@ There is only one official GitHub and it's [jacksight's GitHub](https://github.c
 Yes exactly! You can use just one of them and it'll still work out for you. The option I do however recommend using is the Wiki, as it provides much more information and in-depth steps compared to the simple nature of the normal guides. Of course just like with any normal human being, the normal guides will still be updated alongside the Wiki. This is just in case if people still prefer the simple nature of the guides, or if it's still more commonly used.
 
 ***
-### Who is "jacksight" or "NotDarkn" and why are they affiliated with XinaA15?
-- **jacksight** <br>
-jacksight is a person who knows Xina520 and has contact with them, they were given permission to make a public XinaA15 GitHub and also release the XinaA15 IPA's on the GitHub. They have been here since the start of XinaA15 and they still take care of the GitHub and downloads.
 
-- **NotDarkn** <br>
-NotDarkn is a contributor to the XinaA15 GitHub, he has been using XinaA15 since the day it was publicly released, and he wanted to make the XinaA15 GitHub more "fancy". He went on to make the XinaA15 Reworded GitHub, and now he contributes to the official GitHub with Pull Requests.
+### Who made this Wiki? Any people to credit?
+- [**NotDarkn**](https://github.com/NotDarkn) <br>
+→ This is the person who made the Wiki and is also the only editor of it. Everything here was typed and remade by him, also known as me.
+
+- [**Netflix/Hystrix**](https://github.com/Netflix/Hystrix/wiki) <br>
+→ Much of the layout or initial design was taken from the Hystrix Wiki, as it looked great and fit well for this Wiki.
+
+- [**cfw iOS Guide**](https://ios.cfw.guide) <br> 
+→ The majority of information and ideas for text was taken or inspired from the official iOS Guide.
+
+- [**The r/jailbreak Community**](https://discord.gg/jb) <br>
+→ A lot of feedback was taken from the r/jailbreak community, and also other communities such as the XinaA15 community.
+
+
+***
+### Who is "xina520" or "jacksight" and why are they affiliated with XinaA15?
+- **xina520** <br>
+xina520 is the developer who had made the XinaA15 jailbreak. They were also the one that created and started everything, may that be the jailbreak, the private betas, the public releases, or much more. They are currently still the developer and the only developer for XinaA15. 
+
+- **jacksight** <br>
+jacksight is a person who knows xina520 and has contact with them, they were given permission to make a public XinaA15 GitHub and also release the XinaA15 IPA's on the GitHub. They have been here since the start of XinaA15 and they still take care of the GitHub and downloads.
 
 ***
 ### Had enough questions? Go back to [Home](https://github.com/NotDarkn/XinaA15/wiki/Home)
