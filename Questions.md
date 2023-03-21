@@ -50,7 +50,7 @@ There aren't many tweaks that are compatible with iOS 15 or rootless jailbreaks 
 *** 
 
 ### Why is TrollStore preferred over other sideloaders?
-TrollStore is more preferred than other sideloaders because it allows the XinaA15 app to be permanently signed and also because you need to & should be using TrollStore to use your package manager like Sileo.
+TrollStore is more preferred than other sideloaders because it allows the XinaA15 app to be permanently signed and also because you need to & should be using TrollStore to use your package manager, such as Sileo or Saily.
 
 *** 
 
