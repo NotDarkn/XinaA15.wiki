@@ -49,9 +49,8 @@ Upon or before updating, the following will be kept:
 
   ‎  1. Tap the [back arrow icon](https://user-images.githubusercontent.com/73033672/226414407-a0b6b976-1af3-46d2-9175-fc3a8003ff43.jpeg) to exit out of settings. <br>
   ‎  2. Tap [`OpenJailbreak`](https://user-images.githubusercontent.com/73033672/222776992-cda62b9a-ebd0-4fce-9d6a-dc716d4b4be6.png) to start the jailbreak. <br>
-  ‎  3. Be patient and wait a few minutes. <br>
-  ‎  ‎4. A `jailbreak is about to be completed!` message will pop up, tap [`OK`](https://user-images.githubusercontent.com/73033672/222777507-271eba27-7cc7-4d56-afbe-4a4720d1dc73.png) <br>
-  ‎  ‎‎5. Your phone should now reboot or ldrestart after tapping "OK"
+  ‎  ‎3. A `jailbreak is about to be completed!` message will pop up, tap [`OK`](https://user-images.githubusercontent.com/73033672/222777507-271eba27-7cc7-4d56-afbe-4a4720d1dc73.png) <br>
+  ‎  ‎‎4. Your phone should now reboot or ldrestart after tapping `OK`
 
 - After respringing or rebooting, re-open the XinaA15 app and check if you're jailbroken. <br>
 
