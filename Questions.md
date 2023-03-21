@@ -15,7 +15,7 @@ This is a page made to answer some quick questions about XinaA15. This includes 
 - [Why are there two GitHubs for XinaA15?](https://github.com/NotDarkn/XinaA15/wiki/Questions#why-are-there-two-githubs-for-xinaa15)
 - [Why is there the wiki and normal guides? Can't I use one?](https://github.com/NotDarkn/XinaA15/wiki/Questions#why-is-there-the-wiki-and-normal-guides-cant-i-use-one)
 - [Who made this Wiki? Any people to credit?](https://github.com/NotDarkn/XinaA15/wiki/Questions#who-made-this-wiki-any-people-to-credit)
-- [Who is "xina520" or "jacksight" and why are they affiliated with XinaA15?](https://github.com/NotDarkn/XinaA15/wiki/Questions#who-is-xina529-or-jacksight-and-why-are-they-affiliated-with-xinaa15)
+- [Who is "xina520" or "jacksight" and why are they affiliated with XinaA15?](https://github.com/NotDarkn/XinaA15/wiki/Questions#who-is-xina520-or-jacksight-and-why-are-they-affiliated-with-xinaa15)
 
 *** 
 
