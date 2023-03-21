@@ -35,7 +35,7 @@ The answer is quite subjective, depending on what you do with the jailbreak it c
 *** 
 
 ### Will XinaA15 support A11 devices and lower?
-Unfortunately (and fortunately), **no.** The reason for this is because you'll be able to use [palera1n](https://github.com/palera1n/palera1n-c) which should work perfectly for people like you who are on A11 and lower.
+Unfortunately (and fortunately), **no.** The reason for this is because you'll be able to use [palera1n](https://github.com/palera1n/palera1n) which should work perfectly for people like you who are on A11 and lower.
 
 *** 
 
