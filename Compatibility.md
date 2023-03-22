@@ -1,5 +1,5 @@
 # XinaA15 Compatibility List
-XinaA15 is a jailbreak that only works for a select amount of devices, and to add onto that you need to be on a specific iOS version in order to use XinaA15. If you don't meet these requirements, you wouldn't be able to use XinaA15 or even jailbreak with it. You would need to use another jailbreak or keep waiting for a new jailbreak to support your device. You could also keep waiting for XinaA15 to support more devices and versions, however that is very unlikely.
+XinaA15 will only works on a select amount of devices and iOS versions. If your device isn't supported, please use another jailbreak or keep waiting for a compatibility update.
 
 ### iOS Compatibility
 - [**iOS + iPadOS 15.0**](https://support.apple.com/en-us/HT212788#15) <br>
