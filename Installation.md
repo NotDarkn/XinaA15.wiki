@@ -1,5 +1,6 @@
 # Installing XinaA15
-XinaA15 should be fairly easy to download, install, and use on any [compatible device](https://github.com/NotDarkn/XinaA15/wiki/Compatibility). You may sideload it normally using sideloaders like: **Sideloadly**, **AltStore**, **SideStore**, and etc. However it is very recommended to use **TrollStore** instead of other sideloaders, you can read more about TrollStore [here.](https://github.com/opa334/TrollStore#trollstore)
+
+XinaA15 is a [**semi-untethered**](https://ios.cfw.guide/types-of-jailbreak#semi-untethered-jailbreaks) jailbreak which is fast and easy to install. As long as you have a [**compatible device**](https://github.com/NotDarkn/XinaA15/wiki/Compatibility) with XinaA15, you can simply sideload the IPA using [**TrollStore**](https://github.com/opa334/TrollStore#TrollStore) and then jailbreak in just a few minutes.
 
 ### Installing TrollStore
 You can follow the guide on how to install TrollStore from here: <br>
