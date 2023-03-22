@@ -1,5 +1,5 @@
 # Fixes for XinaA15
-XinaA15 is a jailbreak that is in **public beta** and is still **in-development**. As with any in-development jailbreak, bugs are to be encountered with. You can use the fixes below to resolve the issue.
+XinaA15 is a jailbreak that is in **public beta** and is still **in-development**. As with any in-development jailbreak, bugs are to be expected. You can use the fixes below to resolve the issue.
 
 If the fixes do not work, ask for support in the [XinaA15 Support Server](https://discord.gg/xina-a15) or report issues to the [GitHub Issues](https://github.com/jacksight/xina520_official_jailbreak/issues).
 
