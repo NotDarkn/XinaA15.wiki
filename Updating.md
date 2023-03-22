@@ -1,5 +1,5 @@
 # Updating XinaA15
-XinaA15 is a jailbreak which can get updates, surprising right? When updating XinaA15, you must follow specific steps in order to successfully update. Not only that, but there are some things that you lose when updating the jailbreak. 
+XinaA15 is a jailbreak that can get updates, wow. When updating XinaA15, you must follow specific steps in order to successfully update. Not only that, but there are some things that you lose when updating the jailbreak. 
 
 ### Important Disclaimer
 The following below (and possibly more) will be deleted:
