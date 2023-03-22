@@ -1,5 +1,5 @@
 # XinaA15 Compatibility List
-XinaA15 will only works on a select amount of devices and iOS versions. If your device isn't supported, please use another jailbreak or keep waiting for a compatibility update.
+XinaA15 will only work on a select amount of devices and iOS versions. If your device isn't supported, please use another jailbreak or keep waiting for a compatibility update.
 
 ### iOS Compatibility
 - [**iOS + iPadOS 15.0**](https://support.apple.com/en-us/HT212788#15) <br>
