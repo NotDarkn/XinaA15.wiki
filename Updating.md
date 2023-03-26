@@ -2,13 +2,13 @@
 XinaA15 is a jailbreak that can get updates, wow. When updating XinaA15, you must follow specific steps in order to successfully update. Not only that, but there are some things that you lose when updating the jailbreak. 
 
 ### Important Disclaimer
-The following below (and possibly more) will be deleted:
+The following below (and possibly more) will be **deleted**:
 - **ALL** of your tweaks, themes, etc.
 - **ALL** of your repos, jailbreak apps, etc.
 
-Upon or before updating, the following will be kept:
-- Currently existing tweak preferences.
-- Currently existing files in `/var/jb`
+Upon or before updating, the following will be **kept**:
+- All currently existing **tweak preferences**.
+- All currently existing **files in `/var/jb`**
 ***
 ### Updating XinaA15 (App)
 - Open TrollStore and find the XinaA15 app.
