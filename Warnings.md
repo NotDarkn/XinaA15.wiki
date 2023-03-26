@@ -37,10 +37,6 @@ If you wish to reduce the amount of damage that encounters on your device, this 
 - [**Backup your device.**](https://support.apple.com/en-us/HT203977) <br>
 You can use iTunes on Windows or Finder on macOS to backup your device locally. You can also use iCloud to backup your device on the cloud.
 
-- [**Save blobs for your device.**](https://ios.cfw.guide/saving-blobs/) <br>
-When saving blobs you can downgrade your device back to a lower iOS version when needed, definitely not back to the lowest, but close enough.
-> As of February 23, 2022, you cannot downgrade any iOS 16-compatible device past iOS 16.3. With the supported devices list on XinaA15, every single device that can use XinaA15 will not be able to downgrade past 16.3 as Apple has unsigned iOS 15.6(RC) after 220+ days of being signed.
-
 - [**Do not install any dangerous tweaks.**](https://user-images.githubusercontent.com/73033672/211621673-bdaaec4b-9b8e-43e2-8d00-0c2fec1c962c.png) <br>
 If you download tweaks from unknown repos, piracy repos, or anywhere else that isn't trusted, you can endanger your phone.
 
