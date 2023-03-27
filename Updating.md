@@ -19,10 +19,30 @@ Upon or before updating, the following will be **kept**:
 - After uninstalling, download the latest XinaA15 IPA from the GitHub Releases: <br>
 [**XinaA15 Downloads**](https://github.com/jacksight/xina520_official_jailbreak/releases)
 
-- Upon downloading, install the new XinaA15 IPA using TrollStore. <br>
-→ [**Method 1**](https://user-images.githubusercontent.com/73033672/226402343-08c706ba-8622-4717-a615-2c993e098575.png) - Opening the .ipa with TrollStore <br>
-→ [**Method 2**](https://user-images.githubusercontent.com/73033672/226402463-3603898d-7032-4209-ba01-b078f1a3e3af.png) - Sharing the .ipa with TrollStore in Safari <br>
-→ [**Method 3**](https://user-images.githubusercontent.com/73033672/226402534-2ad29306-7738-4351-a7eb-faf6ad4a4773.png) - Sharing the .ipa with TrollStore in Files<br>
+- Upon downloading, install the new XinaA15 IPA using any of the methods below. <br>
+  <details><summary><b>Method 1:</b> Opening the .ipa in TrollStore</summary>
+       ‎  ‎  ‎  ‎  ‎1. Download the XinaA15 IPA. <br>
+       ‎  ‎  ‎  ‎  ‎2. Open TrollStore and <a href="https://user-images.githubusercontent.com/73033672/222773079-325c3ccb-d80b-4f63-9937-9c8595c6eab0.JPEG">tap "+"</a><br>
+       ‎  ‎  ‎  ‎  ‎3. Tap <a href="https://user-images.githubusercontent.com/73033672/222773159-c8c319d6-83c3-4445-babe-cde5c43f944c.JPEG">"Install IPA File"</a><br>
+       ‎  ‎  ‎  ‎  ‎4. Navigate to your Downloads <br>
+       ‎  ‎  ‎  ‎  ‎5. Tap <a href="https://user-images.githubusercontent.com/73033672/222772377-81a2249c-7482-4c63-84d4-203eb0cb7e1b.JPEG">the XinaA15.ipa</a><br>
+       ‎  ‎  ‎  ‎  6. Tap <a href="https://user-images.githubusercontent.com/73033672/222945084-ca6c22d9-745e-4fb9-b689-465f2cef3d79.jpeg">Install</a> <br></details>
+
+  <details><summary><b>Method 2:</b> Sharing with TrollStore through Safari</summary>
+       ‎  ‎  ‎  ‎  ‎1. Download the XinaA15 IPA. <br>
+       ‎  ‎  ‎  ‎  ‎2. Tap <a href="https://user-images.githubusercontent.com/73033672/222767199-42f413d3-efff-4497-aea3-d10df427fcad.PNG">"aA" then tap "Downloads"</a><br>
+       ‎  ‎  ‎  ‎  ‎3. Tap <a href="https://user-images.githubusercontent.com/73033672/222767893-b0b8c546-abd2-4a32-a9ac-179d9e87fdca.PNG">the XinaA15 .ipa</a><br>
+       ‎  ‎  ‎  ‎  ‎4. Tap <a href="https://user-images.githubusercontent.com/73033672/222768179-80190e96-c54a-4430-84b5-8689069bcd28.PNG">the Share icon</a> <br>
+       ‎  ‎  ‎  ‎  ‎5. Tap <a href="https://user-images.githubusercontent.com/73033672/222771272-318d6b66-32d7-47c5-b803-a66342182903.PNG">TrollStore</a> <br>
+       ‎  ‎  ‎  ‎  6. Tap <a href="https://user-images.githubusercontent.com/73033672/222945084-ca6c22d9-745e-4fb9-b689-465f2cef3d79.jpeg">Install</a> <br></details>
+
+  <details><summary><b>Method 3:</b> Sharing with TrollStore through Files</summary>
+       ‎  ‎  ‎  ‎  ‎1. Download the XinaA15 IPA. <br>
+       ‎  ‎  ‎  ‎  2. Open Files and navigate to your Downloads<br>
+       ‎  ‎  ‎  ‎  3. Tap <a href="https://user-images.githubusercontent.com/73033672/222772377-81a2249c-7482-4c63-84d4-203eb0cb7e1b.JPEG">the XinaA15.ipa</a><br>
+       ‎  ‎  ‎  ‎  4. Tap <a href="https://user-images.githubusercontent.com/73033672/222772411-e9015ebe-59bb-4382-976f-74a506f05dc2.PNG">the Share icon</a><br>
+       ‎  ‎  ‎  ‎  ‎5. Tap <a href="https://user-images.githubusercontent.com/73033672/222771272-318d6b66-32d7-47c5-b803-a66342182903.PNG">TrollStore</a> <br>
+       ‎  ‎  ‎  ‎  6. Tap <a href="https://user-images.githubusercontent.com/73033672/222945084-ca6c22d9-745e-4fb9-b689-465f2cef3d79.jpeg">Install</a> <br></details>
 
 - After installing, proceed to [**Updating XinaA15 (Jailbreak)**](https://github.com/NotDarkn/XinaA15/wiki/Updating#updating-xinaa15-jailbreak)
 ***
