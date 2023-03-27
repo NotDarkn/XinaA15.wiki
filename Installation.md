@@ -14,10 +14,10 @@ You can follow the guide on how to install TrollStore from here: <br>
   <details><summary><b>Method 1:</b> Opening the .ipa in TrollStore</summary>
        ‎  ‎  ‎  ‎  ‎1. Download the XinaA15 IPA. <br>
        ‎  ‎  ‎  ‎  ‎2. Open TrollStore and <a href="https://user-images.githubusercontent.com/73033672/222773079-325c3ccb-d80b-4f63-9937-9c8595c6eab0.JPEG">tap "+"</a><br>
-       ‎  ‎  ‎  ‎  ‎3. Tap <a href="https://user-images.githubusercontent.com/73033672/222773159-c8c319d6-83c3-4445-babe-cde5c43f944c.JPEG">"Install IPA File"</a> <br>
+       ‎  ‎  ‎  ‎  ‎3. Tap <a href="https://user-images.githubusercontent.com/73033672/222773159-c8c319d6-83c3-4445-babe-cde5c43f944c.JPEG">"Install IPA File"</a><br>
        ‎  ‎  ‎  ‎  ‎4. Navigate to your Downloads <br>
-       ‎  ‎  ‎  ‎  ‎5. Tap [the XinaA15.ipa](https://user-images.githubusercontent.com/73033672/222772377-81a2249c-7482-4c63-84d4-203eb0cb7e1b.JPEG)<br>
-       ‎  ‎  ‎  ‎  6. Tap [Install](https://user-images.githubusercontent.com/73033672/222945084-ca6c22d9-745e-4fb9-b689-465f2cef3d79.jpeg) <br></details>
+       ‎  ‎  ‎  ‎  ‎5. Tap <a href="https://user-images.githubusercontent.com/73033672/222772377-81a2249c-7482-4c63-84d4-203eb0cb7e1b.JPEG">the XinaA15.ipa</a><br>
+       ‎  ‎  ‎  ‎  6. Tap <a href="https://user-images.githubusercontent.com/73033672/222945084-ca6c22d9-745e-4fb9-b689-465f2cef3d79.jpeg">Install</a> <br></details>
 
   <details><summary><b>Method 2:</b> Sharing with TrollStore through Safari</summary>
        ‎  ‎  ‎  ‎  ‎1. Download the XinaA15 IPA. <br>
