@@ -1,3 +1,4 @@
+###### Note to self: ORGANIZE YOUR DAMN FIXES
 # Fixes for XinaA15
 XinaA15 is a jailbreak that is in **public beta** and is still **in-development**. As with any in-development jailbreak, bugs are to be expected. You can use the fixes below to resolve the issue.
 
