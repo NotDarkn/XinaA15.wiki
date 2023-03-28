@@ -8,6 +8,7 @@ Upon clicking on any of the table of contents, look at the top of your screen to
 - [Why are my tweaks not working or taking effect?](https://github.com/NotDarkn/XinaA15/wiki/Fixes#why-are-my-tweaks-not-working-or-taking-effect)
 - [What can I do if Sileo won't open?](https://github.com/NotDarkn/XinaA15//wiki/Fixes#what-can-i-do-if-Sileo-wont-open)
 - [What can I do if the jailbreak is broken?](https://github.com/NotDarkn/XinaA15/wiki/Fixes#what-can-i-do-if-the-jailbreak-is-broken)
+- [Why did my tweaks disappear after a reboot?](https://github.com/NotDarkn/XinaA15/wiki/Fixes#why-did-my-tweaks-disappear-after-a-reboot)
 - [Why does XinaA15 keep respringing randomly?](https://github.com/NotDarkn/XinaA15/wiki/Fixes#why-does-XinaA15-keep-respringing-randomly)
 - [Why does XinaA15 keep rebooting randomly?](https://github.com/NotDarkn/XinaA15/wiki/Fixes#why-does-xinaa15-keep-rebooting-randomly)
 - [Why does XinaA15 respring & show colored Chinese text at the top?](https://github.com/NotDarkn/XinaA15/wiki/Fixes#why-does-xinaa15-respring--show-colored-chinese-text-at-the-top)
