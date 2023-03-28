@@ -50,6 +50,13 @@ This is either a case of an incompatible tweak or you haven't respringed your de
 ### What can I do if the jailbreak is broken?
 - **Try reinstalling the jailbreak environment**: <br>1. Reboot your device.<br>2. Open the XinaA15 app<br>3. Go into Settings and enable `Reinstall the jailbreak environment`<br>4. Tap `OpenJailbreak`
 
+
+***
+
+### Why did my tweaks disappear after a reboot?
+This is because XinaA15 is a **semi-untethered jailbreak.** You must rejailbreak to regain your tweaks.
+- **Rejailbreak:** <br>1. Open XinaA15<br>2. Tap `OpenJailbreak`<br>3. Press `OK` when `Process is about to be completed` pops up.<br>4. Check Sileo
+
 ***
 
 ### Why does XinaA15 keep respringing randomly?
