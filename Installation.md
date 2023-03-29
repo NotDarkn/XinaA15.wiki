@@ -82,7 +82,7 @@ When you install XinaA15 for the first time, there are a couple things that you 
 
 3. Go to the repo, and install `PreferenceLoader`.
 
-4. Tap on "Queued: 1 Package" and tap "Confirm"
+4. Tap on `Queued: 1 Package` and tap `Confirm`
 
 5. Let it install, then respring your device through the XinaA15 app.
 ***
@@ -93,7 +93,7 @@ When you install XinaA15 for the first time, there are a couple things that you 
 
 3. Go to the repo, and install `RocketBootstrap`, this should be version `1.0.10~beta2`
 
-4. Tap on "Queued: 1 Package" and tap "Confirm"
+4. Tap on `Queued: 1 Package` and tap `Confirm`
 
 5. Let it install, then respring your device through the XinaA15 app.
 
