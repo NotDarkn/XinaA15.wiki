@@ -99,7 +99,7 @@ This is because the unicode bugged out when trying to read Chinese file names.
 ‎ LinTui: 临退.png‎ ‎ 
 ‎ Settings Icon #2: 按钮.png‎ ‎ 
 ‎ Settings Background: 背景1.png‎ ‎ 
-‎ Homescreen Background: 背景.png‎ ‎ </code><br>4. After renaming them all, fully close XinaA15 and then re-open it.
+‎ Homescreen Background: 背景.png‎</code><br>4. After renaming them all, fully close XinaA15 and then re-open it.
 
 # Tweak-related Issues 
 
