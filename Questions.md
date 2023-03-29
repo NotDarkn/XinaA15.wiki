@@ -12,6 +12,7 @@ This is a page made to answer some quick questions about XinaA15. This includes 
 - [Why is XinaA15 so unstable?](https://github.com/NotDarkn/XinaA15/wiki/Questions#why-is-xinaa15-so-unstable)
 - [How often does XinaA15 update?](https://github.com/NotDarkn/XinaA15/wiki/Questions#how-often-does-xinaa15-update)
 - [Does XinaA15 require a computer to jailbreak or boot?](https://github.com/NotDarkn/XinaA15/wiki/Questions#does-xinaa15-require-a-computer-to-jailbreak-or-boot)
+- [Why won't my tweaks last after a reboot?](https://github.com/NotDarkn/XinaA15/wiki/Questions#why-wont-my-tweaks-last-after-a-reboot)
 - [Why are there two GitHubs for XinaA15?](https://github.com/NotDarkn/XinaA15/wiki/Questions#why-are-there-two-githubs-for-xinaa15)
 - [Why is there the wiki and normal guides? Can't I use one?](https://github.com/NotDarkn/XinaA15/wiki/Questions#why-is-there-the-wiki-and-normal-guides-cant-i-use-one)
 - [Who made this Wiki? Any people to credit?](https://github.com/NotDarkn/XinaA15/wiki/Questions#who-made-this-wiki-any-people-to-credit)
@@ -66,6 +67,10 @@ There isn't really a guaranteed answer for how often XinaA15 updates. It could u
 
 ### Does XinaA15 require a computer to jailbreak or boot?
 No, it doesn't! XinaA15 is a [semi-untethered jailbreak](https://ios.cfw.guide/types-of-jailbreak/#semi-untethered-jailbreaks) which allows you to install the jailbreak app on a phone, and also jailbreak on that phone. Not only that, but you can boot perfectly fine if your phone ever turns off or reboots.
+
+***
+### Why won't my tweaks last after a reboot?
+This is because **XinaA15 is a semi-untethered jailbreak.** This makes it where every time you reboot your device you will no longer be jailbroken. You will need to use an app to rejailbreak your device and then regain your tweaks.
 
 ***
 
