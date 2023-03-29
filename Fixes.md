@@ -211,23 +211,15 @@ This doesn't actually delete your apps, however it does make them disappear for 
 This is because the unicode bugged out when trying to read Chinese file names. 
 - **Reinstall the XinaA15 App:** <br>1. Open TrollStore<br>2. Tap XinaA15<br>3. Tap "Uninstall App" and "Uninstall"<br>4. Re-download the XinaA15 IPA<br>5. Re-install XinaA15.
 
-- **Rename The Files back to Normal:**
-1. Download & Install Filza File Manager (TrollStore or Tweak Version)
-2. Navigate to `/var/containers/Bundle/Application/XinaA15/XinaA12.app/Base.Iproj` 
-3. Rename the files back using the list below and this [Reference Picture](https://user-images.githubusercontent.com/73033672/222572362-d28accb9-c2b5-4861-bec3-cb612917c1bb.jpeg)
-
-```
-Settings Icon #1: 按钮1.png
-Ldrestart: 重启.png
-Respring: 注销.png
-Process Viewer: terminal.png
-Top (Header): 顶部.png
-LinTui: 临退.png
-Settings Icon #2: 按钮.png
-Settings Background: 背景1.png
-Homescreen Background: 背景.png
-```
-4. After renaming them all, fully close XinaA15 and then re-open it.
+- **Rename The Files back to Normal:** <br>1. Install Filza File Manager<br>2. Navigate to `/var/containers/Bundle/Application/XinaA15/XinaA12.app/Base.Iproj`<br>3. Rename the files back using the list below and this [Reference Picture](https://user-images.githubusercontent.com/73033672/222572362-d28accb9-c2b5-4861-bec3-cb612917c1bb.jpeg)<br><code>Settings Icon #1: 按钮1.png ‎ 
+‎ Ldrestart: 重启.png‎ ‎ 
+‎ Respring: 注销.png‎ ‎ 
+‎ Process Viewer: terminal.png‎ ‎ 
+‎ Top (Header): 顶部.png‎‎ ‎ 
+‎ LinTui: 临退.png‎ ‎ 
+‎ Settings Icon #2: 按钮.png‎ ‎ 
+‎ Settings Background: 背景1.png‎ ‎ 
+‎ Homescreen Background: 背景.png‎ ‎ </code><br>4. After renaming them all, fully close XinaA15 and then re-open it.
 
 ***
 ### Finished fixing XinaA15? Check out the _actual_ [FAQ](https://github.com/NotDarkn/XinaA15/wiki/Questions)
