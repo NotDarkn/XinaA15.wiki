@@ -209,39 +209,11 @@ When you have the `unclutter.anamy.gay` repo, have something installed from it, 
 
 ***
 
-### Turning off my phone makes the screen go black!
-For some odd rare cases, if you rejailbreak your phone with XinaA15 and then go to turn off your phone right after, the screen goes black. Follow the fix below.
-- **Force reboot your phone:** <br>1. Go to [Apple's Guide](https://support.apple.com/guide/iphone/force-restart-iphone-iph8903c3ee6) <br>2. Open the XinaA15 app<br>3. Tap `OpenJailbreak` to rejailbreak.
-
-***
-
-### XinaA15 states ["your jailbreak environment is lower than the latest version"](https://user-images.githubusercontent.com/73033672/221590481-c5a0cf9a-6123-498c-b69c-35c8910e6528.PNG)
-This happens when you're updating from versions lower than 1.1.7/latest, and because of that it'll state that you need to reinstall the environment.
-- **Enable `Reinstall the jailbreak environment` and re-jailbreak**: <br>1. Open the XinaA15 app<br>2. Tap the Gear icon (Settings)<br>3. Toggle `Reinstall the jailbreak environment`<br>4. Exit back to the main page<br>4. Tap "OpenJailbreak" or "Re-Jailbreak"
-
-***
-
 ### Tapping `Rebuild Icon Cache` in TrollStore deleted my jailbreak apps!
 This doesn't actually delete your apps, however it does make them disappear for a short period of time.
 - **Rebuild Icons in Saily**: <br>1. Install & Open Saily<br>2. Tap the gear icon (Settings)<br>3. Scroll down and tap the arrow for `Rebuild Icons`
 
 - **Reinstall the Apps**: <br>1. Open your package manager<br>2. Find the missing apps<br>3. Reinstall the apps
-
-***
-
-### XinaA15 UI is [gray and full of "Button"](https://user-images.githubusercontent.com/73033672/222571264-2c262959-96a1-4c21-8373-83ba4b8d1104.png)
-This is because the unicode bugged out when trying to read Chinese file names. 
-- **Reinstall the XinaA15 App:** <br>1. Open TrollStore<br>2. Tap XinaA15<br>3. Tap "Uninstall App" and "Uninstall"<br>4. Re-download the XinaA15 IPA<br>5. Re-install XinaA15.
-
-- **Rename The Files back to Normal:** <br>1. Install Filza File Manager<br>2. Navigate to `/var/containers/Bundle/Application/XinaA15/XinaA12.app/Base.Iproj`<br>3. Rename the files back using the list below and this [Reference Picture](https://user-images.githubusercontent.com/73033672/222572362-d28accb9-c2b5-4861-bec3-cb612917c1bb.jpeg)<br><code>Settings Icon #1: 按钮1.png ‎ 
-‎ Ldrestart: 重启.png‎ ‎ 
-‎ Respring: 注销.png‎ ‎ 
-‎ Process Viewer: terminal.png‎ ‎ 
-‎ Top (Header): 顶部.png‎‎ ‎ 
-‎ LinTui: 临退.png‎ ‎ 
-‎ Settings Icon #2: 按钮.png‎ ‎ 
-‎ Settings Background: 背景1.png‎ ‎ 
-‎ Homescreen Background: 背景.png‎ ‎ </code><br>4. After renaming them all, fully close XinaA15 and then re-open it.
 
 ***
 ### Finished fixing XinaA15? Check out the _actual_ [FAQ](https://github.com/NotDarkn/XinaA15/wiki/Questions)
