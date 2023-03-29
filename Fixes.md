@@ -59,14 +59,6 @@ This does not have a guaranteed fix as XinaA15 isn't the most stable jailbreak, 
 
 ***
 
-### Chinese or English box pops up on top! 
-You are in safe mode. This happens when you have bad tweaks, or (sometimes) you're installing too many things at once.
-- **Exit Safe Mode:** <br>1. Look at the top of your screen<br>2. Tap the text at the top to respring out of safe mode.
-
-- **If you re-enter Safe Mode**: <br>1. Open Sileo<br>2. Uninstall any tweaks you've recently installed.
-
-***
-
 ### XinaA15 broke auto-rotation!
 Main cause(s) of this could be because: You used Ldrestart, XinaA15 automatically did a Ldrestart, or you need to update XinaA15.
 - **Update XinaA15:** <br>Follow the update guide from [here](https://github.com/NotDarkn/XinaA15/wiki/Updating)
@@ -82,8 +74,36 @@ Unsure for what the reason for this is, however the fix is quite simple.
 - **Try rebooting:** <br>1. Reboot your device<br>2. Open the XinaA15 app<br> 3. Try jailbreaking again
 
 - **Try reopening:** <br>1. Fully close XinaA15 in the app switcher<br>2. Reopen the XinaA15 app<br>3. Try jailbreaking again
+***
+
+### Turning off my phone makes the screen go black!
+For some odd rare cases, if you rejailbreak your phone with XinaA15 and then go to turn off your phone right after, the screen goes black. Follow the fix below.
+- **Force reboot your phone:** <br>1. Go to [Apple's Guide](https://support.apple.com/guide/iphone/force-restart-iphone-iph8903c3ee6) <br>2. Open the XinaA15 app<br>3. Tap `OpenJailbreak` to rejailbreak.
+
+***
+
+### XinaA15 states ["your jailbreak environment is lower than the latest version"](https://user-images.githubusercontent.com/73033672/221590481-c5a0cf9a-6123-498c-b69c-35c8910e6528.PNG)
+This happens when you're updating from versions lower than 1.1.7/latest, and because of that it'll state that you need to reinstall the environment.
+- **Enable `Reinstall the jailbreak environment` and re-jailbreak**: <br>1. Open the XinaA15 app<br>2. Tap the Gear icon (Settings)<br>3. Toggle `Reinstall the jailbreak environment`<br>4. Exit back to the main page<br>4. Tap "OpenJailbreak" or "Re-Jailbreak"
+
+***
+
+### XinaA15 UI is [gray and full of "Button"](https://user-images.githubusercontent.com/73033672/222571264-2c262959-96a1-4c21-8373-83ba4b8d1104.png)
+This is because the unicode bugged out when trying to read Chinese file names. 
+- **Reinstall the XinaA15 App:** <br>1. Open TrollStore<br>2. Tap XinaA15<br>3. Tap "Uninstall App" and "Uninstall"<br>4. Re-download the XinaA15 IPA<br>5. Re-install XinaA15.
+
+- **Rename The Files back to Normal:** <br>1. Install Filza File Manager<br>2. Navigate to `/var/containers/Bundle/Application/XinaA15/XinaA12.app/Base.Iproj`<br>3. Rename the files back using the list below and this [Reference Picture](https://user-images.githubusercontent.com/73033672/222572362-d28accb9-c2b5-4861-bec3-cb612917c1bb.jpeg)<br><code>Settings Icon #1: 按钮1.png ‎ 
+‎ Ldrestart: 重启.png‎ ‎ 
+‎ Respring: 注销.png‎ ‎ 
+‎ Process Viewer: terminal.png‎ ‎ 
+‎ Top (Header): 顶部.png‎‎ ‎ 
+‎ LinTui: 临退.png‎ ‎ 
+‎ Settings Icon #2: 按钮.png‎ ‎ 
+‎ Settings Background: 背景1.png‎ ‎ 
+‎ Homescreen Background: 背景.png‎ ‎ </code><br>4. After renaming them all, fully close XinaA15 and then re-open it.
 
 *** 
+
 ### Tweaks do not take effect or work!
 This is either a case of an incompatible tweak or you haven't respringed your device yet.
 - **Respring your device**: <br>1. Open the XinaA15 app<br>2. Tap `Respring`
@@ -103,6 +123,13 @@ Sileo can fail to open when you aren't jailbroken or Sileo is broken.
 ### Tweaks disappeared upon rebooting!
 This is because XinaA15 is a **semi-untethered jailbreak.** You must rejailbreak to regain your tweaks.
 - **Rejailbreak:** <br>1. Open XinaA15<br>2. Tap `OpenJailbreak`<br>3. Press `OK` when `Process is about to be completed` pops up.<br>4. Check Sileo
+***
+
+### Chinese or English box pops up on top! 
+You are in safe mode. This happens when you have bad tweaks, or (sometimes) you're installing too many things at once.
+- **Exit Safe Mode:** <br>1. Look at the top of your screen<br>2. Tap the text at the top to respring out of safe mode.
+
+- **If you re-enter Safe Mode**: <br>1. Open Sileo<br>2. Uninstall any tweaks you've recently installed.
 
 ***
 
