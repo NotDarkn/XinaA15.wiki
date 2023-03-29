@@ -147,8 +147,6 @@ This is a rare occurence that can happen with tweaks like BigSurCenter and CCSup
 
 # Miscellaneous Issues
 
-***
-
 ### Sileo fails to open or crashes!
 Sileo can fail to open when you aren't jailbroken or Sileo is broken.
 - **Try rejailbreaking the device**: <br>1. Reboot your device<br>2. Open the XinaA15 app.<br>3. Tap `OpenJailbreak`
