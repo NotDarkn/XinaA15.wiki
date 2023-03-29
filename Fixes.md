@@ -10,7 +10,6 @@ If the fixes do not work, ask for support in the [XinaA15 Support Server](https:
 - [XinaA15 reboots randomly!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#xinaa15-reboots-randomly)
 - [XinaA15 broke auto-rotation!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#xinaa15-broke-auto-rotation)
 - [XinaA15 app is stuck jailbreaking!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#xinaa15-app-is-stuck-jailbreaking)
-- [XinaA15 won't let me update the 35+ packages!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#xinaa15-wont-let-me-update-the-35-packages)
 - [Turning off my phone makes the screen go black!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#turning-off-my-phone-makes-the-screen-go-black)
 - [XinaA15 states "your jailbreak environment is lower than the latest"](https://github.com/NotDarkn/XinaA15/wiki/Fixes#xinaa15-states-your-jailbreak-environment-is-lower-than-the-latest-version)
 - [XinaA15 UI is all just gray and full of "Button"](https://github.com/NotDarkn/XinaA15/wiki/Fixes#xinaa15-ui-is-all-just-gray-and-full-of-button)
@@ -19,6 +18,7 @@ If the fixes do not work, ask for support in the [XinaA15 Support Server](https:
 - [Tweaks do not take effect or work!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#tweaks-do-not-take-effect-or-work)
 - [Tweaks disappeared upon rebooting!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#tweaks-disappeared-upon-rebooting)
 - [Chinese or English box pops up on top!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#chinese-or-english-box-pops-up-on-top)
+- [Sileo won't let me update the 35+ packages!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#sileo-wont-let-me-update-the-35-packages)
 - [Error "Depends firmware" appeared!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#error-depends-firmware-appeared)
 - [Installing a previously working tweak froze my phone!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#installing-a-previously-working-tweak-froze-my-phone)
 
@@ -36,32 +36,10 @@ If the fixes do not work, ask for support in the [XinaA15 Support Server](https:
 
 ***
 
-### Tweaks do not take effect or work!
-This is either a case of an incompatible tweak or you haven't respringed your device yet.
-- **Respring your device**: <br>1. Open the XinaA15 app<br>2. Tap `Respring`
-
-- **Incompatible Tweak**: <br>1. Open Sileo (or Saily)<br>2. Check the tweak's depiction/changelogs, make sure it supports iOS 15 & XinaA15. 
-
-***
-
-### Sileo fails to open or crashes!
-Sileo can fail to open when you aren't jailbroken or Sileo is broken.
-- **Try rejailbreaking the device**: <br>1. Reboot your device<br>2. Open the XinaA15 app.<br>3. Tap `OpenJailbreak`
-
-- **Try reinstalling Sileo**: <br>1. Download Sileo: Xina from [here](https://github.com/Sileo/Sileo/releases)<br>2. Uninstall the old Sileo from TrollStore<br>3. Install the new Sileo: Xina IPA in TrollStore<br>4. Launch Sileo from your Home Screen.
-
-***
-
+## XinaA15-related Issues
 ### XinaA15 is broken!
 This most likely happened because you updated the 40+ packages.
 - **Try reinstalling the jailbreak environment**: <br>1. Reboot your device.<br>2. Open the XinaA15 app<br>3. Go into Settings and enable `Reinstall the jailbreak environment`<br>4. Tap `OpenJailbreak`
-
-
-***
-
-### Tweaks disappeared upon rebooting!
-This is because XinaA15 is a **semi-untethered jailbreak.** You must rejailbreak to regain your tweaks.
-- **Rejailbreak:** <br>1. Open XinaA15<br>2. Tap `OpenJailbreak`<br>3. Press `OK` when `Process is about to be completed` pops up.<br>4. Check Sileo
 
 ***
 
@@ -105,6 +83,27 @@ Unsure for what the reason for this is, however the fix is quite simple.
 
 - **Try reopening:** <br>1. Fully close XinaA15 in the app switcher<br>2. Reopen the XinaA15 app<br>3. Try jailbreaking again
 
+*** 
+### Tweaks do not take effect or work!
+This is either a case of an incompatible tweak or you haven't respringed your device yet.
+- **Respring your device**: <br>1. Open the XinaA15 app<br>2. Tap `Respring`
+
+- **Incompatible Tweak**: <br>1. Open Sileo (or Saily)<br>2. Check the tweak's depiction/changelogs, make sure it supports iOS 15 & XinaA15. 
+
+***
+
+### Sileo fails to open or crashes!
+Sileo can fail to open when you aren't jailbroken or Sileo is broken.
+- **Try rejailbreaking the device**: <br>1. Reboot your device<br>2. Open the XinaA15 app.<br>3. Tap `OpenJailbreak`
+
+- **Try reinstalling Sileo**: <br>1. Download Sileo: Xina from [here](https://github.com/Sileo/Sileo/releases)<br>2. Uninstall the old Sileo from TrollStore<br>3. Install the new Sileo: Xina IPA in TrollStore<br>4. Launch Sileo from your Home Screen.
+
+***
+
+### Tweaks disappeared upon rebooting!
+This is because XinaA15 is a **semi-untethered jailbreak.** You must rejailbreak to regain your tweaks.
+- **Rejailbreak:** <br>1. Open XinaA15<br>2. Tap `OpenJailbreak`<br>3. Press `OK` when `Process is about to be completed` pops up.<br>4. Check Sileo
+
 ***
 
 ### Sileo shows "error 522"
@@ -134,7 +133,7 @@ In the new versions of Sileo: Xina, they disabled installing or removing package
 
 ***
 
-### XinaA15 won't let me update the 35+ packages!
+### Sileo won't let me update the 35+ packages!
 Don't update any of those packages when using version `1.1.5` or higher, this will break the jailbreak.
 - **Already upgraded:** <br> 1. Reboot your device.<br>2. Open the XinaA15 app.<br> 3. Go into Settings and enable `Reinstall the jailbreak environment`<br>4. Tap `OpenJailbreak` 
 
