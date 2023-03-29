@@ -102,7 +102,7 @@ This is because the unicode bugged out when trying to read Chinese file names.
 ‎ Settings Background: 背景1.png‎ ‎ 
 ‎ Homescreen Background: 背景.png‎ ‎ </code><br>4. After renaming them all, fully close XinaA15 and then re-open it.
 
-*** 
+# Tweak-related Issues 
 
 ### Tweaks do not take effect or work!
 This is either a case of an incompatible tweak or you haven't respringed your device yet.
@@ -112,17 +112,10 @@ This is either a case of an incompatible tweak or you haven't respringed your de
 
 ***
 
-### Sileo fails to open or crashes!
-Sileo can fail to open when you aren't jailbroken or Sileo is broken.
-- **Try rejailbreaking the device**: <br>1. Reboot your device<br>2. Open the XinaA15 app.<br>3. Tap `OpenJailbreak`
-
-- **Try reinstalling Sileo**: <br>1. Download Sileo: Xina from [here](https://github.com/Sileo/Sileo/releases)<br>2. Uninstall the old Sileo from TrollStore<br>3. Install the new Sileo: Xina IPA in TrollStore<br>4. Launch Sileo from your Home Screen.
-
-***
-
 ### Tweaks disappeared upon rebooting!
 This is because XinaA15 is a **semi-untethered jailbreak.** You must rejailbreak to regain your tweaks.
 - **Rejailbreak:** <br>1. Open XinaA15<br>2. Tap `OpenJailbreak`<br>3. Press `OK` when `Process is about to be completed` pops up.<br>4. Check Sileo
+
 ***
 
 ### Chinese or English box pops up on top! 
@@ -130,6 +123,37 @@ You are in safe mode. This happens when you have bad tweaks, or (sometimes) you'
 - **Exit Safe Mode:** <br>1. Look at the top of your screen<br>2. Tap the text at the top to respring out of safe mode.
 
 - **If you re-enter Safe Mode**: <br>1. Open Sileo<br>2. Uninstall any tweaks you've recently installed.
+
+***
+
+### Sileo won't let me update the 35+ packages!
+Don't update any of those packages when using version `1.1.5` or higher, this will break the jailbreak.
+- **Already upgraded:** <br> 1. Reboot your device.<br>2. Open the XinaA15 app.<br> 3. Go into Settings and enable `Reinstall the jailbreak environment`<br>4. Tap `OpenJailbreak` 
+
+***
+
+### Error "Depends firmware" appeared!
+- **Update XinaA15 to version** `1.1.4` or higher: <br>Follow the update guide [here](https://github.com/NotDarkn/XinaA15/wiki/Updating).
+
+- **Update Sileo: Xina** <br>1. Download from [here](https://github.com/Sileo/Sileo/releases)<br>2. Install the IPA through TrollStore<br>3. Check your Home Screen.
+
+***
+
+### Installing a previously working tweak froze my phone!
+This is a rare occurence that can happen with tweaks like BigSurCenter and CCSupport.
+- **Enable Safe Mode and Uninstall Your Tweak**: <br>1. Reboot your device<br>2. Open the XinaA15 app<br>3. Tap `OpenJailbreak`<br>4. Tap `Cancel` to enter Safe Mode<br>5. Uninstall your tweak in a package mananger<br>6. Tap `ldrestart` in the XinaA15 app to exit out of safe mode.
+
+- **Reinstall the jailbreak environment**: <br>1. Reboot your device <br>2. Open the XinaA15 app<br>3. Tap the gear icon (Settings)<br> 4. Enable `Reinstall the jailbreak environment`<br>5. Tap `OpenJailbreak`<br>6. Tap `OK` after it finished.
+
+# Miscellaneous Issues
+
+***
+
+### Sileo fails to open or crashes!
+Sileo can fail to open when you aren't jailbroken or Sileo is broken.
+- **Try rejailbreaking the device**: <br>1. Reboot your device<br>2. Open the XinaA15 app.<br>3. Tap `OpenJailbreak`
+
+- **Try reinstalling Sileo**: <br>1. Download Sileo: Xina from [here](https://github.com/Sileo/Sileo/releases)<br>2. Uninstall the old Sileo from TrollStore<br>3. Install the new Sileo: Xina IPA in TrollStore<br>4. Launch Sileo from your Home Screen.
 
 ***
 
@@ -160,22 +184,9 @@ In the new versions of Sileo: Xina, they disabled installing or removing package
 
 ***
 
-### Sileo won't let me update the 35+ packages!
-Don't update any of those packages when using version `1.1.5` or higher, this will break the jailbreak.
-- **Already upgraded:** <br> 1. Reboot your device.<br>2. Open the XinaA15 app.<br> 3. Go into Settings and enable `Reinstall the jailbreak environment`<br>4. Tap `OpenJailbreak` 
-
-***
-
 ### Errors "Could not find release file", "Didn't find architecture" appeared!
 - **Use a different repo.** <br>
 - **Wait for the repo to support Rootless targets.**
-
-***
-
-### Error "Depends firmware" appeared!
-- **Update XinaA15 to version** `1.1.4` or higher: <br>Follow the update guide [here](https://github.com/NotDarkn/XinaA15/wiki/Updating).
-
-- **Update Sileo: Xina** <br>1. Download from [here](https://github.com/Sileo/Sileo/releases)<br>2. Install the IPA through TrollStore<br>3. Check your Home Screen.
 
 ***
 
@@ -209,14 +220,6 @@ For some odd rare cases, if you rejailbreak your phone with XinaA15 and then go 
 ### XinaA15 states ["your jailbreak environment is lower than the latest version"](https://user-images.githubusercontent.com/73033672/221590481-c5a0cf9a-6123-498c-b69c-35c8910e6528.PNG)
 This happens when you're updating from versions lower than 1.1.7/latest, and because of that it'll state that you need to reinstall the environment.
 - **Enable `Reinstall the jailbreak environment` and re-jailbreak**: <br>1. Open the XinaA15 app<br>2. Tap the Gear icon (Settings)<br>3. Toggle `Reinstall the jailbreak environment`<br>4. Exit back to the main page<br>4. Tap "OpenJailbreak" or "Re-Jailbreak"
-
-***
-
-### Installing a previously working tweak froze my phone!
-This is a rare occurence that can happen with tweaks like BigSurCenter and CCSupport.
-- **Enable Safe Mode and Uninstall Your Tweak**: <br>1. Reboot your device<br>2. Open the XinaA15 app<br>3. Tap `OpenJailbreak`<br>4. Tap `Cancel` to enter Safe Mode<br>5. Uninstall your tweak in a package mananger<br>6. Tap `ldrestart` in the XinaA15 app to exit out of safe mode.
-
-- **Reinstall the jailbreak environment**: <br>1. Reboot your device <br>2. Open the XinaA15 app<br>3. Tap the gear icon (Settings)<br> 4. Enable `Reinstall the jailbreak environment`<br>5. Tap `OpenJailbreak`<br>6. Tap `OK` after it finished.
 
 ***
 
