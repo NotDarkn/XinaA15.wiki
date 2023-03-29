@@ -11,16 +11,16 @@ If the fixes do not work, ask for support in the [XinaA15 Support Server](https:
 - [XinaA15 broke auto-rotation!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#xinaa15-broke-auto-rotation)
 - [XinaA15 app is stuck jailbreaking!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#xinaa15-app-is-stuck-jailbreaking)
 - [XinaA15 won't let me update the 35+ packages!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#xinaa15-wont-let-me-update-the-35-packages)
-- [Turning off my phone after rejailbreaking makes my phone go black!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#turning-off-my-phone-after-rejailbreaking-makes-my-phone-go-black)
-- [The latest XinaA15 app states that "your jailbreak enivronment is lower than the latest"](https://github.com/NotDarkn/XinaA15/wiki/Fixes#the-latest-xinaa15-app-states-that-your-jailbreak-environment-is-lower-than-the-latest-version)
-- [Installing XinaA15 v1.1.7.1 is all just gray and full of "Button"](https://github.com/NotDarkn/XinaA15/wiki/Fixes#installing-xinaa15-v1171-is-all-just-gray-and-full-of-button)
+- [Turning off my phone makes the screen go black!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#turning-off-my-phone-makes-the-screen-go-black)
+- [XinaA15 states "your jailbreak environment is lower than the latest"](https://github.com/NotDarkn/XinaA15/wiki/Fixes#xinaa15-states-your-jailbreak-environment-is-lower-than-the-latest-version)
+- [XinaA15 UI is all just gray and full of "Button"](https://github.com/NotDarkn/XinaA15/wiki/Fixes#xinaa15-ui-is-all-just-gray-and-full-of-button)
 
 ## Table of Contents: Tweaks
 - [Tweaks do not take effect or work!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#tweaks-do-not-take-effect-or-work)
 - [Tweaks disappeared upon rebooting!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#tweaks-disappeared-upon-rebooting)
 - [Chinese or English box pops up on top!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#chinese-or-english-box-pops-up-on-top)
 - [Error "Depends firmware" appeared!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#error-depends-firmware-appeared)
-- [After installing a tweak that worked on a previous version of XinaA15, it freezes my phone after using it!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#after-installing-a-tweak-that-worked-on-a-previous-version-of-xinaa15-it-freezes-my-phone-after-using-it)
+- [Installing a previously working tweak froze my phone!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#installing-a-previously-working-tweak-froze-my-phone)
 
 ## Table of Contents: Miscellaneous
 - [Sileo fails to open or crashes!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#sileo-fails-to-open-or-crashes)
@@ -174,19 +174,19 @@ When you have the `unclutter.anamy.gay` repo, have something installed from it, 
 
 ***
 
-### Turning off my phone after rejailbreaking makes my phone go black!
+### Turning off my phone makes the screen go black!
 For some odd rare cases, if you rejailbreak your phone with XinaA15 and then go to turn off your phone right after, the screen goes black. Follow the fix below.
 - **Force reboot your phone:** <br>1. Go to [Apple's Guide](https://support.apple.com/guide/iphone/force-restart-iphone-iph8903c3ee6) <br>2. Open the XinaA15 app<br>3. Tap `OpenJailbreak` to rejailbreak.
 
 ***
 
-### The latest XinaA15 app states that ["your jailbreak environment is lower than the latest version"](https://user-images.githubusercontent.com/73033672/221590481-c5a0cf9a-6123-498c-b69c-35c8910e6528.PNG)
+### XinaA15 states ["your jailbreak environment is lower than the latest version"](https://user-images.githubusercontent.com/73033672/221590481-c5a0cf9a-6123-498c-b69c-35c8910e6528.PNG)
 This happens when you're updating from versions lower than 1.1.7/latest, and because of that it'll state that you need to reinstall the environment.
 - **Enable `Reinstall the jailbreak environment` and re-jailbreak**: <br>1. Open the XinaA15 app<br>2. Tap the Gear icon (Settings)<br>3. Toggle `Reinstall the jailbreak environment`<br>4. Exit back to the main page<br>4. Tap "OpenJailbreak" or "Re-Jailbreak"
 
 ***
 
-### After installing a tweak that worked on a previous version of XinaA15, it freezes my phone after using it!
+### Installing a previously working tweak froze my phone!
 This is a rare occurence that can happen with tweaks like BigSurCenter and CCSupport.
 - **Enable Safe Mode and Uninstall Your Tweak**: <br>1. Reboot your device<br>2. Open the XinaA15 app<br>3. Tap `OpenJailbreak`<br>4. Tap `Cancel` to enter Safe Mode<br>5. Uninstall your tweak in a package mananger<br>6. Tap `ldrestart` in the XinaA15 app to exit out of safe mode.
 
@@ -202,7 +202,7 @@ This doesn't actually delete your apps, however it does make them disappear for 
 
 ***
 
-### Installing XinaA15 v1.1.7.1 is all just [gray and full of "Button"](https://user-images.githubusercontent.com/73033672/222571264-2c262959-96a1-4c21-8373-83ba4b8d1104.png)
+### XinaA15 UI is [gray and full of "Button"](https://user-images.githubusercontent.com/73033672/222571264-2c262959-96a1-4c21-8373-83ba4b8d1104.png)
 This is because the unicode bugged out when trying to read Chinese file names. 
 - **Reinstall the XinaA15 App:** <br>1. Open TrollStore<br>2. Tap XinaA15<br>3. Tap "Uninstall App" and "Uninstall"<br>4. Re-download the XinaA15 IPA<br>5. Re-install XinaA15.
 
