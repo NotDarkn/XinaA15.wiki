@@ -36,7 +36,7 @@ If the fixes do not work, ask for support in the [XinaA15 Support Server](https:
 
 ***
 
-## XinaA15-related Issues
+# XinaA15-related Issues
 ### XinaA15 is broken!
 This most likely happened because you updated the 40+ packages.
 - **Try reinstalling the jailbreak environment**: <br>1. Reboot your device.<br>2. Open the XinaA15 app<br>3. Go into Settings and enable `Reinstall the jailbreak environment`<br>4. Tap `OpenJailbreak`
