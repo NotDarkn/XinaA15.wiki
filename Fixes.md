@@ -5,9 +5,9 @@ XinaA15 is a jailbreak that is in **public beta** and is still **in-development*
 If the fixes do not work, ask for support in the [XinaA15 Support Server](https://discord.gg/xina-a15) or report issues to the [GitHub Issues](https://github.com/jacksight/xina520_official_jailbreak/issues).
 
 ## Table of Contents: XinaA15
-- [What can I do if the jailbreak is broken?](https://github.com/NotDarkn/XinaA15/wiki/Fixes#what-can-i-do-if-the-jailbreak-is-broken)
-- [Why does XinaA15 keep respringing randomly?](https://github.com/NotDarkn/XinaA15/wiki/Fixes#why-does-XinaA15-keep-respringing-randomly)
-- [Why does XinaA15 keep rebooting randomly?](https://github.com/NotDarkn/XinaA15/wiki/Fixes#why-does-xinaa15-keep-rebooting-randomly)
+- [XinaA15 is broken!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#xinaa15-is-broken)
+- [XinaA15 resprings randomly!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#xinaa15-resprings-randomly)
+- [XinaA15 reboots randomly!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#xinaa15-reboots-randomly)
 - [Why does XinaA15 respring & show colored Chinese text at the top?](https://github.com/NotDarkn/XinaA15/wiki/Fixes#why-does-xinaa15-respring--show-colored-chinese-text-at-the-top)
 - [Why does XinaA15 break rotation on my device?](https://github.com/NotDarkn/XinaA15/wiki/Fixes#why-does-xinaa15-break-rotation-on-my-device)
 - [Why does XinaA15 get stuck when jailbreaking?](https://github.com/NotDarkn/XinaA15/wiki/Fixes#why-does-xinaa15-get-stuck-when-jailbreaking)
@@ -17,14 +17,14 @@ If the fixes do not work, ask for support in the [XinaA15 Support Server](https:
 
 ## Table of Contents: Tweaks
 - [Tweaks do not take effect or work!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#tweaks-do-not-take-effect-or-work)
-- [Why did my tweaks disappear after a reboot?](https://github.com/NotDarkn/XinaA15/wiki/Fixes#why-did-my-tweaks-disappear-after-a-reboot)
+- [Tweaks disappeared upon rebooting!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#tweaks-disappeared-upon-rebooting)
 - [When installing tweaks, I get the error "depends firmware"](https://github.com/NotDarkn/XinaA15/wiki/Fixes#when-installing-tweaks-i-get-the-error-depends-firmware)
 - [When installing RocketBootstrap from apt.xina.vip, I get "Failed with status 404"](https://github.com/NotDarkn/XinaA15/wiki/Fixes#when-installing-rocketbootstrap-from-aptxinavip-i-get-failed-with-status-404)
 - [Installing a tweak on Sileo I get the error "An unknown error occured... Problem with /var/.../lists/unclutter.anamy.gay"](https://github.com/NotDarkn/XinaA15/wiki/Fixes#installing-a-tweak-on-sileo-i-get-the-error-an-unknown-error-occured-problem-with-varlistsunclutteranamygay)
 - [After installing a tweak that worked on a previous version of XinaA15, it freezes my phone after using it!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#after-installing-a-tweak-that-worked-on-a-previous-version-of-xinaa15-it-freezes-my-phone-after-using-it)
 
 ## Table of Contents: Miscellaneous
-- [What can I do if Sileo won't open?](https://github.com/NotDarkn/XinaA15/wiki/Fixes#what-can-i-do-if-sileo-wont-open)
+- [Sileo fails to open or crashes!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#sileo-fails-to-open-or-crashes)
 - [What do I do if I get "error 522" in Sileo?](https://github.com/NotDarkn/XinaA15/wiki/Fixes#what-do-i-do-if-i-get-error-522-in-sileo)
 - [Why can't I log into my accounts in Sileo?](https://github.com/NotDarkn/XinaA15/wiki/Fixes#why-cant-i-log-into-my-accounts-in-sileo)
 - [Using Sileo: Xina Beta 4 (or higher), why can't I get the Filza dependencies from the Procursus repo?](https://github.com/NotDarkn/XinaA15/wiki/Fixes#using-sileo-xina-beta-4-or-higher-why-cant-i-get-the-filza-dependencies-from-the-procursus-repo)
@@ -44,33 +44,36 @@ This is either a case of an incompatible tweak or you haven't respringed your de
 
 ***
 
-### What can I do if Sileo won't open?
+### Sileo fails to open or crashes!
+Sileo can fail to open when you aren't jailbroken or Sileo is broken.
 - **Try rejailbreaking the device**: <br>1. Reboot your device<br>2. Open the XinaA15 app.<br>3. Tap `OpenJailbreak`
 
 - **Try reinstalling Sileo**: <br>1. Download Sileo: Xina from [here](https://github.com/Sileo/Sileo/releases)<br>2. Uninstall the old Sileo from TrollStore<br>3. Install the new Sileo: Xina IPA in TrollStore<br>4. Launch Sileo from your Home Screen.
 
 ***
 
-### What can I do if the jailbreak is broken?
+### XinaA15 is broken!
+This most likely happened because you updated the 40+ packages.
 - **Try reinstalling the jailbreak environment**: <br>1. Reboot your device.<br>2. Open the XinaA15 app<br>3. Go into Settings and enable `Reinstall the jailbreak environment`<br>4. Tap `OpenJailbreak`
 
 
 ***
 
-### Why did my tweaks disappear after a reboot?
+### Tweaks disappeared upon rebooting!
 This is because XinaA15 is a **semi-untethered jailbreak.** You must rejailbreak to regain your tweaks.
 - **Rejailbreak:** <br>1. Open XinaA15<br>2. Tap `OpenJailbreak`<br>3. Press `OK` when `Process is about to be completed` pops up.<br>4. Check Sileo
 
 ***
 
-### Why does XinaA15 keep respringing randomly?
+### XinaA15 resprings randomly!
+This is a problem with your tweaks or XinaA15.
 - **Uninstall recently installed tweaks:** <br>1. Open Sileo (or Saily)<br>2. Go to Packages<br>3. Delete any recently installed tweaks.
 
 - **Try fixing the dylib**: <br>1. Open the XinaA15 app<br>2. Go into Settings and tap `Fixdylib`<br>3. Wait for a message to say `Tips: Repair of dylib completed!`
 
 ***
 
-### Why does XinaA15 keep rebooting randomly?
+### XinaA15 reboots randomly!
 This does not have a guaranteed fix as XinaA15 isn't the most stable jailbreak, however you can still try the fixes below.
 - **Update XinaA15**: <br>Learn how to update [here](https://github.com/NotDarkn/XinaA15/wiki/Updating).
 
