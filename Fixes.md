@@ -20,8 +20,6 @@ If the fixes do not work, ask for support in the [XinaA15 Support Server](https:
 - [Tweaks disappeared upon rebooting!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#tweaks-disappeared-upon-rebooting)
 - [Chinese or English box pops up on top!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#chinese-or-english-box-pops-up-on-top)
 - [Error "Depends firmware" appeared!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#error-depends-firmware-appeared)
-- [When installing RocketBootstrap from apt.xina.vip, I get "Failed with status 404"](https://github.com/NotDarkn/XinaA15/wiki/Fixes#when-installing-rocketbootstrap-from-aptxinavip-i-get-failed-with-status-404)
-- [Installing a tweak on Sileo I get the error "An unknown error occured... Problem with /var/.../lists/unclutter.anamy.gay"](https://github.com/NotDarkn/XinaA15/wiki/Fixes#installing-a-tweak-on-sileo-i-get-the-error-an-unknown-error-occured-problem-with-varlistsunclutteranamygay)
 - [After installing a tweak that worked on a previous version of XinaA15, it freezes my phone after using it!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#after-installing-a-tweak-that-worked-on-a-previous-version-of-xinaa15-it-freezes-my-phone-after-using-it)
 
 ## Table of Contents: Miscellaneous
@@ -31,8 +29,9 @@ If the fixes do not work, ask for support in the [XinaA15 Support Server](https:
 - [Cannot get Filza dependencies from Sileo!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#cannot-get-filza-dependencies-from-sileo)
 - [TrollStore downgraded to 1.3.5!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#trollstore-downgraded-to-135)
 - [Errors "Could not find release file", "Didn't find architecture" appeared!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#errors-could-not-find-release-file-didnt-find-architecture-appeared)
-- [Why doesn't Sileo automatically respring or reboot the device?](https://github.com/NotDarkn/XinaA15/wiki/Fixes#why-doesnt-sileo-automatically-respring-or-reboot-the-device)
-- [When installing XinaA15 through TrollStore, the error "Install Error 173" pops up.](https://github.com/NotDarkn/XinaA15/wiki/Fixes#when-installing-xinaa15-through-trollstore-the-error-install-error-173-pops-up)
+- [Sileo won't respring the device automatically!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#Sileo-wont-respring-the-device-automatically)
+- [TrollStore "Install Error 173" appeared!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#trollstore-error-install-error-173-appeared)
+- [Sileo error "An unknown error occurred... Problem with /var/.../lists/unclutter.anamy.gay" appeared!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#]sileo-error-an-unknown-error-occured-problem-with-varlistsunclutteranamygay-appeared)
 - [Tapping Rebuild Icon Cache in TrollStore deleted my jailbreak apps!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#tapping-rebuild-icon-cache-in-trollstore-deleted-my-jailbreak-apps)
 
 ***
@@ -154,19 +153,14 @@ Don't update any of those packages when using version `1.1.5` or higher, this wi
 
 ***
 
-### When installing RocketBootstrap from `apt.xina.vip`, I get `Failed with status 404`
-- **Install the `RocketBootstrap.deb`:** <br> 1. Download RocketBootstrap [here](https://github.com/zhuxinlang/zhuxinlang.github.io/blob/main/debs/com.rpetrich.rocketbootstrap_1.0.10~beta2_iphoneos-arm.deb)<br>2. Open the .deb in Sileo<br>3. Install RocketBootstrap<br>4. Respring your device through the XinaA15 app or anything else.
-
-***
-
-### Why doesn't Sileo automatically respring or reboot the device?
+### Sileo won't respring the device automatically!
 - **Install Sileo: Nightly by a repo:** <br>1. Open your Package Manager<br>2. Go to Sources and add [Amy's Repo](https://repo.anamy.gay/)<br>3. Go into the Repo and install "Sileo (Nightly Channel)"<br>4. Check your Home Screen.
 
 - **Install the Sileo: Nightly by a .deb:** <br>1. Go to the [Sileo: Xina GitHub](https://github.com/Sileo/Sileo/releases)<br>2. Download the `org.coolstar.sileonightly.deb` in the releases<br>3. Open the .deb in Filza or a package manager<br>4. Install Sileo: Nightly and check your home screen.
 
 ***
 
-### When installing XinaA15 through TrollStore, the error ["Install Error 173"](https://user-images.githubusercontent.com/73033672/216380882-1e6dc245-65f1-42ed-b1e1-18a55e624aa9.png) pops up.
+### TrollStore ["Install Error 173"](https://user-images.githubusercontent.com/73033672/216380882-1e6dc245-65f1-42ed-b1e1-18a55e624aa9.png) appeared!
 You are currently missing Idid on TrollStore, this can be simply installed however.
 - **Install TrollStore `1.5.0` or later:** <br>1. Download the latest TrollStore.tar from [here](https://github.com/opa334/TrollStore/releases)<br>2. Open the .tar with TrollStore<br>3. Let it automatically update for you.
 
@@ -174,7 +168,7 @@ You are currently missing Idid on TrollStore, this can be simply installed howev
 
 ***
 
-### Installing a tweak on Sileo I get the error ["An unknown error occured... Problem with /var/.../lists/unclutter.anamy.gay"](https://user-images.githubusercontent.com/73033672/216381984-1b05b9cc-4da6-40c8-b402-623b82360457.jpg)
+### Sileo error ["An unknown error occurred... Problem with /var/.../lists/unclutter.anamy.gay"](https://user-images.githubusercontent.com/73033672/216381984-1b05b9cc-4da6-40c8-b402-623b82360457.jpg) appeared!
 When you have the `unclutter.anamy.gay` repo, have something installed from it, and refresh it with no internet, installing anything will break. You can fix this by:
 - **Remove the repo or/and re-add it:** <br>1. Open your Package Manager.<br>2. Go to Sources<br>3.  Tap `Edit` <br>4. Remove the **RepoUnclutter** Repo<br>5. Try installing your tweak again.
 
