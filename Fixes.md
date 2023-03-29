@@ -16,7 +16,7 @@ If the fixes do not work, ask for support in the [XinaA15 Support Server](https:
 - [Installing XinaA15 v1.1.7.1 is all just gray and full of "Button"](https://github.com/NotDarkn/XinaA15/wiki/Fixes#installing-xinaa15-v1171-is-all-just-gray-and-full-of-button)
 
 ## Table of Contents: Tweaks
-- [Why are my tweaks not working or taking effect?](https://github.com/NotDarkn/XinaA15/wiki/Fixes#why-are-my-tweaks-not-working-or-taking-effect)
+- [Tweaks do not take effect or work!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#tweaks-do-not-take-effect-or-work)
 - [Why did my tweaks disappear after a reboot?](https://github.com/NotDarkn/XinaA15/wiki/Fixes#why-did-my-tweaks-disappear-after-a-reboot)
 - [When installing tweaks, I get the error "depends firmware"](https://github.com/NotDarkn/XinaA15/wiki/Fixes#when-installing-tweaks-i-get-the-error-depends-firmware)
 - [When installing RocketBootstrap from apt.xina.vip, I get "Failed with status 404"](https://github.com/NotDarkn/XinaA15/wiki/Fixes#when-installing-rocketbootstrap-from-aptxinavip-i-get-failed-with-status-404)
@@ -36,7 +36,7 @@ If the fixes do not work, ask for support in the [XinaA15 Support Server](https:
 
 ***
 
-### Why are my tweaks not working or taking effect?
+### Tweaks do not take effect or work!
 This is either a case of an incompatible tweak or you haven't respringed your device yet.
 - **Respring your device**: <br>1. Open the XinaA15 app<br>2. Tap `Respring`
 
