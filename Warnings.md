@@ -6,6 +6,7 @@ Make sure that your device and version are compatible with XinaA15 as found in t
 
 ***
 ### List of Warnings
+> _Click on the arrows for more information._
 <details><summary>XinaA15 is a <b>rootless jailbreak.</b></summary>
 Many tweaks will be unsupported unless they're updated to support rootless + iOS 15. Always check with tweak compatibility lists, other people, and the depiction of the tweak to confirm it works.</details>
 
@@ -20,7 +21,7 @@ Since XinaA15 installs tweaks at a directory different than root, it can cause i
 
 ***
 ### Encounterable Issues
-All of these issues are the worst case scenarios and possibly won't happen to most, however it can still occur.
+> _Click on the arrows for more information._
 
 <details><summary><b><a href=https://ios.cfw.guide/troubleshooting#bootloops>Device Bootlooping</a></b></summary>
 If your device is stuck on an Apple Logo or it keeps repeating the Apple Logo, you are stuck in a bootloop.</details>
@@ -36,7 +37,8 @@ Installing bad tweaks, upgrading the 40+ packages, or anything else dangerous, i
 
 ***
 ### Preventing Damage
-If you wish to reduce the amount of damage that encounters on your device, this list can help with that.
+> _Click on the arrows for more information._
+
 <details><summary><b><a href=https://support.apple.com/en-us/HT203977>Backup your device.</a></b></summary>
 You can use iTunes on Windows or Finder on macOS to backup your device locally. You can also use iCloud to backup your device on the cloud.</details>
 
