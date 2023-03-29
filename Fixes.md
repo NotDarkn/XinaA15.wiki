@@ -24,6 +24,7 @@ If the fixes do not work, ask for support in the [XinaA15 Support Server](https:
 - [After installing a tweak that worked on a previous version of XinaA15, it freezes my phone after using it!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#after-installing-a-tweak-that-worked-on-a-previous-version-of-xinaa15-it-freezes-my-phone-after-using-it)
 
 ## Table of Contents: Miscellaneous
+- [What can I do if Sileo won't open?](https://github.com/NotDarkn/XinaA15/wiki/Fixes#what-can-i-do-if-sileo-wont-open)
 - [What do I do if I get "error 522" in Sileo?](https://github.com/NotDarkn/XinaA15/wiki/Fixes#what-do-i-do-if-i-get-error-522-in-sileo)
 - [Why can't I log into my accounts in Sileo?](https://github.com/NotDarkn/XinaA15/wiki/Fixes#why-cant-i-log-into-my-accounts-in-sileo)
 - [Using Sileo: Xina Beta 4 (or higher), why can't I get the Filza dependencies from the Procursus repo?](https://github.com/NotDarkn/XinaA15/wiki/Fixes#using-sileo-xina-beta-4-or-higher-why-cant-i-get-the-filza-dependencies-from-the-procursus-repo)
