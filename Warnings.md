@@ -22,17 +22,18 @@ Since XinaA15 installs tweaks at a directory different than root, it can cause i
 ### Encounterable Issues
 All of these issues are the worst case scenarios and possibly won't happen to most, however it can still occur.
 
-- [**Device Bootlooping**](https://ios.cfw.guide/troubleshooting/#bootloops) <br>
-If your device is stuck on an Apple Logo or it keeps repeating the Apple Logo, you are stuck in a bootloop.
+<details><summary><b><a href=https://ios.cfw.guide/troubleshooting#bootloops>Device Bootlooping</a></b></summary>
+If your device is stuck on an Apple Logo or it keeps repeating the Apple Logo, you are stuck in a bootloop.</details>
 
-- [**Respring Looping**](https://ios.cfw.guide/troubleshooting/#respring-loops) <br>
-If your device is stuck on the respring icon spinning forever, you are stuck in a respring loop.
+<details><summary><b><a href=https://ios.cfw.guide/troubleshooting#respring-loops>Respring Looping</a></b></summary>
+If your device is stuck on the respring icon spinning forever, you are stuck in a respring loop.</details>
 
-- [**Corrupted Data**](https://support.apple.com/en-us/HT204184) <br>
-If you use the jailbreak incorrectly you can lose data such as: Photos, Documents, App Data, and much more.
+<details><summary><b><a href=https://support.apple.com/en-us/HT204184>Corrupted Data</a></b></summary>
+If you use the jailbreak incorrectly you can lose data such as: Photos, Documents, App Data, and much more.</details>
 
-- [**Corrupted Jailbreak**](https://user-images.githubusercontent.com/73033672/222571264-2c262959-96a1-4c21-8373-83ba4b8d1104.png) <br>
-Installing bad tweaks, upgrading the 40+ packages, or anything else dangerous, it could break the jailbreak.
+<details><summary><b><a href=https://user-images.githubusercontent.com/73033672/222571264-2c262959-96a1-4c21-8373-83ba4b8d1104.png>Corrupted Jailbreak</a></b></summary>
+Installing bad tweaks, upgrading the 40+ packages, or anything else dangerous, it could break the jailbreak.</details>
+
 ***
 ### Preventing Damage
 If you wish to reduce the amount of damage that encounters on your device, this list can help with that.
