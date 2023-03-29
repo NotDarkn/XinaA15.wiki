@@ -10,6 +10,7 @@ If the fixes do not work, ask for support in the [XinaA15 Support Server](https:
 - [XinaA15 reboots randomly!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#xinaa15-reboots-randomly)
 - [XinaA15 broke auto-rotation!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#xinaa15-broke-auto-rotation)
 - [XinaA15 app is stuck jailbreaking!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#xinaa15-app-is-stuck-jailbreaking)
+- [XinaA15 won't let me update the 35+ packages!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#xinaa15-wont-let-me-update-the-35-packages)
 - [Turning off my phone after rejailbreaking makes my phone go black!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#turning-off-my-phone-after-rejailbreaking-makes-my-phone-go-black)
 - [The latest XinaA15 app states that "your jailbreak enivronment is lower than the latest"](https://github.com/NotDarkn/XinaA15/wiki/Fixes#the-latest-xinaa15-app-states-that-your-jailbreak-environment-is-lower-than-the-latest-version)
 - [Installing XinaA15 v1.1.7.1 is all just gray and full of "Button"](https://github.com/NotDarkn/XinaA15/wiki/Fixes#installing-xinaa15-v1171-is-all-just-gray-and-full-of-button)
@@ -18,18 +19,18 @@ If the fixes do not work, ask for support in the [XinaA15 Support Server](https:
 - [Tweaks do not take effect or work!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#tweaks-do-not-take-effect-or-work)
 - [Tweaks disappeared upon rebooting!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#tweaks-disappeared-upon-rebooting)
 - [Chinese or English box pops up on top!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#chinese-or-english-box-pops-up-on-top)
-- [When installing tweaks, I get the error "depends firmware"](https://github.com/NotDarkn/XinaA15/wiki/Fixes#when-installing-tweaks-i-get-the-error-depends-firmware)
+- [Error "Depends firmware" appeared!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#error-depends-firmware-appeared)
 - [When installing RocketBootstrap from apt.xina.vip, I get "Failed with status 404"](https://github.com/NotDarkn/XinaA15/wiki/Fixes#when-installing-rocketbootstrap-from-aptxinavip-i-get-failed-with-status-404)
 - [Installing a tweak on Sileo I get the error "An unknown error occured... Problem with /var/.../lists/unclutter.anamy.gay"](https://github.com/NotDarkn/XinaA15/wiki/Fixes#installing-a-tweak-on-sileo-i-get-the-error-an-unknown-error-occured-problem-with-varlistsunclutteranamygay)
 - [After installing a tweak that worked on a previous version of XinaA15, it freezes my phone after using it!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#after-installing-a-tweak-that-worked-on-a-previous-version-of-xinaa15-it-freezes-my-phone-after-using-it)
 
 ## Table of Contents: Miscellaneous
 - [Sileo fails to open or crashes!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#sileo-fails-to-open-or-crashes)
-- [What do I do if I get "error 522" in Sileo?](https://github.com/NotDarkn/XinaA15/wiki/Fixes#what-do-i-do-if-i-get-error-522-in-sileo)
-- [Why can't I log into my accounts in Sileo?](https://github.com/NotDarkn/XinaA15/wiki/Fixes#why-cant-i-log-into-my-accounts-in-sileo)
-- [Using Sileo: Xina Beta 4 (or higher), why can't I get the Filza dependencies from the Procursus repo?](https://github.com/NotDarkn/XinaA15/wiki/Fixes#using-sileo-xina-beta-4-or-higher-why-cant-i-get-the-filza-dependencies-from-the-procursus-repo)
-- [TrollStore downgraded to 1.3.5, what do I do?](https://github.com/NotDarkn/XinaA15/wiki/Fixes#trollstore-downgraded-to-135-what-do-i-do)
-- [When adding repos, errors: "Could not find release file", "Didn't find architecture" appear.](https://github.com/NotDarkn/XinaA15/wiki/Fixes#when-adding-repos-errors-could-not-find-release-file-didnt-find-architecture-appear)
+- [Sileo shows "error 522"](https://github.com/NotDarkn/XinaA15/wiki/Fixes#sileo-shows-error-522)
+- [Sileo won't let me log in!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#sileo-wont-let-me-log-in)
+- [Cannot get Filza dependencies from Sileo!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#cannot-get-filza-dependencies-from-sileo)
+- [TrollStore downgraded to 1.3.5!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#trollstore-downgraded-to-135)
+- [Errors "Could not find release file", "Didn't find architecture" appeared!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#errors-could-not-find-release-file-didnt-find-architecture-appeared)
 - [Why doesn't Sileo automatically respring or reboot the device?](https://github.com/NotDarkn/XinaA15/wiki/Fixes#why-doesnt-sileo-automatically-respring-or-reboot-the-device)
 - [When installing XinaA15 through TrollStore, the error "Install Error 173" pops up.](https://github.com/NotDarkn/XinaA15/wiki/Fixes#when-installing-xinaa15-through-trollstore-the-error-install-error-173-pops-up)
 - [Tapping Rebuild Icon Cache in TrollStore deleted my jailbreak apps!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#tapping-rebuild-icon-cache-in-trollstore-deleted-my-jailbreak-apps)
@@ -107,46 +108,46 @@ Unsure for what the reason for this is, however the fix is quite simple.
 
 ***
 
-### What do I do if I get "error 522" in Sileo?
+### Sileo shows "error 522"
 - **Clear Sileo's Cache**: <br>1. Open Sileo<br>2. Go to Sileo Setting<br>3. Scroll down and tap `Cache Size`<br>4. Press `OK` to Clear
 
 - **Try resetting your device's settings**: <br>1. Open Settings<br>2. Go to "General"<br>3. Go to "Transfer or Reset iPhone"<br>3. Tap "Reset All Settings"
 
 ***
 
-### Why can't I log into my accounts in Sileo?
+### Sileo won't let me log in!
 - **Install Sileo: Nightly:** <br>1. Open a package manager.<br>2. Add [Amy's Repo](https://repo.anamy.gay)<br>3. Install "Sileo (Nightly Channel)"<br>4. Check your Home Screen.
 
 - **Install Sileo: Xina Beta** <br>1. Download from [here](https://github.com/Sileo/Sileo/releases)<br>2. Install the IPA through TrollStore<br>3. Check your Home Screen.
 
 ***
 
-### Using Sileo: Xina Beta 4 (or higher), why can't I get the Filza dependencies from the Procursus repo?
+### Cannot get Filza dependencies from Sileo!
 In the new versions of Sileo: Xina, they disabled installing or removing packages from the Proscurus repo, and they have removed the Proscurus repo.
 - **Install the Filza: File Manager IPA:** <br>1. Go to the [TIGI Software Website](https://www.tigisoftware.com/default/?p=439)<br>2. Scroll down and download the TrollStore IPA.<br>3. Install the IPA through TrollStore.<br>4. Check your Home Screen.
 
 ***
 
-### TrollStore downgraded to 1.3.5, what do I do?
+### TrollStore downgraded to 1.3.5!
 - **Update TrollStore through the app:** <br>1. Open TrollStore<br>2. Go into Settings<br>3. Tap "Update TrollStore to x.x.x"
 
 - **Update TrollStore through the .tar** <br>1. Download the .tar from [here](https://github.com/opa334/TrollStore/releases)<br>2. Open the .tar with TrollStore<br>3. Let it automatically update for you.
 
 ***
 
-### Using XinaA15 1.1.5 (or higher), the 35 packages won't all update, what do I do?
+### XinaA15 won't let me update the 35+ packages!
 Don't update any of those packages when using version `1.1.5` or higher, this will break the jailbreak.
 - **Already upgraded:** <br> 1. Reboot your device.<br>2. Open the XinaA15 app.<br> 3. Go into Settings and enable `Reinstall the jailbreak environment`<br>4. Tap `OpenJailbreak` 
 
 ***
 
-### When adding repos, errors: "Could not find release file", "Didn't find architecture" appear.
+### Errors "Could not find release file", "Didn't find architecture" appeared!
 - **Use a different repo.** <br>
 - **Wait for the repo to support Rootless targets.**
 
 ***
 
-### When installing tweaks, I get the error "depends firmware"
+### Error "Depends firmware" appeared!
 - **Update XinaA15 to version** `1.1.4` or higher: <br>Follow the update guide [here](https://github.com/NotDarkn/XinaA15/wiki/Updating).
 
 - **Update Sileo: Xina** <br>1. Download from [here](https://github.com/Sileo/Sileo/releases)<br>2. Install the IPA through TrollStore<br>3. Check your Home Screen.
