@@ -8,9 +8,8 @@ If the fixes do not work, ask for support in the [XinaA15 Support Server](https:
 - [XinaA15 is broken!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#xinaa15-is-broken)
 - [XinaA15 resprings randomly!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#xinaa15-resprings-randomly)
 - [XinaA15 reboots randomly!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#xinaa15-reboots-randomly)
-- [Why does XinaA15 respring & show colored Chinese text at the top?](https://github.com/NotDarkn/XinaA15/wiki/Fixes#why-does-xinaa15-respring--show-colored-chinese-text-at-the-top)
-- [Why does XinaA15 break rotation on my device?](https://github.com/NotDarkn/XinaA15/wiki/Fixes#why-does-xinaa15-break-rotation-on-my-device)
-- [Why does XinaA15 get stuck when jailbreaking?](https://github.com/NotDarkn/XinaA15/wiki/Fixes#why-does-xinaa15-get-stuck-when-jailbreaking)
+- [XinaA15 broke auto-rotation!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#xinaa15-broke-auto-rotation)
+- [XinaA15 app is stuck jailbreaking!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#xinaa15-app-is-stuck-jailbreaking)
 - [Turning off my phone after rejailbreaking makes my phone go black!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#turning-off-my-phone-after-rejailbreaking-makes-my-phone-go-black)
 - [The latest XinaA15 app states that "your jailbreak enivronment is lower than the latest"](https://github.com/NotDarkn/XinaA15/wiki/Fixes#the-latest-xinaa15-app-states-that-your-jailbreak-environment-is-lower-than-the-latest-version)
 - [Installing XinaA15 v1.1.7.1 is all just gray and full of "Button"](https://github.com/NotDarkn/XinaA15/wiki/Fixes#installing-xinaa15-v1171-is-all-just-gray-and-full-of-button)
@@ -18,6 +17,7 @@ If the fixes do not work, ask for support in the [XinaA15 Support Server](https:
 ## Table of Contents: Tweaks
 - [Tweaks do not take effect or work!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#tweaks-do-not-take-effect-or-work)
 - [Tweaks disappeared upon rebooting!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#tweaks-disappeared-upon-rebooting)
+- [Chinese or English box pops up on top!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#chinese-or-english-box-pops-up-on-top)
 - [When installing tweaks, I get the error "depends firmware"](https://github.com/NotDarkn/XinaA15/wiki/Fixes#when-installing-tweaks-i-get-the-error-depends-firmware)
 - [When installing RocketBootstrap from apt.xina.vip, I get "Failed with status 404"](https://github.com/NotDarkn/XinaA15/wiki/Fixes#when-installing-rocketbootstrap-from-aptxinavip-i-get-failed-with-status-404)
 - [Installing a tweak on Sileo I get the error "An unknown error occured... Problem with /var/.../lists/unclutter.anamy.gay"](https://github.com/NotDarkn/XinaA15/wiki/Fixes#installing-a-tweak-on-sileo-i-get-the-error-an-unknown-error-occured-problem-with-varlistsunclutteranamygay)
@@ -81,7 +81,7 @@ This does not have a guaranteed fix as XinaA15 isn't the most stable jailbreak, 
 
 ***
 
-### Why does XinaA15 respring & show colored Chinese text at the top?
+### Chinese or English box pops up on top! 
 You are in safe mode. This happens when you have bad tweaks, or (sometimes) you're installing too many things at once.
 - **Exit Safe Mode:** <br>1. Look at the top of your screen<br>2. Tap the text at the top to respring out of safe mode.
 
@@ -89,7 +89,7 @@ You are in safe mode. This happens when you have bad tweaks, or (sometimes) you'
 
 ***
 
-### Why does XinaA15 break rotation on my device?
+### XinaA15 broke auto-rotation!
 Main cause(s) of this could be because: You used Ldrestart, XinaA15 automatically did a Ldrestart, or you need to update XinaA15.
 - **Update XinaA15:** <br>Follow the update guide from [here](https://github.com/NotDarkn/XinaA15/wiki/Updating)
 
@@ -99,7 +99,7 @@ Main cause(s) of this could be because: You used Ldrestart, XinaA15 automaticall
 
 ***
 
-### Why does XinaA15 get stuck when jailbreaking?
+### XinaA15 app is stuck jailbreaking!
 Unsure for what the reason for this is, however the fix is quite simple.
 - **Try rebooting:** <br>1. Reboot your device<br>2. Open the XinaA15 app<br> 3. Try jailbreaking again
 
