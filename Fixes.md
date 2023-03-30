@@ -30,7 +30,7 @@ If the fixes do not work, ask for support in the [XinaA15 Support Server](https:
 - [Errors "Could not find release file", "Didn't find architecture" appeared!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#errors-could-not-find-release-file-didnt-find-architecture-appeared)
 - [Sileo won't respring the device automatically!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#Sileo-wont-respring-the-device-automatically)
 - [TrollStore "Install Error 173" appeared!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#trollstore-install-error-173-appeared)
-- [Sileo error "An unknown error occurred... Problem with /var/.../lists/unclutter.anamy.gay" appeared!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#]sileo-error-an-unknown-error-occured-problem-with-varlistsunclutteranamygay-appeared)
+- [Sileo error "An unknown error occurred... Problem with /var/.../lists/unclutter.anamy.gay" appeared!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#sileo-error-an-unknown-error-occurred-problem-with-varlistsunclutteranamygay-appeared)
 - [Tapping Rebuild Icon Cache in TrollStore deleted my jailbreak apps!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#tapping-rebuild-icon-cache-in-trollstore-deleted-my-jailbreak-apps)
 
 ***
