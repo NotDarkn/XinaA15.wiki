@@ -11,7 +11,7 @@ If the fixes do not work, ask for support in the [XinaA15 Support Server](https:
 - [XinaA15 app is stuck jailbreaking!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#xinaa15-app-is-stuck-jailbreaking)
 - [Turning off my phone makes the screen go black!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#turning-off-my-phone-makes-the-screen-go-black)
 - [XinaA15 states "your jailbreak environment is lower than the latest"](https://github.com/NotDarkn/XinaA15/wiki/Fixes#xinaa15-states-your-jailbreak-environment-is-lower-than-the-latest-version)
-- [XinaA15 UI is all just gray and full of "Button"](https://github.com/NotDarkn/XinaA15/wiki/Fixes#xinaa15-ui-is-all-just-gray-and-full-of-button)
+- [XinaA15 UI is gray and full of "Button"](https://github.com/NotDarkn/XinaA15/wiki/Fixes#xinaa15-ui-is-gray-and-full-of-button)
 
 ## Table of Contents: Tweaks
 - [Tweaks do not take effect or work!](https://github.com/NotDarkn/XinaA15/wiki/Fixes#tweaks-do-not-take-effect-or-work)
