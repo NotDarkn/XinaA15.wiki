@@ -4,6 +4,7 @@ This is a page made to answer some quick questions about XinaA15. This includes 
 ## Table of Contents
 - [Is XinaA15 free?](https://github.com/NotDarkn/XinaA15/wiki/Questions#is-xinaa15-free)
 - [Does XinaA15 support iOS 15.x?](https://github.com/NotDarkn/XinaA15/wiki/Questions#does-xinaa15-support-ios-15x)
+- [How do I switch from XinaA15 to Fugu15 Max?](https://github.com/NotDarkn/XinaA15/wiki/Questions#how-do-i-switch-from-xinaa15-to-fugu15-max)
 - [Is XinaA15 safe for end-users like me?](https://github.com/NotDarkn/XinaA15/wiki/Questions#is-xinaa15-safe-for-end-users-like-me)
 - [Will XinaA15 support A11 devices and lower?](https://github.com/NotDarkn/XinaA15/wiki/Questions#will-xinaa15-support-a11-devices-and-lower)
 - [Why doesn't XinaA15 support iOS 15.2 or over?](https://github.com/NotDarkn/XinaA15/wiki/Questions#why-doesnt-xinaa15-support-ios-152-or-over)
@@ -13,7 +14,6 @@ This is a page made to answer some quick questions about XinaA15. This includes 
 - [How often does XinaA15 update?](https://github.com/NotDarkn/XinaA15/wiki/Questions#how-often-does-xinaa15-update)
 - [Does XinaA15 require a computer to jailbreak or boot?](https://github.com/NotDarkn/XinaA15/wiki/Questions#does-xinaa15-require-a-computer-to-jailbreak-or-boot)
 - [Why won't my tweaks last after a reboot?](https://github.com/NotDarkn/XinaA15/wiki/Questions#why-wont-my-tweaks-last-after-a-reboot)
-- [How do I switch from XinaA15 to Fugu15 Max?](https://github.com/NotDarkn/XinaA15/wiki/Questions#how-do-i-switch-from-xinaa15-to-fugu15-max)
 - [Why are there two GitHubs for XinaA15?](https://github.com/NotDarkn/XinaA15/wiki/Questions#why-are-there-two-githubs-for-xinaa15)
 - [Why is there the wiki and normal guides? Can't I use one?](https://github.com/NotDarkn/XinaA15/wiki/Questions#why-is-there-the-wiki-and-normal-guides-cant-i-use-one)
 - [Who made this Wiki? Any people to credit?](https://github.com/NotDarkn/XinaA15/wiki/Questions#who-made-this-wiki-any-people-to-credit)
@@ -28,6 +28,14 @@ Yes! XinaA15 is free and it will always stay that way. Every jailbreak these day
 
 ### Does XinaA15 support iOS 15.x?
 XinaA15 only supports a few versions of iOS 15.x at the moment, which is 15.0 up to 15.1.1. You can read more about the compatibility [here](https://github.com/NotDarkn/XinaA15/wiki/Compatibility).
+
+***
+### How do I switch from XinaA15 to Fugu15 Max?
+This is actually quite a simple process, however you must do the following first:
+1. Uninstall the XinaA15 jailbreak [here](https://github.com/NotDarkn/XinaA15/wiki/Uninstalling).
+2. Download the [Fugu15 Max IPA](https://github.com/opa334/Fugu15/releases) and install with TrollStore.
+3. Disable your WiFi (cause you're on 15.0-15.1.1) and then press `Jailbreak`
+4. Enjoy using Fugu15 Max. Thank you for using XinaA15 and being with us.
 
 *** 
 
@@ -72,14 +80,6 @@ No, it doesn't! XinaA15 is a [semi-untethered jailbreak](https://ios.cfw.guide/t
 ***
 ### Why won't my tweaks last after a reboot?
 This is because **XinaA15 is a semi-untethered jailbreak.** This makes it where every time you reboot your device you will no longer be jailbroken. You will need to use an app to rejailbreak your device and then regain your tweaks.
-
-***
-### How do I switch from XinaA15 to Fugu15 Max?
-This is actually quite a simple process, however you must do the following first:
-1. Uninstall the XinaA15 jailbreak [here](https://github.com/NotDarkn/XinaA15/wiki/Uninstalling).
-2. Download the [Fugu15 Max IPA](https://github.com/opa334/Fugu15/releases) and install with TrollStore.
-3. Disable your WiFi (cause you're on 15.0-15.1.1) and then press `Jailbreak`
-4. Enjoy using Fugu15 Max. Thank you for using XinaA15 and being with us.
 
 ***
 
