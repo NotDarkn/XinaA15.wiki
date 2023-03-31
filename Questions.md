@@ -75,7 +75,7 @@ This is because **XinaA15 is a semi-untethered jailbreak.** This makes it where 
 
 ***
 ### How do I switch from XinaA15 to Fugu15 Max?
-This is actually quite a simple process, however is required. 
+This is actually quite a simple process, however you must do the following first:
 1. Uninstall the XinaA15 jailbreak [here](https://github.com/NotDarkn/XinaA15/wiki/Uninstalling).
 2. Download the Fugu15 Max IPA and install with TrollStore.
 3. Disable your WiFi (cause you're on 15.0-15.1.1) and then press `Jailbreak`
