@@ -77,6 +77,9 @@ Unsure for what the reason for this is, however the fix is quite simple.
 
 ### Turning off my phone makes the screen go black!
 For some odd rare cases, if you rejailbreak your phone with XinaA15 and then go to turn off your phone right after, the screen goes black. Follow the fix below.
+
+- **Activate Siri:**<br>1. Hold the button combination to activate Siri<br>2. The screen show wake up and start working again.
+
 - **Force reboot your phone:** <br>1. Go to [Apple's Guide](https://support.apple.com/guide/iphone/force-restart-iphone-iph8903c3ee6) <br>2. Open the XinaA15 app<br>3. Tap `OpenJailbreak` to rejailbreak.
 
 ***
