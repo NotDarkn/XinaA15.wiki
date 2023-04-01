@@ -6,7 +6,7 @@ XinaA15 is a [**semi-untethered**](https://ios.cfw.guide/types-of-jailbreak#semi
 You can follow the guide on how to install TrollStore from here: <br>
 [TrollStore Installation Guide](https://github.com/opa334/TrollStore/blob/main/install_trollhelperota_ios15.md)
 
-### Installing XinaA15
+### Installing XinaA15 (App)
 - Begin by downloading the latest XinaA15 IPA from the GitHub Releases: <br>
 [XinaA15 Downloads](https://github.com/jacksight/xina520_official_jailbreak/releases)
 
@@ -35,7 +35,8 @@ You can follow the guide on how to install TrollStore from here: <br>
        ‎  ‎  ‎  ‎  ‎5. Tap <a href="https://user-images.githubusercontent.com/73033672/222771272-318d6b66-32d7-47c5-b803-a66342182903.PNG">TrollStore</a> <br>
        ‎  ‎  ‎  ‎  6. Tap <a href="https://user-images.githubusercontent.com/73033672/222945084-ca6c22d9-745e-4fb9-b689-465f2cef3d79.jpeg">Install</a> <br></details>
 
-- Go to your Home Screen and open XinaA15, then start the jailbreak. 
+### Installing XinaA15 (Jailbreak)
+- Go to your Home Screen and open the XinaA15 app, then start the jailbreak. 
 
   ‎  ‎1. Tap the [`OpenJailbreak`](https://user-images.githubusercontent.com/73033672/222776992-cda62b9a-ebd0-4fce-9d6a-dc716d4b4be6.png) button on the bottom. <br>
   ‎  ‎2. Wait about 2 minutes for the jailbreak to finish. <br>
