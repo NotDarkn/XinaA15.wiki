@@ -19,11 +19,11 @@ XinaA15 can do many things just like any other jailbreak, that includes many of 
 
 # What are some of the downsides of XinaA15?
 XinaA15 has many unfortunate downsides due to its unfortunate circumstances.
-- XinaA15 is a rootless jailbreak which supports iOS 15. Due to this, it will not support as many iOS 14 (or lower) tweaks.
-- XinaA15 is in beta and is also still in development, so you may encounter some or many issues throughout your use of XinaA15.
-- XinaA15 does not include a package manager by default, and you will need to figure out or follow instructions on how to install one.
-- XinaA15 does not allow or recommend upgrading any of the packages from the Procursus repo after installing the jailbreak. This can cause issues.
-- There are many more downsides to XinaA15, which are also in the [Warnings](https://github.com/NotDarkn/XinaA15/wiki/Warnings) list.
+- XinaA15 is a **rootless jailbreak.**
+- XinaA15 is **in beta and development.**
+- XinaA15 **does not include a package manager.**
+- XinaA15 **breaks upon updating core packages.**
+- Much more downsides can be found at the [Warnings List](https://github.com/NotDarkn/XinaA15/wiki/Warnings).
 
 # Will XinaA15 be free?
 XinaA15 is already released, and if you could tell, XinaA15 is completely free. We don't earn anything from developing this jailbreak, we don't put any "key systems" in our jailbreak, we don't ask people to "pay us on PayPal Family & Friends", we don't do any of that. XinaA15 is completely free and if you were told to pay for the jailbreak, report that user and get a refund. Pretty much every single jailbreak that has come out has always been free, and the same goes for XinaA15. No one will ever ask you to pay for a jailbreak, and if you did, always refund.
