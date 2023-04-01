@@ -34,6 +34,8 @@ You can follow the guide on how to install TrollStore from here: <br>
        ‎  ‎  ‎  ‎  4. Tap <a href="https://user-images.githubusercontent.com/73033672/222772411-e9015ebe-59bb-4382-976f-74a506f05dc2.PNG">the Share icon</a><br>
        ‎  ‎  ‎  ‎  ‎5. Tap <a href="https://user-images.githubusercontent.com/73033672/222771272-318d6b66-32d7-47c5-b803-a66342182903.PNG">TrollStore</a> <br>
        ‎  ‎  ‎  ‎  6. Tap <a href="https://user-images.githubusercontent.com/73033672/222945084-ca6c22d9-745e-4fb9-b689-465f2cef3d79.jpeg">Install</a> <br></details>
+
+- After installing, you may proceed to [**Installing XinaA15 (Jailbreak)**](https://github.com/NotDarkn/XinaA15/wiki/Installation#installing-xinaa15-jailbreak)
 ***
 ### Installing XinaA15 (Jailbreak)
 - Go to your Home Screen and open the XinaA15 app, then start the jailbreak. 
@@ -51,7 +53,7 @@ You can follow the guide on how to install TrollStore from here: <br>
        ‎  ‎  ‎  ‎  ‎- **If it doesn't state either of that:** <br>
        ‎  ‎  ‎  ‎  ‎  ‎  ‎Repeat the jailbreak process again by tapping [`OpenJailbreak`](https://user-images.githubusercontent.com/73033672/222776992-cda62b9a-ebd0-4fce-9d6a-dc716d4b4be6.png). <br>
 
-  ‎  ‎3. If the console & button both imply that you're jailbroken, you may continue to [**Installing a Package Manager**](https://github.com/NotDarkn/XinaA15/wiki/Installation#installing-a-package-manager)
+- After identifying that you've successfully jailbroken, you may continue to [**Installing a Package Manager**](https://github.com/NotDarkn/XinaA15/wiki/Installation#installing-a-package-manager)
 
 # Installing a Package Manager
 By default, a package manager such as a Cydia, Zebra, Sileo, etc, are not installed automatically after jailbreaking. This was added then removed in older XinaA15 versions due to "issues".
