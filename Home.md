@@ -11,10 +11,10 @@ _"Yes, Jailbreaking is legal in the USA. U.S. Copyright Office approved exemptio
 
 # What does or can XinaA15 do?
 XinaA15 can do many things just like any other jailbreak, that includes many of the following such as:
-- Installing tweaks that gives your phone features it normally couldn’t do.
-- Installing themes to make your device look much nicer than stock i(Pad)OS.
-- Using a Terminal to use commands on your device.
-- SSH’ing into your device so that you can use it through other devices.
+- Installing tweaks to make more use of your device.
+- Installing themes to make your device look better.
+- Using OpenSSH to SSH into your iPhone upon jailbreaking.
+- Using a Terminal to execute commands into or on your device.
 - Using development libraries like theos, Frida, and more.
 
 # What are some of the downsides of XinaA15?
