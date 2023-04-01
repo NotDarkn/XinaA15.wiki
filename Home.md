@@ -4,7 +4,7 @@
 **XinaA15 is a semi-untethered iOS jailbreak.** It was released on **December 7th, 2022** and supports every **A12 to M1** device that is running **iOS 15.0 to 15.1.1.** XinaA15 allows you to practically unlock iOS, allowing you to install tweaks, themes, SSH, use Terminals, and much more. 
 
 #### What is jailbreaking?
-_"On Apple devices running iOS and iOS-based operating systems, jailbreaking is the use of a privilege escalation exploit to remove software restrictions imposed by the manufacturer. Jailbreaking lets you change feature limitations, customize the operating system, and personalize the look of your iOS device. Add custom icons, menu items, wallpapers, and screensavers. You're free to do whatever you want!" - Google_
+_"On Apple devices running iOS and iOS-based operating systems, jailbreaking is the use of a privilege escalation exploit to remove software restrictions imposed by the manufacturer. Jailbreaking lets you change feature limitations, customize the operating system, and personalize the look of your iOS device. You're free to do whatever you want!" - Google_
 
 ##### Is jailbreaking legal?
 _"Yes, Jailbreaking is legal in the USA. U.S. Copyright Office approved exemptions to DMCA that allowed smartphone users to jailbreak their devices legally. " - Quora_
