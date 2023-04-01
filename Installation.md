@@ -45,7 +45,7 @@ You can follow the guide on how to install TrollStore from here: <br>
   ‎  ‎3. A `jailbreak is about to be completed!` message will pop up, tap [`OK`](https://user-images.githubusercontent.com/73033672/222777507-271eba27-7cc7-4d56-afbe-4a4720d1dc73.png) <br>
   ‎  ‎‎4. Your phone should now reboot or ldrestart. <br>
 
-- Re-open the XinaA15 app on your home screen, then look at the console & button. <br>
+- Re-open the XinaA15 app, and check if you're jailbroken. <br>
 
   ‎  ‎1. Make sure the console says: [`Currently in jailbreak status...`](https://user-images.githubusercontent.com/73033672/222778350-fd08071e-26ef-4a39-be00-c3467e39cb25.PNG) <br>
   ‎  ‎2. Make sure the button says: [`Re-Jailbreak`](https://user-images.githubusercontent.com/73033672/222778467-1da92a03-fe21-4cac-a570-b98d9fe2a9fd.PNG) <br>
@@ -53,7 +53,7 @@ You can follow the guide on how to install TrollStore from here: <br>
        ‎  ‎  ‎  ‎  ‎- **If it doesn't state either of that:** <br>
        ‎  ‎  ‎  ‎  ‎  ‎  ‎Repeat the jailbreak process again by tapping [`OpenJailbreak`](https://user-images.githubusercontent.com/73033672/222776992-cda62b9a-ebd0-4fce-9d6a-dc716d4b4be6.png). <br>
 
-- After identifying that you've successfully jailbroken, you may continue to [**Installing a Package Manager**](https://github.com/NotDarkn/XinaA15/wiki/Installation#installing-a-package-manager)
+- After you've successfully jailbroken, you may continue to [**Installing a Package Manager**](https://github.com/NotDarkn/XinaA15/wiki/Installation#installing-a-package-manager)
 
 # Installing a Package Manager
 By default, a package manager such as a Cydia, Zebra, Sileo, etc, are not installed automatically after jailbreaking. This was added then removed in older XinaA15 versions due to "issues".
