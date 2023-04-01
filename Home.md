@@ -1,7 +1,7 @@
 ![banner](https://user-images.githubusercontent.com/73033672/222476133-c336004f-8f7a-4125-8bff-b8baade820e6.png)
 
 # What is XinaA15?
-**XinaA15 is a semi-untethered iOS jailbreak.** It was released on **December 7th, 2022** and supports every **A12 to M1** device that is running **iOS 15.0 to 15.1.1.** XinaA15 allows you to practically unlock iOS, allowing you to install tweaks, apply themes, connect through SSH, use a Terminal, and much more. 
+**XinaA15 is a semi-untethered iOS jailbreak.** It was released on **December 7th, 2022** and supports every **A12 to M1** device that is running **iOS 15.0 to 15.1.1.** 
 
 #### What is jailbreaking?
 _"On Apple devices running iOS and iOS-based operating systems, jailbreaking is the use of a privilege escalation exploit to remove software restrictions imposed by the manufacturer. Jailbreaking lets you change feature limitations, customize the operating system, and personalize the look of your iOS device. You're free to do whatever you want!" - Google_
@@ -11,10 +11,10 @@ _"Yes, Jailbreaking is legal in the USA. U.S. Copyright Office approved exemptio
 
 # What does or can XinaA15 do?
 XinaA15 can do many things just like any other jailbreak, that includes many of the following such as:
-- Installing tweaks to make more use of your device.
-- Installing themes to make your device look better.
-- Using OpenSSH to SSH into your iPhone upon jailbreaking.
-- Using a Terminal to execute commands into or on your device.
+- Installing tweaks for better use of your device.
+- Installing themes using tweaks like [SnowBoard](https://sparkdev.me/package/com.spark.snowboard).
+- Using software to SSH into your iPhone upon jailbreaking.
+- Using a Terminal to execute commands on your device.
 - Using development libraries like theos, Frida, and more.
 
 # What are some of the downsides of XinaA15?
