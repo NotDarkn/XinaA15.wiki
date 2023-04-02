@@ -1,5 +1,5 @@
 # XinaA15 Quick Questions
-This is a page made to answer some quick questions about XinaA15. This includes answers such as if this is safe, if this is free, if this supports iOS 15, etc etc. It's just made to answer some small and quick questions that you might wanna see the answer for before using XinaA15.
+If you have any questions that you wanted a quick answer to, you can go here and get an answer for it. Some of the FAQ here could be useful and some will not.
 
 ## Table of Contents
 - [Is XinaA15 free?](https://github.com/NotDarkn/XinaA15/wiki/Questions#is-xinaa15-free)
