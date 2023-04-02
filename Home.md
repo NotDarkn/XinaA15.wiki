@@ -1,7 +1,7 @@
 ![banner](https://user-images.githubusercontent.com/73033672/222476133-c336004f-8f7a-4125-8bff-b8baade820e6.png)
 
 # What is XinaA15?
-**XinaA15 is a semi-untethered iOS jailbreak.** It was released on **December 7th, 2022** and supports every **A12 to M1** device that is running **iOS 15.0 to 15.1.1.** It was the first iOS 15 jailbreak to release for A12+ devices, [_then Fugu15 Max came out._](https://github.com/NotDarkn/XinaA15/wiki/Questions#how-do-i-switch-from-xinaa15-to-fugu15-max)
+**XinaA15 is a semi-untethered iOS jailbreak.** It was released on **December 7th, 2022** and supports every **A12 to M1** device that is running **iOS 15.0 to 15.1.1.** It was the first iOS 15 jailbreak to release for A12+ devices, _then [Fugu15 Max](https://github.com/opa334/Fugu15) came out._
 
 #### What is jailbreaking?
 _"On Apple devices running iOS and iOS-based operating systems, jailbreaking is the use of a privilege escalation exploit to remove software restrictions imposed by the manufacturer. Jailbreaking lets you change feature limitations, customize the operating system, and personalize the look of your iOS device. You're free to do whatever you want!" - Google_
