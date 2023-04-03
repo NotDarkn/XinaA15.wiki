@@ -14,7 +14,7 @@ Many tweaks will be unsupported unless they're updated to support rootless + iOS
 Due to how XinaA15 is still in development & beta, the jailbreak is not fully stable and it should be always used with precaution.</details>
 
 <details><summary>XinaA15 can <b>randomly reboot your device.</b></summary>
-This is hopefully to be fixed fully as updates keep rolling out, however as of <code>1.1.7.2</code>, random reboots can <i>still</i> occur every now and then.</details>
+This is hopefully to be fixed fully as updates keep rolling out, however as of <code>1.1.8</code>, random reboots can <i>still</i> occur every now and then.</details>
 
 <details><summary>XinaA15 <b>installs tweaks at <code>/var/</code> instead of root (<code>/</code>).</summary>
 Since XinaA15 installs tweaks at a directory different than root, it can cause issues with tweaks that have not updated to support rootless yet. </details>
