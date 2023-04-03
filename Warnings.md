@@ -2,7 +2,7 @@
 XinaA15 is a jailbreak that comes with risks, that includes **NO WARRANTY**. If your device gets damaged or bricked, **YOU** are the person who is responsible for all of the damages. For a lesser chance of risks, please wait for more stable updates.
 
 ### Compatibility Reminder
-Make sure that your device and version are compatible with XinaA15 as found in the [Compatibility List](https://github.com/NotDarkn/XinaA15/wiki/Compatibility). Without checking this, the jailbreak will seize to function or the jailbreak could damage your device if you try to proceed with an unsupported device.
+Make sure that your device is compatible with XinaA15 as found in the [**Compatibility List**](https://github.com/NotDarkn/XinaA15/wiki/Compatibility). If your device is **NOT COMPATIBLE**, the jailbreak will **not work** upon installing.
 
 ***
 ### List of Warnings
