@@ -46,7 +46,7 @@ You can use iTunes on Windows or Finder on macOS to backup your device locally. 
 If you download tweaks from unknown repos, piracy repos, or anywhere else that isn't trusted, you can endanger your phone.</details>
 
 <details><summary><b><a href=https://docs.google.com/spreadsheets/d/1-VPAvqYYFdiRd2V8iXUNxz7gd9p4UcWsChNwuAU9zcI/htmlview>Check the XinaA15 Tweak Compatibility List.</a></b></summary>
-XinaA15 is a rootless jailbreak so it's always best to check the Tweak Compatibility List to make sure what tweaks work with XinaA15 and what don't. </details>
+XinaA15 is a rootless jailbreak so it's always best to check the [Tweak Compatibility List](https://docs.google.com/spreadsheets/d/1-VPAvqYYFdiRd2V8iXUNxz7gd9p4UcWsChNwuAU9zcI/htmlview) to make sure what tweaks work with XinaA15 and what don't. </details>
 
 <details><summary><b><a href=https://user-images.githubusercontent.com/73033672/224748135-684c208d-7816-4aaf-9d2f-0af48e9f3273.png>Do not update the 40+ packages in Sileo or Saily.</a></b></summary>
 When using XinaA15, you must not update the 40+ packages when you add the Procursus repo. If you upgrade these, you will break the jailbreak.</details>
