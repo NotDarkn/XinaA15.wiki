@@ -13,7 +13,7 @@ _"Jailbreaking in the US is perfectly legal. In 2010, the US Copyright Office de
 XinaA15 can do many things just like any other jailbreak, that includes many of the following such as:
 - Installing tweaks for better use of your device.
 - Installing themes using tweaks like [SnowBoard](https://sparkdev.me/package/com.spark.snowboard).
-- Using software to SSH into your iPhone upon jailbreaking.
+- Using software to SSH into your iPhone when jailbroken.
 - Using a Terminal to execute commands on your device.
 - Using development libraries like theos, Frida, and more.
 
