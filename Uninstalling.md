@@ -12,26 +12,18 @@ Upon uninstalling, you acknowledge that:
 - You will no longer be able to install or use the jailbreak after uninstalling, and will need to [re-install](https://github.com/NotDarkn/XinaA15/wiki/Installation).
 ***
 ### Uninstalling XinaA15 (Jailbreak)
-- Begin by turning off your device. 
+- Open XinaA15 and make sure you're jailbroken.
 
-  <details><summary><b>Method 1: </b><a href="https://user-images.githubusercontent.com/73033672/225798629-6c463482-f087-4fd5-a682-9c3ca8b55fda.png">Slide to Power Off</a></summary>
-       ‎  ‎  ‎  ‎  ‎1. Hold the <a href="https://support.apple.com/en-us/HT201559)">button combination</a> to go to the Power Menu.<br>
-       ‎  ‎  ‎  ‎  ‎2. Look at the top and drag the slider to power off your phone.<br>
-       ‎  ‎  ‎  ‎  ‎3. Wait about 10 to 15 seconds for your phone to fully turn off. <br> 
-       ‎  ‎  ‎  ‎  4. Hold the power button till the Apple Logo shows up.</details>
+  ‎  ‎1. Make sure the console says: [`Currently in jailbreak status...`](https://user-images.githubusercontent.com/73033672/222778350-fd08071e-26ef-4a39-be00-c3467e39cb25.PNG) <br>
+  ‎  ‎2. Make sure the button says: [`Re-Jailbreak`](https://user-images.githubusercontent.com/73033672/222778467-1da92a03-fe21-4cac-a570-b98d9fe2a9fd.PNG) <br>
 
-  <details><summary><b>Method 2: </b><a href="https://support.apple.com/guide/iphone/force-restart-iphone-iph8903c3ee6/ios">Force Rebooting</a></summary>
-       ‎  ‎  ‎  ‎  ‎1. Hold the <a href="https://support.apple.com/guide/iphone/force-restart-iphone-iph8903c3ee6/ios">button combination</a> <br>
-       ‎  ‎  ‎  ‎  ‎2. Hold the combination until the phone turns off. <br>
-       ‎  ‎  ‎  ‎  3. Keep holding the combination till the Apple Logo shows up.</details>
+- Go into Settings and uninstall the jailbreak. <br>
 
-- Go to your home screen, open XinaA15, and uninstall the jailbreak. <br>
+  ‎  ‎1. Go into [Settings](https://user-images.githubusercontent.com/73033672/225799443-b3bf693c-83a8-4dd3-aae9-fa496ef64033.jpeg) <br>
+  ‎  ‎2. Tap the trash icon on [`Unintall Xina Jailbreak`](https://user-images.githubusercontent.com/73033672/225799895-6dd6039a-624e-4061-b012-d959dd1a4d3b.jpeg) <br>
+  ‎  ‎3. Tap `OK` on [`Uninstallation needs to be done in the jailbreak mode`](https://user-images.githubusercontent.com/73033672/230099009-ea61dc1f-b321-4b84-8952-1567da5c4914.jpeg)
 
-  ‎  ‎1. Open the XinaA15 app. <br>
-  ‎  ‎2. Go into [Settings](https://user-images.githubusercontent.com/73033672/225799443-b3bf693c-83a8-4dd3-aae9-fa496ef64033.jpeg) <br>
-  ‎  ‎3. Tap the trash icon on [`Unintall Xina Jailbreak`](https://user-images.githubusercontent.com/73033672/225799895-6dd6039a-624e-4061-b012-d959dd1a4d3b.jpeg)
-
-- Let XinaA15 complete the process, then your device should reboot and all of the jailbreak contents should be gone.
+- Let XinaA15 complete the process, then your device should no longer have any XinaA15 components.
 ***
 ### Uninstalling XinaA15 (App)
 - Open TrollStore and find the XinaA15 app.
