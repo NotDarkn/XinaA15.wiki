@@ -39,37 +39,51 @@ Removing TrollStore **is not recommended**, as it is very helpful and useful for
 ***
 ### Uninstalling through TrollStore
 > _Uninstalling through TrollStore is the easiest option._
+
+<details><summary>Uninstalling through TrollStore</summary>
 1. Open TrollStore and go into Settings.
 2. Scroll down and tap `Uninstall TrollStore`
 3. Choose one of the options: <br>
 → **Preserve all** of your apps and uninstall. <br>
 → **Uninstall all** of your apps alongside TrollStore.
-4. After tapping one of them, TrollStore should be uninstalled.
+4. After tapping one of them, TrollStore should be uninstalled.</details>
+
 ***
 ### Uninstalling through Persistence Helper
 > _The Persistence Helper could be Tips, Calculator, etc._
-#### TrollStore
+
+<details><summary>Step 1. Uninstalling TrollStore</summary>
+TrollStore
 1. Open your Persistence Helper (ex: Tips).
 2. Tap `Uninstall TrollStore`
 3. Choose one of the options: <br>
 → **Preserve all** of your apps and uninstall. <br>
 → **Uninstall all** of your apps alongside TrollStore.
-4. After tapping one of them, TrollStore should be uninstalled.
+4. After tapping one of them, TrollStore should be uninstalled.</details>
 
-#### Persistence Helper
+<details><summary>Step 2. Uninstalling the Persistence Helper</summary>
 1. Open your Persistence Helper (ex: Calendar)
 2. Tap `Uninstall Persistence Helper`
 3. Tap `Continue`
-4. After tapping, it should almost instantly close and remove the Persistence Helper.
+4. After tapping, it should almost instantly close and remove the Persistence Helper.</details>
+
 ***
 ### Uninstalling through GTA Car Tracker
 > _GTA Car Tracker is the app that lets you install TrollStore._
+
+<details><summary>Step 1. Uninstalling TrollStore</summary>
 1. Open GTA Car Tracker.
 2. Tap `Uninstall TrollStore`
 3. Choose one of the options: <br>
 → **Preserve all** of your apps and uninstall. <br>
 → **Uninstall all** of your apps alongside TrollStore.
-4. After tapping one of them, TrollStore should be uninstalled.
+4. After tapping one of them, TrollStore should be uninstalled.</details>
+
+<details><summary>Step 2. Uninstalling GTA Car Tracker</summary>
+1. Open GTA Car Tracker.
+2. Tap `Unregister Persistence Helper`
+3. Go to your Home Screen.
+4. Hold press on GTA Car Tracker, tap `Remove App`, tap `Delete App`, tap `Delete`.</details>
 
 ***
 ### Finished uninstalling? Look around the [Table of Contents](https://github.com/NotDarkn/XinaA15/wiki/Table-Of-Contents)
