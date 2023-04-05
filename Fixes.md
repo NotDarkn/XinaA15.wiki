@@ -120,7 +120,8 @@ This is because XinaA15 is a **semi-untethered jailbreak.** You must rejailbreak
 
 ***
 
-### Chinese or English box pops up on top! 
+### [Chinese or English box pops up on top!](https://user-images.githubusercontent.com/73033672/230119274-14c94556-bed2-4390-9304-89cf843f8a22.png)
+
 You are in safe mode. This happens when you have bad tweaks, or (sometimes) you're installing too many things at once.
 - **Exit Safe Mode:** <br>1. Look at the top of your screen<br>2. Tap the text at the top to respring out of safe mode.
 
