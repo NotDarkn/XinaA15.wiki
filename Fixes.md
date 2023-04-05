@@ -38,7 +38,7 @@ If the fixes do not work, ask for support in the [XinaA15 Support Server](https:
 # XinaA15-related Issues
 ### XinaA15 is broken!
 This most likely happened because you updated the 40+ packages.
-- **Try reinstalling the jailbreak environment**: <br>1. Reboot your device.<br>2. Open the XinaA15 app<br>3. Go into Settings and enable `Reinstall the jailbreak environment`<br>4. Tap `OpenJailbreak`
+- **Try reinstalling the jailbreak environment:** <br>1. Reboot your device.<br>2. Open the XinaA15 app<br>3. Go into Settings and enable `Reinstall the jailbreak environment`<br>4. Tap `OpenJailbreak`
 
 ***
 
@@ -46,13 +46,13 @@ This most likely happened because you updated the 40+ packages.
 This is a problem with your tweaks or XinaA15.
 - **Uninstall recently installed tweaks:** <br>1. Open Sileo (or Saily)<br>2. Go to Packages<br>3. Delete any recently installed tweaks.
 
-- **Try fixing the dylib**: <br>1. Open the XinaA15 app<br>2. Go into Settings and tap `Fixdylib`<br>3. Wait for a message to say `Tips: Repair of dylib completed!`
+- **Try fixing the dylib:** <br>1. Open the XinaA15 app<br>2. Go into Settings and tap `Fixdylib`<br>3. Wait for a message to say `Tips: Repair of dylib completed!`
 
 ***
 
 ### XinaA15 reboots randomly!
 This does not have a guaranteed fix as XinaA15 isn't the most stable jailbreak, however you can still try the fixes below.
-- **Update XinaA15**: <br>Learn how to update [here](https://github.com/NotDarkn/XinaA15/wiki/Updating).
+- **Update XinaA15:** <br>Learn how to update [here](https://github.com/NotDarkn/XinaA15/wiki/Updating).
 
 - **Uninstall recently installed tweaks:** <br>1. Open Sileo (or Saily)<br>2. Go to Packages<br>3. Delete any recently installed tweaks.
 
@@ -86,7 +86,7 @@ For some odd rare cases, if you rejailbreak your phone with XinaA15 and then go 
 
 ### XinaA15 states ["your jailbreak environment is lower than the latest version"](https://user-images.githubusercontent.com/73033672/221590481-c5a0cf9a-6123-498c-b69c-35c8910e6528.PNG)
 This happens when you're updating from versions lower than 1.1.7/latest, and because of that it'll state that you need to reinstall the environment.
-- **Enable `Reinstall the jailbreak environment` and re-jailbreak**: <br>1. Open the XinaA15 app<br>2. Tap the Gear icon (Settings)<br>3. Toggle `Reinstall the jailbreak environment`<br>4. Exit back to the main page<br>4. Tap "OpenJailbreak" or "Re-Jailbreak"
+- **Enable `Reinstall the jailbreak environment` and re-jailbreak:** <br>1. Open the XinaA15 app<br>2. Tap the Gear icon (Settings)<br>3. Toggle `Reinstall the jailbreak environment`<br>4. Exit back to the main page<br>4. Tap "OpenJailbreak" or "Re-Jailbreak"
 
 ***
 
@@ -108,9 +108,9 @@ This is because the unicode bugged out when trying to read Chinese file names.
 
 ### Tweaks do not take effect or work!
 This is either a case of an incompatible tweak or you haven't respringed your device yet.
-- **Respring your device**: <br>1. Open the XinaA15 app<br>2. Tap `Respring`
+- **Respring your device:** <br>1. Open the XinaA15 app<br>2. Tap `Respring`
 
-- **Incompatible Tweak**: <br>1. Open Sileo (or Saily)<br>2. Check the tweak's depiction/changelogs, make sure it supports iOS 15 & XinaA15. 
+- **Incompatible Tweak:** <br>1. Open Sileo (or Saily)<br>2. Check the tweak's depiction/changelogs, make sure it supports iOS 15 & XinaA15. 
 
 ***
 
@@ -124,7 +124,7 @@ This is because XinaA15 is a **semi-untethered jailbreak.** You must rejailbreak
 You are in safe mode. This happens when you have bad tweaks, or (sometimes) you're installing too many things at once.
 - **Exit Safe Mode:** <br>1. Look at the top of your screen<br>2. Tap the text at the top to respring out of safe mode.
 
-- **If you re-enter Safe Mode**: <br>1. Open Sileo<br>2. Uninstall any tweaks you've recently installed.
+- **If you re-enter Safe Mode:** <br>1. Open Sileo<br>2. Uninstall any tweaks you've recently installed.
 
 ***
 
@@ -143,9 +143,9 @@ Don't update any of those packages when using version `1.1.5` or higher, this wi
 
 ### Installing a previously working tweak froze my phone!
 This is a rare occurence that can happen with tweaks like BigSurCenter and CCSupport.
-- **Enable Safe Mode and Uninstall Your Tweak**: <br>1. Reboot your device<br>2. Open the XinaA15 app<br>3. Tap `OpenJailbreak`<br>4. Tap `Cancel` to enter Safe Mode<br>5. Uninstall your tweak in a package mananger<br>6. Tap `ldrestart` in the XinaA15 app to exit out of safe mode.
+- **Enable Safe Mode and Uninstall Your Tweak:** <br>1. Reboot your device<br>2. Open the XinaA15 app<br>3. Tap `OpenJailbreak`<br>4. Tap `Cancel` to enter Safe Mode<br>5. Uninstall your tweak in a package mananger<br>6. Tap `ldrestart` in the XinaA15 app to exit out of safe mode.
 
-- **Reinstall the jailbreak environment**: <br>1. Reboot your device <br>2. Open the XinaA15 app<br>3. Tap the gear icon (Settings)<br> 4. Enable `Reinstall the jailbreak environment`<br>5. Tap `OpenJailbreak`<br>6. Tap `OK` after it finished.
+- **Reinstall the jailbreak environment:** <br>1. Reboot your device <br>2. Open the XinaA15 app<br>3. Tap the gear icon (Settings)<br> 4. Enable `Reinstall the jailbreak environment`<br>5. Tap `OpenJailbreak`<br>6. Tap `OK` after it finished.
 
 ***
 
@@ -157,21 +157,21 @@ In the new versions of Sileo: Xina, they disabled installing or removing package
 
 ### Sileo fails to open or crashes!
 Sileo can fail to open when you aren't jailbroken or Sileo is broken.
-- **Try rejailbreaking the device**: <br>1. Reboot your device<br>2. Open the XinaA15 app.<br>3. Tap `OpenJailbreak`
+- **Try rejailbreaking the device:** <br>1. Reboot your device<br>2. Open the XinaA15 app.<br>3. Tap `OpenJailbreak`
 
-- **Try reinstalling Sileo**: <br>1. Download Sileo: Xina from [here](https://github.com/Sileo/Sileo/releases)<br>2. Uninstall the old Sileo from TrollStore<br>3. Install the new Sileo: Xina IPA in TrollStore<br>4. Launch Sileo from your Home Screen.
+- **Try reinstalling Sileo:** <br>1. Download Sileo: Xina from [here](https://github.com/Sileo/Sileo/releases)<br>2. Uninstall the old Sileo from TrollStore<br>3. Install the new Sileo: Xina IPA in TrollStore<br>4. Launch Sileo from your Home Screen.
 
 ***
 
 ### Sileo shows "error 522"
-- **Clear Sileo's Cache**: <br>1. Open Sileo<br>2. Go to Sileo Setting<br>3. Scroll down and tap `Cache Size`<br>4. Press `OK` to Clear
+- **Clear Sileo's Cache:** <br>1. Open Sileo<br>2. Go to Sileo Setting<br>3. Scroll down and tap `Cache Size`<br>4. Press `OK` to Clear
 
-- **Try resetting your device's settings**: <br>1. Open Settings<br>2. Go to "General"<br>3. Go to "Transfer or Reset iPhone"<br>3. Tap "Reset All Settings"
+- **Try resetting your device's settings:** <br>1. Open Settings<br>2. Go to "General"<br>3. Go to "Transfer or Reset iPhone"<br>3. Tap "Reset All Settings"
 
 ***
 
 ### Sileo won't let me log in!
-- **Install Sileo: Nightly:** <br>1. Open a package manager.<br>2. Add [Amy's Repo](https://repo.anamy.gay)<br>3. Install "Sileo (Nightly Channel)"<br>4. Check your Home Screen.
+- **Install Sileo: Nightly** <br>1. Open a package manager.<br>2. Add [Amy's Repo](https://repo.anamy.gay)<br>3. Install "Sileo (Nightly Channel)"<br>4. Check your Home Screen.
 
 - **Install Sileo: Xina Beta** <br>1. Download from [here](https://github.com/Sileo/Sileo/releases)<br>2. Install the IPA through TrollStore<br>3. Check your Home Screen.
 
@@ -213,9 +213,9 @@ When you have the `unclutter.anamy.gay` repo, have something installed from it, 
 
 ### Tapping `Rebuild Icon Cache` in TrollStore deleted my jailbreak apps!
 This doesn't actually delete your apps, however it does make them disappear for a short period of time.
-- **Rebuild Icons in Saily**: <br>1. Install & Open Saily<br>2. Tap the gear icon (Settings)<br>3. Scroll down and tap the arrow for `Rebuild Icons`
+- **Rebuild Icons in Saily:** <br>1. Install & Open Saily<br>2. Tap the gear icon (Settings)<br>3. Scroll down and tap the arrow for `Rebuild Icons`
 
-- **Reinstall the Apps**: <br>1. Open your package manager<br>2. Find the missing apps<br>3. Reinstall the apps
+- **Reinstall the Apps:** <br>1. Open your package manager<br>2. Find the missing apps<br>3. Reinstall the apps
 
 ***
 ### Finished fixing XinaA15? Check out the _actual_ [FAQ](https://github.com/NotDarkn/XinaA15/wiki/Questions)
