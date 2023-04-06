@@ -1,5 +1,5 @@
 # Uninstalling XinaA15
-XinaA15 is not the best jailbreak and it's completely understandable that you wanna uninstall the jailbreak. However if you do uninstall the jailbreak, you agree that **this is irreversible and cannot be recovered.**
+XinaA15 is not the best jailbreak and it's completely understandable that you wanna uninstall the jailbreak. However if you do this, you agree that **this is irreversible and cannot be recovered.**
 
 ### Important Disclaimer
 The following _(and more)_ will be deleted:
@@ -9,7 +9,7 @@ The following _(and more)_ will be deleted:
 
 Upon uninstalling, you acknowledge that:
 - This action is **IRREVERSIBLE** and **cannot be recovered.**
-- You will no longer be able to install or use the jailbreak after uninstalling, and will need to [re-install](https://github.com/NotDarkn/XinaA15/wiki/Installation).
+- You will no longer be able to use the jailbreak after uninstalling, and will need to [re-install](https://github.com/NotDarkn/XinaA15/wiki/Installation).
 ***
 ### Uninstalling XinaA15 (Jailbreak)
 - Open XinaA15 and make sure you're jailbroken.
