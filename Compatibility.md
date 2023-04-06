@@ -37,7 +37,6 @@ XinaA15 will only work on a select amount of devices and iOS versions. If your d
 #### iPad Airs
 - iPad Air 3rd Generation [**(A12)**](https://en.wikipedia.org/wiki/Apple_A12)
 - iPad Air 4th Generation [**(A14)**](https://en.wikipedia.org/wiki/Apple_A14)
-- iPad Air 5th Generation [**(M1)**](https://en.wikipedia.org/wiki/Apple_M1)
 
 #### iPad Pros (11in)
 - iPad Pro 11-inch 1st Generation [**(A12X)**](https://en.wikipedia.org/wiki/Apple_A12X)
