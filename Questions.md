@@ -2,9 +2,9 @@
 If you have any questions that you wanted a quick answer to, you can go here and get an answer for it. Some of the FAQ here could be useful and some will not.
 
 ## Table of Contents
+- [How do I switch from XinaA15 to Fugu15 Max?](https://github.com/NotDarkn/XinaA15/wiki/Questions#how-do-i-switch-from-xinaa15-to-fugu15-max)
 - [Is XinaA15 free?](https://github.com/NotDarkn/XinaA15/wiki/Questions#is-xinaa15-free)
 - [Does XinaA15 support iOS 15.x?](https://github.com/NotDarkn/XinaA15/wiki/Questions#does-xinaa15-support-ios-15x)
-- [How do I switch from XinaA15 to Fugu15 Max?](https://github.com/NotDarkn/XinaA15/wiki/Questions#how-do-i-switch-from-xinaa15-to-fugu15-max)
 - [Is XinaA15 safe for end-users like me?](https://github.com/NotDarkn/XinaA15/wiki/Questions#is-xinaa15-safe-for-end-users-like-me)
 - [Will XinaA15 support A11 devices and lower?](https://github.com/NotDarkn/XinaA15/wiki/Questions#will-xinaa15-support-a11-devices-and-lower)
 - [Why doesn't XinaA15 support iOS 15.2 or over?](https://github.com/NotDarkn/XinaA15/wiki/Questions#why-doesnt-xinaa15-support-ios-152-or-over)
@@ -19,7 +19,16 @@ If you have any questions that you wanted a quick answer to, you can go here and
 - [Who made this Wiki? Any people to credit?](https://github.com/NotDarkn/XinaA15/wiki/Questions#who-made-this-wiki-any-people-to-credit)
 - [Who is "xina520" or "jacksight" and why are they affiliated with XinaA15?](https://github.com/NotDarkn/XinaA15/wiki/Questions#who-is-xina520-or-jacksight-and-why-are-they-affiliated-with-xinaa15)
 
-*** 
+***
+
+### How do I switch from XinaA15 to Fugu15 Max?
+This is actually quite a simple process, however you must do the following first:
+1. Uninstall the XinaA15 jailbreak [here](https://github.com/NotDarkn/XinaA15/wiki/Uninstalling).
+2. Download the [Fugu15 Max IPA](https://github.com/opa334/Fugu15/releases) and install with TrollStore.
+3. Disable your WiFi (cause you're on 15.0-15.1.1) and then press `Jailbreak`
+4. Enjoy using Fugu15 Max. Thank you for using XinaA15 and being with us.
+
+***
 
 ### Is XinaA15 free?
 Yes! XinaA15 is free and it will always stay that way. Every jailbreak these days will be free, and it wouldn't be right making it paid.
@@ -28,14 +37,6 @@ Yes! XinaA15 is free and it will always stay that way. Every jailbreak these day
 
 ### Does XinaA15 support iOS 15.x?
 XinaA15 only supports a few versions of iOS 15.x at the moment, which is 15.0 up to 15.1.1. You can read more about the compatibility [here](https://github.com/NotDarkn/XinaA15/wiki/Compatibility).
-
-***
-### How do I switch from XinaA15 to Fugu15 Max?
-This is actually quite a simple process, however you must do the following first:
-1. Uninstall the XinaA15 jailbreak [here](https://github.com/NotDarkn/XinaA15/wiki/Uninstalling).
-2. Download the [Fugu15 Max IPA](https://github.com/opa334/Fugu15/releases) and install with TrollStore.
-3. Disable your WiFi (cause you're on 15.0-15.1.1) and then press `Jailbreak`
-4. Enjoy using Fugu15 Max. Thank you for using XinaA15 and being with us.
 
 *** 
 
