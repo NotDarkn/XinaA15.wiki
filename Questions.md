@@ -24,9 +24,11 @@ If you have any questions that you wanted a quick answer to, you can go here and
 ### How do I switch from XinaA15 to Fugu15 Max?
 This is actually quite a simple process, however you must do the following first:
 1. Uninstall the XinaA15 jailbreak [here](https://github.com/NotDarkn/XinaA15/wiki/Uninstalling).
-2. Download the [Fugu15 Max IPA](https://github.com/opa334/Fugu15/releases) and install with TrollStore.
-3. Disable your WiFi (cause you're on 15.0-15.1.1) and then press `Jailbreak`
-4. Enjoy using Fugu15 Max. Thank you for using XinaA15 and being with us.
+2. Uninstall Sileo Nightly from [TrollStore](https://user-images.githubusercontent.com/73033672/230681409-6b61dc28-e88a-4773-95c5-4b5bff6a0868.jpeg).
+3. Open Filza and check `/private/preboot/<UDID>`, if a Procursus folder is there, **delete it.**
+3. Download the [Fugu15 Max IPA](https://github.com/opa334/Fugu15/releases) and install with TrollStore.
+4. Disable your WiFi (cause you're on 15.0-15.1.1) and then press `Jailbreak`
+5. Enjoy using Fugu15 Max. Thank you for having used XinaA15 and being with us.
 
 ***
 
