@@ -23,7 +23,7 @@ Upon uninstalling, you acknowledge that:
   ‎  ‎2. Tap the trash icon on [`Unintall Xina Jailbreak`](https://user-images.githubusercontent.com/73033672/225799895-6dd6039a-624e-4061-b012-d959dd1a4d3b.jpeg) <br>
   ‎  ‎3. Tap `OK` on [`Uninstallation needs to be done in the jailbreak mode`](https://user-images.githubusercontent.com/73033672/230099009-ea61dc1f-b321-4b84-8952-1567da5c4914.jpeg)
 
-- Let XinaA15 complete the process, then your device should no longer have any XinaA15 components.
+- Let XinaA15 complete the process, then your device should no longer have anything XinaA15 related.
 
 # Uninstalling TrollStore
 Removing TrollStore **is not recommended**, as it is very helpful and useful for people who like to sideload IPA's, like you! However, uninstalling it will fully remove everything that was related to XinaA15, even if it was just the app.<br>
