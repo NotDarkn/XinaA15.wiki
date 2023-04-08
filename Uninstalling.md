@@ -11,7 +11,7 @@ Upon uninstalling, you acknowledge that:
 - This action is **IRREVERSIBLE** and **cannot be recovered.**
 - You will no longer be able to use the jailbreak after uninstalling, and will need to [re-install](https://github.com/NotDarkn/XinaA15/wiki/Installation).
 ***
-### Uninstalling XinaA15 (Jailbreak)
+### Uninstalling XinaA15
 - Open XinaA15 and make sure you're jailbroken.
 
   ‎  ‎1. Make sure the console says: [`Currently in jailbreak status...`](https://user-images.githubusercontent.com/73033672/222778350-fd08071e-26ef-4a39-be00-c3467e39cb25.PNG) <br>
@@ -24,14 +24,6 @@ Upon uninstalling, you acknowledge that:
   ‎  ‎3. Tap `OK` on [`Uninstallation needs to be done in the jailbreak mode`](https://user-images.githubusercontent.com/73033672/230099009-ea61dc1f-b321-4b84-8952-1567da5c4914.jpeg)
 
 - Let XinaA15 complete the process, then your device should no longer have any XinaA15 components.
-***
-### Uninstalling XinaA15 (App)
-- Open TrollStore and find the XinaA15 app.
-
-- Tap on the XinaA15 app and tap: **`Uninstall App`** <br>
-→ If requested, tap **`Uninstall`** to confirm the uninstall.
-
-- Wait a few seconds and then the XinaA15 app should be gone.
 
 # Uninstalling TrollStore
 Removing TrollStore **is not recommended**, as it is very helpful and useful for people who like to sideload IPA's, like you! However, uninstalling it will fully remove everything that was related to XinaA15, even if it was just the app.<br>
