@@ -28,7 +28,7 @@ This is actually quite a simple process, however you must do the following first
 
 3. Open Filza and go into the folder `/private/preboot/<UUID>/`. If a Procursus folder is present, **delete it.**
 3. Download the [Fugu15 Max IPA](https://github.com/opa334/Fugu15/releases) and install with TrollStore.
-4. Disable your WiFi (cause you're on 15.0-15.1.1) and then press `Jailbreak`
+4. Disable your WiFi _(cause you're on 15.0-15.1.1)_ and then press `Jailbreak`
 5. Enjoy using Fugu15 Max. Thank you for having used XinaA15 and being with us.
 
 ***
