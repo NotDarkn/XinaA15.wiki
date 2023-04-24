@@ -17,6 +17,7 @@ If you have any questions that you wanted a quick answer to, you can go here and
 - [Why are there two GitHubs for XinaA15?](https://github.com/NotDarkn/XinaA15/wiki/Questions#why-are-there-two-githubs-for-xinaa15)
 - [Why is there the wiki and normal guides? Can't I use one?](https://github.com/NotDarkn/XinaA15/wiki/Questions#why-is-there-the-wiki-and-normal-guides-cant-i-use-one)
 - [Who made this Wiki? Any people to credit?](https://github.com/NotDarkn/XinaA15/wiki/Questions#who-made-this-wiki-any-people-to-credit)
+- [Are you done with the XinaA15 GitHub?](https://github.com/NotDarkn/XinaA15/wiki/Questions#are-you-done-with-the-xinaa15-github)
 - [Who is "xina520" or "jacksight" and why are they affiliated with XinaA15?](https://github.com/NotDarkn/XinaA15/wiki/Questions#who-is-xina520-or-jacksight-and-why-are-they-affiliated-with-xinaa15)
 
 ***
@@ -110,6 +111,11 @@ Yes exactly! You can use just one of them and it'll still work out for you. The 
 - [**The Community**](https://discord.gg/jb) <br>
 → Feedback was taken from multiple communities, most notably the r/Jailbreak community.
 
+***
+### Are you done with the XinaA15 GitHub?
+
+Simply put, **yes.**
+I have nothing else to add or change for the time-being. Maybe I'll change the installation information to match the discontinuation of Xina support in Sileo, but that's about it. XinaA15 is practically discontinued and because of that I am done.
 
 ***
 ### Who is "xina520" or "jacksight" and why are they affiliated with XinaA15?
