@@ -60,7 +60,7 @@ By default, a package manager such as a Cydia, Zebra, Sileo, etc, are not instal
 
 ### Installing Sileo
 1. Begin by downloading the latest version of Sileo: Xina from their GitHub: <br>
-[Sileo GitHub](https://github.com/Sileo/Sileo/releases)
+[Sileo GitHub](https://github.com/Sileo/Sileo/releases/tag/xina-beta-5)
 
 2. Install Sileo using TrollStore through one of the three methods mentioned prior.
 
