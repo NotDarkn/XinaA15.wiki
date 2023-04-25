@@ -138,7 +138,7 @@ Don't update any of those packages when using version `1.1.5` or higher, this wi
 ### Error "Depends firmware" appeared!
 - **Update XinaA15 to version** `1.1.4` or higher: <br>Follow the update guide [here](https://github.com/NotDarkn/XinaA15/wiki/Updating).
 
-- **Update Sileo: Xina** <br>1. Download from [here](https://github.com/Sileo/Sileo/releases)<br>2. Install the IPA through TrollStore<br>3. Check your Home Screen.
+- **Update Sileo: Xina** <br>1. Download from [here](https://github.com/Sileo/Sileo/releases/tag/xina-beta-5)<br>2. Install the IPA through TrollStore<br>3. Check your Home Screen.
 
 ***
 
@@ -160,7 +160,7 @@ In the new versions of Sileo: Xina, they disabled installing or removing package
 Sileo can fail to open when you aren't jailbroken or Sileo is broken.
 - **Try rejailbreaking the device:** <br>1. Reboot your device<br>2. Open the XinaA15 app.<br>3. Tap `OpenJailbreak`
 
-- **Try reinstalling Sileo:** <br>1. Download Sileo: Xina from [here](https://github.com/Sileo/Sileo/releases)<br>2. Uninstall the old Sileo from TrollStore<br>3. Install the new Sileo: Xina IPA in TrollStore<br>4. Launch Sileo from your Home Screen.
+- **Try reinstalling Sileo:** <br>1. Download Sileo: Xina from [here](https://github.com/Sileo/Sileo/releases/tag/xina-beta-5)<br>2. Uninstall the old Sileo from TrollStore<br>3. Install the new Sileo: Xina IPA in TrollStore<br>4. Launch Sileo from your Home Screen.
 
 ***
 
@@ -172,9 +172,7 @@ Sileo can fail to open when you aren't jailbroken or Sileo is broken.
 ***
 
 ### Sileo won't let me log in!
-- **Install Sileo: Nightly** <br>1. Open a package manager.<br>2. Add [Amy's Repo](https://repo.anamy.gay)<br>3. Install "Sileo (Nightly Channel)"<br>4. Check your Home Screen.
-
-- **Install Sileo: Xina Beta** <br>1. Download from [here](https://github.com/Sileo/Sileo/releases)<br>2. Install the IPA through TrollStore<br>3. Check your Home Screen.
+- **Install Sileo: Xina Beta** <br>1. Download from [here](https://github.com/Sileo/Sileo/releases/tag/xina-beta-5)<br>2. Install the IPA through TrollStore<br>3. Check your Home Screen.
 
 ***
 
@@ -192,9 +190,7 @@ Sileo can fail to open when you aren't jailbroken or Sileo is broken.
 ***
 
 ### Sileo won't respring the device automatically!
-- **Install Sileo: Nightly by a repo:** <br>1. Open your Package Manager<br>2. Go to Sources and add [Amy's Repo](https://repo.anamy.gay/)<br>3. Go into the Repo and install "Sileo (Nightly Channel)"<br>4. Check your Home Screen.
-
-- **Install the Sileo: Nightly by a .deb:** <br>1. Go to the [Sileo: Xina GitHub](https://github.com/Sileo/Sileo/releases)<br>2. Download the `org.coolstar.sileonightly.deb` in the releases<br>3. Open the .deb in Filza or a package manager<br>4. Install Sileo: Nightly and check your home screen.
+- **Install the Sileo: Nightly by a .deb:** <br>1. Go to the [Sileo: Xina GitHub](https://github.com/Sileo/Sileo/releases/tag/xina-beta-5)<br>2. Download the `org.coolstar.sileonightly.deb` in the releases<br>3. Open the .deb in Filza or a package manager<br>4. Install Sileo: Nightly and check your home screen.
 
 ***
 
