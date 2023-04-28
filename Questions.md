@@ -26,7 +26,6 @@ If you have any questions that you wanted a quick answer to, you can go here and
 This is actually quite a simple process, however you must do the following first:
 1. Uninstall the XinaA15 jailbreak [here](https://github.com/NotDarkn/XinaA15/wiki/Uninstalling).
 2. Uninstall Sileo Nightly from [TrollStore](https://user-images.githubusercontent.com/73033672/230707908-be8c9ddb-5895-4c31-ba34-a1c34be58a6e.jpeg)
-
 3. Open Filza and go into the folder `/private/preboot/<UUID>/`. If a Procursus folder is present, **delete it.**
 3. Download the [Fugu15 Max IPA](https://github.com/opa334/Fugu15/releases) and install with TrollStore.
 4. Disable your WiFi _(cause you're on 15.0-15.1.1)_ and then press `Jailbreak`
