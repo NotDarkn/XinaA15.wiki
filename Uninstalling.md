@@ -33,7 +33,7 @@ To migrate to Dopamine it's actually quite simple to do, however a few steps are
 2. Install [Filza (TrollStore)](https://www.tigisoftware.com/default/?p=439) and go into the folder `/private/preboot/<UUID>/`. **If** a Procursus folder is present, **delete it.**
 3. Download the latest [Dopamine IPA](https://github.com/opa334/Fugu15/releases) and install with TrollStore.
 4. Enable [Airplane Mode](https://support.apple.com/en-us/HT204234) _(cause you're on 15.0-15.1.1)_ and then press `Jailbreak`
-5. Enjoy using Dopamine Thank you for having used XinaA15 and being with us.
+5. Enjoy using Dopamine! Thank you for having used XinaA15 and being with us.
 
 ***
 ### Finished uninstalling? Look around the [Table of Contents](https://github.com/NotDarkn/XinaA15/wiki/Table-Of-Contents)
