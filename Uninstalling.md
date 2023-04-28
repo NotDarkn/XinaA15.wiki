@@ -25,7 +25,7 @@ Upon uninstalling, you acknowledge that:
 
 - Let XinaA15 complete the process, then your device should no longer have anything XinaA15 related.
 
-# Migrating to Fugu15
+# Migrating to Dopamine
 (in progress)
 
 ***
