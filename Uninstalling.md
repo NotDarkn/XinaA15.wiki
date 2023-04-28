@@ -25,56 +25,8 @@ Upon uninstalling, you acknowledge that:
 
 - Let XinaA15 complete the process, then your device should no longer have anything XinaA15 related.
 
-# Uninstalling TrollStore
-Removing TrollStore **is not recommended**, as it is very helpful and useful for people who like to sideload IPA's, like you! However, uninstalling it will fully remove everything that was related to XinaA15, even if it was just the app.<br>
-**Only one method is required!**
-***
-### Uninstalling through TrollStore
-> _Uninstalling through TrollStore is the easiest option._
-
-<details><summary><b>Uninstalling through TrollStore</b></summary>
-1. Open TrollStore and go into Settings.<br>
-2. Scroll down and tap <code>Uninstall TrollStore</code><br>
-3. Choose one of the options: <br>
-→ <b>Preserve all</b> of your apps and uninstall. <br>
-→ <b>Uninstall all</b> of your apps alongside TrollStore. <br>
-4. After tapping one of them, TrollStore should be uninstalled.</details>
-
-***
-### Uninstalling through Persistence Helper
-> _The Persistence Helper could be Tips, Calculator, etc._
-
-<details><summary><b>1. Uninstalling TrollStore</b></summary>
-1. Open your Persistence Helper (ex: Tips). <br>
-2. Tap <code>Uninstall TrollStore</code> <br>
-3. Choose one of the options: <br>
-→ <b>Preserve all</b> of your apps and uninstall. <br>
-→ <b>Uninstall all</b> of your apps alongside TrollStore. <br>
-4. After tapping one of them, TrollStore should be uninstalled.</details>
-
-<details><summary><b>2. Uninstalling the Persistence Helper</b></summary>
-1. Open your Persistence Helper (ex: Calendar) <br>
-2. Tap <code>Uninstall Persistence Helper</code> <br>
-3. Tap <code>Continue</code> <br>
-4. After tapping, it should almost instantly close and remove the Persistence Helper.</details>
-
-***
-### Uninstalling through GTA Car Tracker
-> _GTA Car Tracker is the app that lets you install TrollStore._
-
-<details><summary><b>1. Uninstalling TrollStore</b></summary>
-1. Open GTA Car Tracker<br>
-2. Tap <code>Uninstall TrollStore</code> <br>
-3. Choose one of the options: <br>
-→ <b>Preserve all</b> of your apps and uninstall. <br>
-→ <b>Uninstall all</b> of your apps alongside TrollStore. <br>
-4. After tapping one of them, TrollStore should be uninstalled.</details>
-
-<details><summary><b>2. Uninstalling GTA Car Tracker</b></summary>
-1. Open GTA Car Tracker.<br>
-2. Tap <code>Unregister Persistence Helper</code> <br>
-3. Go to your Home Screen.<br>
-4. Hold press on GTA Car Tracker, tap <code>Remove App</code>, tap <code>Delete App</code>, tap <code>Delete</code>.</details>
+# Migrating to Fugu15
+(in progress)
 
 ***
 ### Finished uninstalling? Look around the [Table of Contents](https://github.com/NotDarkn/XinaA15/wiki/Table-Of-Contents)
