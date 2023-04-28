@@ -26,7 +26,14 @@ Upon uninstalling, you acknowledge that:
 - Let XinaA15 complete the process, then your device should no longer have anything XinaA15 related.
 
 # Migrating to Dopamine
-(in progress)
+To migrate to Dopamine it's actually quite simple to do, however a few steps are needed in order to fully convert to another jailbreak.
+
+1. Uninstall the XinaA15 jailbreak [here](https://github.com/NotDarkn/XinaA15/wiki/Uninstalling).
+2. Uninstall Sileo Nightly from [TrollStore](https://user-images.githubusercontent.com/73033672/230707908-be8c9ddb-5895-4c31-ba34-a1c34be58a6e.jpeg)
+3. Open Filza and go into the folder `/private/preboot/<UUID>/`. **If** a Procursus folder is present, **delete it.**
+3. Download the [Dopamine IPA](https://github.com/opa334/Fugu15/releases) and install with TrollStore.
+4. Enable Airplane Mode _(cause you're on 15.0-15.1.1)_ and then press `Jailbreak`
+5. Enjoy using Dopamine Thank you for having used XinaA15 and being with us.
 
 ***
 ### Finished uninstalling? Look around the [Table of Contents](https://github.com/NotDarkn/XinaA15/wiki/Table-Of-Contents)
