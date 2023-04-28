@@ -26,7 +26,7 @@ Upon uninstalling, you acknowledge that:
 - Let XinaA15 complete the process, then your device should no longer have anything XinaA15 related.
 
 # Migrating to Dopamine
-Dopamine, also known as Fugu15 Max, is the successor to XinaA15 and all Xina users should migrate to it. Please follow the steps below to successfully migrate. 
+[Dopamine](https://github.com/opa334/Dopamine#dopamine), also known as Fugu15 Max, is the successor to XinaA15 and all Xina users should migrate to it. Please follow the steps below to successfully migrate. 
 > XinaA15 **MUST BE UNINSTALLED** in order to proceed.
 
 1. Uninstall Sileo Nightly from [TrollStore](https://user-images.githubusercontent.com/73033672/230707908-be8c9ddb-5895-4c31-ba34-a1c34be58a6e.jpeg)
