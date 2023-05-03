@@ -27,7 +27,7 @@ This is actually quite a simple process, however you must do the following first
 1. Uninstall the XinaA15 jailbreak [here](https://github.com/NotDarkn/XinaA15/wiki/Uninstalling).
 2. Uninstall Sileo Nightly from [TrollStore](https://user-images.githubusercontent.com/73033672/230707908-be8c9ddb-5895-4c31-ba34-a1c34be58a6e.jpeg)
 3. Install [Filza (TrollStore)](https://www.tigisoftware.com/default/?p=439) and go into the folder `/private/preboot/<UUID>/`. **If** a Procursus folder is present, **delete it.**
-4. Download the latest [Dopamine IPA](https://github.com/opa334/Fugu15/releases) and install with TrollStore.
+4. Download the latest [Dopamine IPA](https://github.com/opa334/Dopamine/releases) and install with TrollStore.
 5. Enable [Airplane Mode](https://support.apple.com/en-us/HT204234) _(cause you're on 15.0-15.1.1)_ and then press `Jailbreak`
 6. Enjoy using Dopamine! Thank you for having used XinaA15 and being with us.
 
