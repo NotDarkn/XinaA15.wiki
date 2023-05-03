@@ -2,7 +2,7 @@
 If you have any questions that you wanted a quick answer to, you can go here and get an answer for it. Some of the FAQ here could be useful and some will not.
 
 ## Table of Contents
-- [How do I switch from XinaA15 to Fugu15 Max?](https://github.com/NotDarkn/XinaA15/wiki/Questions#how-do-i-switch-from-xinaa15-to-fugu15-max)
+- [How do I switch from XinaA15 to Dopamine?](https://github.com/NotDarkn/XinaA15/wiki/Questions#how-do-i-switch-from-xinaa15-to-dopamine)
 - [Is XinaA15 free?](https://github.com/NotDarkn/XinaA15/wiki/Questions#is-xinaa15-free)
 - [Does XinaA15 support iOS 15.x?](https://github.com/NotDarkn/XinaA15/wiki/Questions#does-xinaa15-support-ios-15x)
 - [Is XinaA15 safe for end-users like me?](https://github.com/NotDarkn/XinaA15/wiki/Questions#is-xinaa15-safe-for-end-users-like-me)
@@ -22,14 +22,14 @@ If you have any questions that you wanted a quick answer to, you can go here and
 
 ***
 
-### How do I switch from XinaA15 to Fugu15 Max?
+### How do I switch from XinaA15 to Dopamine?
 This is actually quite a simple process, however you must do the following first:
 1. Uninstall the XinaA15 jailbreak [here](https://github.com/NotDarkn/XinaA15/wiki/Uninstalling).
 2. Uninstall Sileo Nightly from [TrollStore](https://user-images.githubusercontent.com/73033672/230707908-be8c9ddb-5895-4c31-ba34-a1c34be58a6e.jpeg)
 3. Install [Filza (TrollStore)](https://www.tigisoftware.com/default/?p=439) and go into the folder `/private/preboot/<UUID>/`. **If** a Procursus folder is present, **delete it.**
-4. Download the latest [Fugu15 Max IPA](https://github.com/opa334/Fugu15/releases) and install with TrollStore.
+4. Download the latest [Dopamine IPA](https://github.com/opa334/Fugu15/releases) and install with TrollStore.
 5. Enable [Airplane Mode](https://support.apple.com/en-us/HT204234) _(cause you're on 15.0-15.1.1)_ and then press `Jailbreak`
-6. Enjoy using Fugu15 Max! Thank you for having used XinaA15 and being with us.
+6. Enjoy using Dopamine! Thank you for having used XinaA15 and being with us.
 
 ***
 
