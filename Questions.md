@@ -16,8 +16,8 @@ If you have any questions that you wanted a quick answer to, you can go here and
 - [Why won't my tweaks last after a reboot?](https://github.com/NotDarkn/XinaA15/wiki/Questions#why-wont-my-tweaks-last-after-a-reboot)
 - [Why are there two GitHubs for XinaA15?](https://github.com/NotDarkn/XinaA15/wiki/Questions#why-are-there-two-githubs-for-xinaa15)
 - [Why is there the wiki and normal guides? Can't I use one?](https://github.com/NotDarkn/XinaA15/wiki/Questions#why-is-there-the-wiki-and-normal-guides-cant-i-use-one)
-- [Who made this Wiki? Any people to credit?](https://github.com/NotDarkn/XinaA15/wiki/Questions#who-made-this-wiki-any-people-to-credit)
 - [Are you done with the XinaA15 GitHub?](https://github.com/NotDarkn/XinaA15/wiki/Questions#are-you-done-with-the-xinaa15-github)
+- [Who made this Wiki? Any people to credit?](https://github.com/NotDarkn/XinaA15/wiki/Questions#who-made-this-wiki-any-people-to-credit)
 - [Who is "xina520" or "jacksight" and why are they affiliated with XinaA15?](https://github.com/NotDarkn/XinaA15/wiki/Questions#who-is-xina520-or-jacksight-and-why-are-they-affiliated-with-xinaa15)
 
 ***
@@ -96,6 +96,11 @@ There is only one official GitHub and it's [jacksight's GitHub](https://github.c
 Yes exactly! You can use just one of them and it'll still work out for you. The option I do however recommend using is the Wiki, as it provides much more information and in-depth steps compared to the simple nature of the normal guides. Of course just like with any normal human being, the normal guides will still be updated alongside the Wiki. This is just in case if people still prefer the simple nature of the guides, or if it's still more commonly used.
 
 ***
+### Are you done with the XinaA15 GitHub?
+
+**Yes.** I'm done with the GitHub. I have nothing else to add, remove, nor' edit. I am done and that's about it.
+
+***
 
 ### Who made this Wiki? Any people to credit?
 - [**NotDarkn**](https://github.com/NotDarkn) <br>
@@ -109,12 +114,6 @@ Yes exactly! You can use just one of them and it'll still work out for you. The 
 
 - [**The Community**](https://discord.gg/jb) <br>
 → Feedback was taken from multiple communities, most notably the r/Jailbreak community.
-
-***
-### Are you done with the XinaA15 GitHub?
-
-Simply put, **yes.**
-I have nothing else to add or change for the time-being. Maybe I'll change the installation information to match the discontinuation of Xina support in Sileo, but that's about it. XinaA15 is practically discontinued and because of that I am done.
 
 ***
 ### Who is "xina520" or "jacksight" and why are they affiliated with XinaA15?
