@@ -24,7 +24,7 @@ If you have any questions that you wanted a quick answer to, you can go here and
 
 ### How do I switch from XinaA15 to Dopamine?
 This is actually quite a simple process, however you must do the following first:
-1. Uninstall the XinaA15 jailbreak [here](https://github.com/NotDarkn/XinaA15/wiki/Uninstalling).
+1. Follow the uninstall guide for XinaA15 [here](https://github.com/NotDarkn/XinaA15/wiki/Uninstalling).
 2. Uninstall Sileo Nightly from [TrollStore](https://user-images.githubusercontent.com/73033672/230707908-be8c9ddb-5895-4c31-ba34-a1c34be58a6e.jpeg)
 3. Install [Filza (TrollStore)](https://www.tigisoftware.com/default/?p=439) and go into the folder `/private/preboot/<UUID>/`. **If** a Procursus folder is present, **delete it.**
 4. Download the latest [Dopamine IPA](https://github.com/opa334/Dopamine/releases) and install with TrollStore.
