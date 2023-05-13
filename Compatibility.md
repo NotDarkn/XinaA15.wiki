@@ -21,7 +21,7 @@ XinaA15 will only work on a select amount of devices and iOS versions. If your d
 #### iPhones
 - iPhone XS [**(A12)**](https://en.wikipedia.org/wiki/Apple_A12)
 - iPhone XR [**(A12)**](https://en.wikipedia.org/wiki/Apple_A12)
-- iPhone SE (2) [**(A12)**](https://en.wikipedia.org/wiki/Apple_A12)
+- iPhone SE (2) [**(A13)**](https://en.wikipedia.org/wiki/Apple_A12)
 - iPhone 11 [**(A13)**](https://en.wikipedia.org/wiki/Apple_A13)
 - iPhone 12 [**(A14)**](https://en.wikipedia.org/wiki/Apple_A14)
 - iPhone 13 [**(A15)**](https://en.wikipedia.org/wiki/Apple_A15)
