@@ -19,34 +19,35 @@ XinaA15 will only work on a select amount of devices and iOS versions. If your d
 ***
 ### Device Compatibility
 #### iPhones
-- iPhone XS [**(A12)**](https://en.wikipedia.org/wiki/Apple_A12)
-- iPhone XR [**(A12)**](https://en.wikipedia.org/wiki/Apple_A12)
-- iPhone SE (2) [**(A13)**](https://en.wikipedia.org/wiki/Apple_A12)
-- iPhone 11 [**(A13)**](https://en.wikipedia.org/wiki/Apple_A13)
-- iPhone 12 [**(A14)**](https://en.wikipedia.org/wiki/Apple_A14)
-- iPhone 13 [**(A15)**](https://en.wikipedia.org/wiki/Apple_A15)
-
+- [iPhone XS](https://theapplewiki.com/wiki/D321AP)
+- [iPhone XR](https://theapplewiki.com/wiki/N841AP)
+- [iPhone 11](https://theapplewiki.com/wiki/N104AP)
+- [iPhone SE **(2)**](https://theapplewiki.com/wiki/D74AP)
+- [iPhone 12](https://theapplewiki.com/wiki/D53gAP)
+- [iPhone 13](https://theapplewiki.com/wiki/D17AP)
+***
 #### iPads
-- iPad 8th Generation [**(A12)**](https://en.wikipedia.org/wiki/Apple_A12)
-- iPad 9th Generation [**(A13)**](https://en.wikipedia.org/wiki/Apple_A13)
-
+- [iPad **(8th Generation)**](https://theapplewiki.com/wiki/IPad_(8th_generation))
+- [iPad **(9th Generation)**](https://theapplewiki.com/wiki/IPad_(9th_generation))
+***
 #### iPad Minis
-- iPad Mini 5th Generation [**(A12)**](https://en.wikipedia.org/wiki/Apple_A12)
-- iPad Mini 6th Generation [**(A15)**](https://en.wikipedia.org/wiki/Apple_A15)
-
+- [iPad Mini **(5th Generation)**](https://theapplewiki.com/wiki/IPad_mini_(5th_generation))
+- [iPad Mini **(6th Generation)**](https://theapplewiki.com/wiki/IPad_mini_(6th_generation))
+***
 #### iPad Airs
-- iPad Air 3rd Generation [**(A12)**](https://en.wikipedia.org/wiki/Apple_A12)
-- iPad Air 4th Generation [**(A14)**](https://en.wikipedia.org/wiki/Apple_A14)
-
+- [iPad Air **(3rd Generation)**](https://theapplewiki.com/wiki/IPad_Air_(3rd_generation))
+- [iPad Air **(4th Generation)**](https://theapplewiki.com/wiki/IPad_Air_(4th_generation))
+***
 #### iPad Pros (11in)
-- iPad Pro 11-inch 1st Generation [**(A12X)**](https://en.wikipedia.org/wiki/Apple_A12X)
-- iPad Pro 11-inch 2nd Generation [**(A12Z)**](https://en.wikipedia.org/wiki/Apple_A12Z)
-- iPad Pro 11-inch 3rd Generation [**(M1)**](https://en.wikipedia.org/wiki/Apple_M1)
-
+- [iPad Pro (11-inch) **(1st Generation)**](https://theapplewiki.com/wiki/IPad_Pro_(11-inch)_(1st_generation))
+- [iPad Pro (11-inch) **(2nd Generation)**](https://theapplewiki.com/wiki/IPad_Pro_(11-inch)_(2nd_generation))
+- [iPad Pro (11-inch) **(3rd Generation)**](https://theapplewiki.com/wiki/IPad_Pro_(11-inch)_(3rd_generation))
+***
 #### iPad Pros (12in)
-- iPad Pro 12.9in 3rd Generation [**(A12X)**](https://en.wikipedia.org/wiki/Apple_A12X)
-- iPad Pro 12.9in 4th Generation [**(A12Z)**](https://en.wikipedia.org/wiki/Apple_A12Z)
-- iPad Pro 12.9in 5th Generation [**(M1)**](https://en.wikipedia.org/wiki/Apple_M1)
+- [iPad Pro (12.9in) **(3rd Generation)**](https://theapplewiki.com/wiki/IPad_Pro_(12.9-inch)_(3rd_generation))
+- [iPad Pro (12.9in) **(4th generation)**](https://theapplewiki.com/wiki/IPad_Pro_(12.9-inch)_(4th_generation))
+- [iPad Pro (12.9in) **(5th Generation)**](https://theapplewiki.com/wiki/IPad_Pro_(12.9-inch)_(5th_generation))
+
 
 ***
 
