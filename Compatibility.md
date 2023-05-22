@@ -19,12 +19,12 @@ XinaA15 will only work on a select amount of devices and iOS versions. If your d
 ***
 ### Device Compatibility
 #### iPhones
-- [iPhone XS](https://theapplewiki.com/wiki/D321AP)
-- [iPhone XR](https://theapplewiki.com/wiki/N841AP)
-- [iPhone 11](https://theapplewiki.com/wiki/N104AP)
-- [iPhone SE **(2)**](https://theapplewiki.com/wiki/D74AP)
-- [iPhone 12](https://theapplewiki.com/wiki/D53gAP)
-- [iPhone 13](https://theapplewiki.com/wiki/D17AP)
+- [iPhone **XS**](https://theapplewiki.com/wiki/D321AP)
+- [iPhone **XR**](https://theapplewiki.com/wiki/N841AP)
+- [iPhone **11**](https://theapplewiki.com/wiki/N104AP)
+- [iPhone **SE (2)**](https://theapplewiki.com/wiki/D74AP)
+- [iPhone **12**](https://theapplewiki.com/wiki/D53gAP)
+- [iPhone **13**](https://theapplewiki.com/wiki/D17AP)
 ***
 #### iPads
 - [iPad **(8th Generation)**](https://theapplewiki.com/wiki/IPad_(8th_generation))
