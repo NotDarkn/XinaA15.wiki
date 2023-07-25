@@ -36,4 +36,4 @@ Upon uninstalling, you acknowledge that:
 5. Enjoy using Dopamine! Thank you for having used XinaA15 and being with us.
 
 ***
-### Finished uninstalling? Look around the [Table of Contents](https://github.com/NotDarkn/XinaA15/wiki/Table-Of-Contents)
+### Finished uninstalling? Look around the [FAQ](https://github.com/NotDarkn/XinaA15/wiki/Questions)
