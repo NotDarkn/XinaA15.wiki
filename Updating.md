@@ -81,4 +81,4 @@ Upon or before updating, the following will be **kept**:
        ‎  ‎  ‎  ‎  ‎  ‎  ‎Repeat the jailbreak process again by tapping [`OpenJailbreak`](https://user-images.githubusercontent.com/73033672/222776992-cda62b9a-ebd0-4fce-9d6a-dc716d4b4be6.png). <br>
 
 ***
-### Finished updating? Look around the [Table of Contents](/NotDarkn/XinaA15/wiki/Table-of-Contents)
+### Finished updating? Look around the [FAQ](https://github.com/NotDarkn/XinaA15/wiki/Questions)
