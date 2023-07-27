@@ -26,7 +26,7 @@ If you have any questions that you wanted a quick answer to, you can go here and
 This is actually quite a simple process, however you must do the following first:
 1. Follow the uninstall guide for XinaA15 [here](https://github.com/NotDarkn/XinaA15/wiki/Uninstalling).
 2. Uninstall Sileo Nightly from [TrollStore](https://user-images.githubusercontent.com/73033672/230707908-be8c9ddb-5895-4c31-ba34-a1c34be58a6e.jpeg)
-3. Install [Filza (TrollStore)](https://www.tigisoftware.com/default/?p=439) and go into the folder `/private/preboot/<UUID>/`. **If** a Procursus folder is present, **delete it.**
+3. Install [Filza (TrollStore)](https://www.tigisoftware.com/default/?p=439) and go into the folder `/private/preboot/<UUID>/`. **If** a Procursus folder is present, **delete it.** Skip this step if there **isn't** a Procursus folder.
 4. Download the latest [Dopamine IPA](https://github.com/opa334/Dopamine/releases) and install with TrollStore.
 5. Open the Dopamine app and then tap `Jailbreak`, Wi-Fi will be automatically disabled for you.
 6. Enjoy using Dopamine! Thank you for having used XinaA15 and being with us.
