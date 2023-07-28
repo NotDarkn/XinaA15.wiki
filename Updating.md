@@ -17,7 +17,7 @@ Upon or before updating, the following will be **kept**:
 → **If requested**, tap **`Uninstall`** to confirm the uninstall.
 
 - After uninstalling, download the latest XinaA15 IPA from the GitHub Releases: <br>
-[XinaA15 Downloads](https://github.com/jacksight/xina520_official_jailbreak/releases)
+[XinaA15 Downloads](https://github.com/NotDarkn/XinaA15/releases)
 
 - Upon downloading, install the new XinaA15 IPA using any of the methods below. <br>
   <details><summary><b>Method 1:</b> Opening the .ipa in TrollStore</summary>
