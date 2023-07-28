@@ -74,7 +74,7 @@ As of version `1.1.7.x`, XinaA15 has gotten extremely more stable compared to lo
 *** 
 
 ### How often does XinaA15 update?
-There isn't really a guaranteed answer for how often XinaA15 updates. It could update once every month, it could update once every week, or twice every 3 days, it really varies. You could take a look at the [GitHub Releases](https://github.com/jacksight/xina520_official_jailbreak/relases) and think of an answer yourself.
+There isn't really a guaranteed answer for how often XinaA15 updates. It could update once every month, it could update once every week, or twice every 3 days, it really varies. You could take a look at the [GitHub Releases](https://github.com/NotDarkn/XinaA15/releases) and think of an answer yourself.
 
 ***
 
