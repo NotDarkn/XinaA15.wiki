@@ -3,6 +3,7 @@ If you have any questions that you wanted a quick answer to, you can go here and
 
 ## Table of Contents
 - [How do I switch from XinaA15 to Dopamine?](https://github.com/NotDarkn/XinaA15/wiki/Questions#how-do-i-switch-from-xinaa15-to-dopamine)
+- [How do I fix my XinaA15 issues?](https://github.com/NotDarkn/XinaA15/wiki/Questions#how-do-i-fix-my-xinaa15-issues)
 - [Is XinaA15 free?](https://github.com/NotDarkn/XinaA15/wiki/Questions#is-xinaa15-free)
 - [Does XinaA15 support iOS 15.x?](https://github.com/NotDarkn/XinaA15/wiki/Questions#does-xinaa15-support-ios-15x)
 - [Is XinaA15 safe for end-users like me?](https://github.com/NotDarkn/XinaA15/wiki/Questions#is-xinaa15-safe-for-end-users-like-me)
@@ -30,6 +31,13 @@ This is actually quite a simple process, however you must do the following first
 4. Download the latest [Dopamine IPA](https://github.com/opa334/Dopamine/releases) and install with TrollStore.
 5. Open the Dopamine app and then tap `Jailbreak`, Wi-Fi will be automatically disabled for you.
 6. Enjoy using Dopamine! Thank you for having used XinaA15 and being with us.
+
+***
+
+### How do I fix my XinaA15 issues?
+
+Go to the Wiki page here: [FAQ: Fixes](https://github.com/NotDarkn/XinaA15/wiki/Fixes) <br>
+This has a list of every possible fix currently known for issues on XinaA15.
 
 ***
 
