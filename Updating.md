@@ -49,7 +49,7 @@ Upon or before updating, the following will be **kept**:
 ### Updating XinaA15 (Jailbreak)
 - Begin by rebooting your device
   <details><summary><b>Method 1: </b><a href="https://user-images.githubusercontent.com/73033672/225798629-6c463482-f087-4fd5-a682-9c3ca8b55fda.png">Slide to Power Off</a></summary>
-       ‎  ‎  ‎  ‎  ‎1. Hold the <a href="https://support.apple.com/en-us/HT201559)">button combination</a> to go to the Power Menu.<br>
+       ‎  ‎  ‎  ‎  ‎1. Hold the <a href="https://support.apple.com/en-us/HT201559">button combination</a> to go to the Power Menu.<br>
        ‎  ‎  ‎  ‎  ‎2. Look at the top and drag the slider to power off your phone.<br>
        ‎  ‎  ‎  ‎  ‎3. Wait about 10 to 15 seconds for your phone to fully turn off. <br> 
        ‎  ‎  ‎  ‎  4. Hold the power button till the Apple Logo shows up.</details>
