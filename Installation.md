@@ -42,7 +42,7 @@ You can follow the guide on how to install TrollStore from here: <br>
 
     1. Go into [Settings](https://github.com/NotDarkn/XinaA15/assets/73033672/ba00fede-06bb-4988-9fb2-d7b9dd18ff10). <br>
     2. Untick/Disable [`Auto install of Saily for the first time`](https://github.com/NotDarkn/XinaA15/assets/73033672/e186727d-85c5-4cf8-a7eb-a82d67ad3536).
-    3. Exit out of Settings by clicking the [arrow](https://github.com/NotDarkn/XinaA15/assets/73033672/fabed760-1b3f-4902-8f71-95d4a2699213).
+    3. Exit out of Settings by clicking the [back arrow icon](https://github.com/NotDarkn/XinaA15/assets/73033672/fabed760-1b3f-4902-8f71-95d4a2699213).
 
 - In the main menu of the XinaA15 app, start the jailbreak.
 
