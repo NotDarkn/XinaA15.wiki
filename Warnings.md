@@ -14,7 +14,7 @@ Many tweaks will be unsupported unless they're updated to support rootless + iOS
 Due to how XinaA15 is still in development & beta, the jailbreak is not fully stable and it should be always used with precaution.</details>
 
 <details><summary>XinaA15 can <b>randomly reboot your device.</b></summary>
-This is hopefully to be fixed fully as updates keep rolling out, however as of <code>1.1.8</code>, random reboots can <i>still</i> occur every now and then.</details>
+This is hopefully to be fixed fully as updates keep rolling out, however as of <code>2.0.8</code>, random reboots can <i>still</i> occur every now and then.</details>
 
 <details><summary>XinaA15 <b>installs tweaks at <code>/var/</code> instead of root (<code>/</code>).</summary>
 Since XinaA15 installs tweaks at a directory different than root, it can cause issues with tweaks that have not updated to support rootless yet. </details>
@@ -33,7 +33,7 @@ If your device is stuck on the respring icon spinning forever, you are stuck in 
 If you use the jailbreak incorrectly you can lose data such as: Photos, Documents, App Data, and much more.</details>
 
 <details><summary><b><a href=https://user-images.githubusercontent.com/73033672/222571264-2c262959-96a1-4c21-8373-83ba4b8d1104.png>Corrupted Jailbreak</a></b></summary>
-Installing bad tweaks, upgrading the 40+ packages, or anything else dangerous, it could break the jailbreak.</details>
+Installing bad tweaks, replacing core packages, or anything else dangerous, it could break the jailbreak.</details>
 
 ***
 ### Preventing Damage
@@ -46,10 +46,10 @@ You can use iTunes on Windows or Finder on macOS to backup your device locally. 
 If you download tweaks from unknown repos, piracy repos, or anywhere else that isn't trusted, you can endanger your phone.</details>
 
 <details><summary><b><a href=https://docs.google.com/spreadsheets/d/1-VPAvqYYFdiRd2V8iXUNxz7gd9p4UcWsChNwuAU9zcI/htmlview>Check the XinaA15 Tweak Compatibility List.</a></b></summary>
-XinaA15 is a rootless jailbreak so it's always best to check the [Tweak Compatibility List](https://docs.google.com/spreadsheets/d/1-VPAvqYYFdiRd2V8iXUNxz7gd9p4UcWsChNwuAU9zcI/htmlview) to make sure what tweaks work with XinaA15 and what don't. </details>
+XinaA15 is a rootless jailbreak so it's always best to check the <a href="https://docs.google.com/spreadsheets/d/1-VPAvqYYFdiRd2V8iXUNxz7gd9p4UcWsChNwuAU9zcI/htmlview">Tweak Compatibility List</a> to make sure what tweaks work with XinaA15 and what don't. </details>
 
-<details><summary><b><a href=https://user-images.githubusercontent.com/73033672/224748135-684c208d-7816-4aaf-9d2f-0af48e9f3273.png>Do not update the 40+ packages in Sileo or Saily.</a></b></summary>
-When using XinaA15, you must not update the 40+ packages when you add the Procursus repo. If you upgrade these, you will break the jailbreak.</details>
+<details><summary><b><a href=https://www.reddit.com/r/jailbreak/comments/146e770/>Do not install the Legacy arm64e Support tweak.</a></b></summary>
+XinaA15 does <b>NOT</b> support the Legacy arm64e Support tweak, especially on version `2.0.8` and later. This will give you a black screen.</details>
 
 ***
 ### Accepted the risks? Start reading the [Installation Guide](https://github.com/NotDarkn/XinaA15/wiki/Installation)
