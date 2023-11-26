@@ -22,7 +22,7 @@ XinaA15 has many unfortunate downsides due to its unfortunate circumstances.
 - XinaA15 is a **rootless jailbreak.**
 - XinaA15 is **in beta and development.**
 - XinaA15 **does not include a package manager.**
-- XinaA15 **breaks upon updating core packages.**
+- XinaA15 **breaks upon updating core packages on v1.x**
 - Much more information can be found at the [Warnings List](https://github.com/NotDarkn/XinaA15/wiki/Warnings).
 
 ***
