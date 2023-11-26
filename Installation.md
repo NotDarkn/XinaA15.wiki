@@ -60,7 +60,7 @@ You can follow the guide on how to install TrollStore from here: <br>
        ‎  ‎  ‎  ‎  ‎- **If it doesn't state either of that:** <br>
        ‎  ‎  ‎  ‎  ‎  ‎  ‎Repeat the jailbreak process again by tapping [`OpenJailbreak`](https://github.com/NotDarkn/XinaA15/assets/73033672/ede03f1c-c20c-4870-9e28-9cea4d9dd708). <br>
 
-- After you've successfully jailbroken, you may continue to [**Installing Post-Install Tweaks**](https://github.com/NotDarkn/XinaA15/wiki/Installation#post-install-configuration)
+- After you've successfully jailbroken, you may continue to [**Post-Install Configuration**](https://github.com/NotDarkn/XinaA15/wiki/Installation#post-install-configuration)
 
 # Post-Install Configuration
 When you install XinaA15 for the first time, there are a couple things that you must do to have a smoother experience. This includes stuff such as a new PreferenceLoader, RocketBootstrap, and more.
