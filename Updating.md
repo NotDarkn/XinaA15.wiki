@@ -62,23 +62,23 @@ Upon or before updating, the following will be **kept**:
 - Go to your home screen, open XinaA15, and enable **`Reinstall the jailbreak environment`** <br>
 
   ‎  ‎1. Open the XinaA15 app. <br>
-  ‎  ‎2. Go into [Settings](https://user-images.githubusercontent.com/73033672/225799443-b3bf693c-83a8-4dd3-aae9-fa496ef64033.jpeg) <br>
+  ‎  ‎2. Go into [Settings](https://github.com/NotDarkn/XinaA15/assets/73033672/ba00fede-06bb-4988-9fb2-d7b9dd18ff10) <br>
   ‎  ‎3. Enable the [`Reinstall the jailbreak environment`](https://user-images.githubusercontent.com/73033672/226413481-451c3382-b908-42db-913c-93c580ea7bf7.jpeg) option.
 
 - Exit out of the XinaA15 settings, start the jailbreak, and let it finish. <br>
 
-  ‎  1. Tap the [back arrow icon](https://user-images.githubusercontent.com/73033672/226414407-a0b6b976-1af3-46d2-9175-fc3a8003ff43.jpeg) to exit out of settings. <br>
-  ‎  2. Tap [`OpenJailbreak`](https://user-images.githubusercontent.com/73033672/222776992-cda62b9a-ebd0-4fce-9d6a-dc716d4b4be6.png) to start the jailbreak. <br>
-  ‎  ‎3. Tap `OK` on [`jailbreak is about to be completed!`](https://user-images.githubusercontent.com/73033672/222777507-271eba27-7cc7-4d56-afbe-4a4720d1dc73.png) <br>
+  ‎  1. Tap the [back arrow icon](https://github.com/NotDarkn/XinaA15/assets/73033672/fabed760-1b3f-4902-8f71-95d4a2699213) to exit out of settings. <br>
+  ‎  2. Tap [`OpenJailbreak`](https://github.com/NotDarkn/XinaA15/assets/73033672/ede03f1c-c20c-4870-9e28-9cea4d9dd708) to start the jailbreak. <br>
+  ‎  ‎3. Tap `OK` on [`jailbreak is about to be completed!`](https://github.com/NotDarkn/XinaA15/assets/73033672/da034354-d4b9-4eba-b9d3-f86012b6edfe) <br>
   ‎  ‎‎4. Your phone should now respring or ldrestart.
 
 - Re-open the XinaA15 app, and check if you're jailbroken. <br>
 
-  ‎  ‎1. Make sure the console says: [`Currently in jailbreak status...`](https://user-images.githubusercontent.com/73033672/222778350-fd08071e-26ef-4a39-be00-c3467e39cb25.PNG) <br>
-  ‎  ‎2. Make sure the button says: [`Re-Jailbreak`](https://user-images.githubusercontent.com/73033672/222778467-1da92a03-fe21-4cac-a570-b98d9fe2a9fd.PNG) <br>
+  ‎  ‎1. Make sure the console says: [`Currently in jailbreak status...`](https://github.com/NotDarkn/XinaA15/assets/73033672/d1d11ae8-0bac-4659-a0df-9f2d683026bb) <br>
+  ‎  ‎2. Make sure the button says: [`Jailbreak Status`](https://github.com/NotDarkn/XinaA15/assets/73033672/bb91d302-a5f8-47c6-8719-ef38e6b9a5a0) <br>
 ‎ <br>
        ‎  ‎  ‎  ‎  ‎- **If it doesn't state either of that:** <br>
-       ‎  ‎  ‎  ‎  ‎  ‎  ‎Repeat the jailbreak process again by tapping [`OpenJailbreak`](https://user-images.githubusercontent.com/73033672/222776992-cda62b9a-ebd0-4fce-9d6a-dc716d4b4be6.png). <br>
+       ‎  ‎  ‎  ‎  ‎  ‎  ‎Repeat the jailbreak process again by tapping [`OpenJailbreak`](https://github.com/NotDarkn/XinaA15/assets/73033672/ede03f1c-c20c-4870-9e28-9cea4d9dd708). <br>
 
 ***
 ### Finished updating? Look around the [FAQ](https://github.com/NotDarkn/XinaA15/wiki/Questions)
