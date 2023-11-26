@@ -47,7 +47,7 @@ Yes! XinaA15 is free and it will always stay that way. Every jailbreak these day
 *** 
 
 ### Does XinaA15 support iOS 15.x?
-XinaA15 only supports a few versions of iOS 15.x at the moment, which is 15.0 up to 15.1.1. You can read more about the compatibility [here](https://github.com/NotDarkn/XinaA15/wiki/Compatibility).
+XinaA15 only supports a few versions of iOS 15.x at the moment, which is 15.0 up to 15.4.1. You can read more about the compatibility [here](https://github.com/NotDarkn/XinaA15/wiki/Compatibility).
 
 *** 
 
@@ -61,8 +61,8 @@ Unfortunately (and fortunately), **no.** The reason for this is because you'll b
 
 *** 
 
-### Why doesn't XinaA15 support iOS 15.2 or over?
-As of `March 10, 2023`, XinaA15 does not support 15.2 or higher because of how the exploits that are used in XinaA15 are patched in versions like 15.2 or newer. Because of this, Xina520 would need to implement other exploits to support iOS 15.2 or higher.
+### Why doesn't XinaA15 support iOS 15.5 or over?
+As of `November 26, 2023`, XinaA15 does not support 15.5 or higher because of how the exploits that are used in XinaA15 are patched in versions like 15.5 or newer. Because of this, Xina520 would need to implement other exploits to support iOS 15.5 or higher.
 
 ***
 
@@ -77,7 +77,7 @@ TrollStore is more preferred than other sideloaders because it allows the XinaA1
 *** 
 
 ### Why is XinaA15 so unstable?
-As of version `1.1.7.x`, XinaA15 has gotten extremely more stable compared to lower versions such as `1.1.6.2` or `1.1.3.6`. However that doesn't mean it's still fully stable. The reason it's unstable is because **it's still in-development and it's in public beta.** Everything isn't stable and won't be for quite a while.
+As of version `2.0.8`, Xina15 has improved in stability significantly over it's inferior versions. Over the 8-month development span between `1.1.8` and `2.0.8`, many changes, additions, and improvements were made which improved stability and many other issues. Of course it isn't perfect, however it's much better than older versions.
 
 *** 
 
