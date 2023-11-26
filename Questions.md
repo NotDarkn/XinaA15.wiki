@@ -8,7 +8,7 @@ If you have any questions that you wanted a quick answer to, you can go here and
 - [Does XinaA15 support iOS 15.x?](https://github.com/NotDarkn/XinaA15/wiki/Questions#does-xinaa15-support-ios-15x)
 - [Is XinaA15 safe for end-users like me?](https://github.com/NotDarkn/XinaA15/wiki/Questions#is-xinaa15-safe-for-end-users-like-me)
 - [Will XinaA15 support A11 devices and lower?](https://github.com/NotDarkn/XinaA15/wiki/Questions#will-xinaa15-support-a11-devices-and-lower)
-- [Why doesn't XinaA15 support iOS 15.2 or over?](https://github.com/NotDarkn/XinaA15/wiki/Questions#why-doesnt-xinaa15-support-ios-152-or-over)
+- [Why doesn't XinaA15 support iOS 15.5 or over?](https://github.com/NotDarkn/XinaA15/wiki/Questions#why-doesnt-xinaa15-support-ios-155-or-over)
 - [What tweaks are compatible?](https://github.com/NotDarkn/XinaA15/wiki/Questions#what-tweaks-are-compatible-with-XinaA15)
 - [Why is TrollStore preferred over other sideloaders?](https://github.com/NotDarkn/XinaA15/wiki/Questions#why-is-trollstore-preferred-over-other-sideloaders)
 - [Why is XinaA15 so unstable?](https://github.com/NotDarkn/XinaA15/wiki/Questions#why-is-xinaa15-so-unstable)
