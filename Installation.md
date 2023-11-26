@@ -38,42 +38,29 @@ You can follow the guide on how to install TrollStore from here: <br>
 - After installing, you may proceed to [**Installing XinaA15 (Jailbreak)**](https://github.com/NotDarkn/XinaA15/wiki/Installation#installing-xinaa15-jailbreak)
 ***
 ### Installing XinaA15 (Jailbreak)
-- Go to your Home Screen and open the XinaA15 app, then start the jailbreak. 
+- Go to your Home Screen and open the XinaA15 app, and change some settings.
 
-  ‎  ‎1. Tap the [`OpenJailbreak`](https://user-images.githubusercontent.com/73033672/222776992-cda62b9a-ebd0-4fce-9d6a-dc716d4b4be6.png) button on the bottom. <br>
+    1. Go into [Settings](https://github.com/NotDarkn/XinaA15/assets/73033672/ba00fede-06bb-4988-9fb2-d7b9dd18ff10). <br>
+    2. Untick/Disable [`Auto install of Saily for the first time`](https://github.com/NotDarkn/XinaA15/assets/73033672/e186727d-85c5-4cf8-a7eb-a82d67ad3536).
+    3. Exit out of Settings by clicking the [arrow](https://github.com/NotDarkn/XinaA15/assets/73033672/fabed760-1b3f-4902-8f71-95d4a2699213).
+
+- In the main menu of the XinaA15 app, start the jailbreak.
+
+  ‎  ‎1. Tap the [`OpenJailbreak`](https://github.com/NotDarkn/XinaA15/assets/73033672/ede03f1c-c20c-4870-9e28-9cea4d9dd708) button on the bottom. <br>
   ‎  ‎2. Wait about 2 minutes for the jailbreak to finish. <br>
-  ‎  ‎3. A `jailbreak is about to be completed!` message will pop up, tap [`OK`](https://user-images.githubusercontent.com/73033672/222777507-271eba27-7cc7-4d56-afbe-4a4720d1dc73.png) <br>
+  ‎  ‎3. A [`jailbreak is about to be completed!`](https://github.com/NotDarkn/XinaA15/assets/73033672/0b9ddaa4-6633-45ae-a104-fd51d12ffa00)
+ message will pop up, tap [`OK`](https://github.com/NotDarkn/XinaA15/assets/73033672/da034354-d4b9-4eba-b9d3-f86012b6edfe) <br>
   ‎  ‎‎4. Your phone should now reboot or ldrestart. <br>
 
 - Re-open the XinaA15 app, and check if you're jailbroken. <br>
 
-  ‎  ‎1. Make sure the console says: [`Currently in jailbreak status...`](https://user-images.githubusercontent.com/73033672/222778350-fd08071e-26ef-4a39-be00-c3467e39cb25.PNG) <br>
-  ‎  ‎2. Make sure the button says: [`Re-Jailbreak`](https://user-images.githubusercontent.com/73033672/222778467-1da92a03-fe21-4cac-a570-b98d9fe2a9fd.PNG) <br>
+  ‎  ‎1. Make sure the console says: [`Currently in jailbreak status...`](https://github.com/NotDarkn/XinaA15/assets/73033672/d1d11ae8-0bac-4659-a0df-9f2d683026bb) <br>
+  ‎  ‎2. Make sure the button says: [`Jailbreak Status`](https://github.com/NotDarkn/XinaA15/assets/73033672/bb91d302-a5f8-47c6-8719-ef38e6b9a5a0) <br>
 ‎ <br>
        ‎  ‎  ‎  ‎  ‎- **If it doesn't state either of that:** <br>
-       ‎  ‎  ‎  ‎  ‎  ‎  ‎Repeat the jailbreak process again by tapping [`OpenJailbreak`](https://user-images.githubusercontent.com/73033672/222776992-cda62b9a-ebd0-4fce-9d6a-dc716d4b4be6.png). <br>
+       ‎  ‎  ‎  ‎  ‎  ‎  ‎Repeat the jailbreak process again by tapping [`OpenJailbreak`](https://github.com/NotDarkn/XinaA15/assets/73033672/ede03f1c-c20c-4870-9e28-9cea4d9dd708). <br>
 
-- After you've successfully jailbroken, you may continue to [**Installing a Package Manager**](https://github.com/NotDarkn/XinaA15/wiki/Installation#installing-a-package-manager)
-
-# Installing a Package Manager
-By default, a package manager such as a Cydia, Zebra, Sileo, etc, are not installed automatically after jailbreaking. This was added then removed in older XinaA15 versions due to "issues".
-
-### Installing Sileo
-1. Begin by downloading the latest version of Sileo: Xina from their GitHub: <br>
-[Sileo GitHub](https://github.com/Sileo/Sileo/releases/tag/xina-beta-5)
-
-2. Install Sileo using TrollStore through one of the three methods mentioned prior.
-
-3. Go to your Home Screen and open Sileo: Nightly. 
-***
-### Installing Saily 
-> Saily is **NOT RECOMMENDED** and should not be used. Saily can break your jailbreak installation and may require the user to reinstall XinaA15.
-1. Begin by downloading the latest version of Saily from their GitHub: <br>
-[Saily GitHub](https://github.com/SailyTeam/Saily/releases)
-
-2. Install Saily using TrollStore through one of the three methods mentioned prior.
-
-3. Go to your Home Screen and open Saily.
+- After you've successfully jailbroken, you may continue to [**Installing Post-Install Tweaks**](https://github.com/NotDarkn/XinaA15/wiki/Installation#installing-post-install-tweaks)
 
 # Installing Post-Install Tweaks
 When you install XinaA15 for the first time, there are a couple things that you must do to have a smoother experience. This includes stuff such as a new PreferenceLoader, RocketBootstrap, and more.
