@@ -1,7 +1,7 @@
 ![banner](https://user-images.githubusercontent.com/73033672/222476133-c336004f-8f7a-4125-8bff-b8baade820e6.png)
 
 # What is XinaA15?
-**XinaA15 is a [semi-untethered](https://theapplewiki.com/wiki/Semi-tethered_jailbreak) iOS jailbreak.** It was released on **December 7th, 2022** and supports every **A12 to M1** device that is running **iOS 15.0 to 15.1.1.** XinaA15 held the title as the first and only [rootless](https://theapplewiki.com/wiki/Rootless) iOS 15 jailbreak to release for A12+ devices, _then [Dopamine](https://github.com/opa334/Dopamine) released._
+**XinaA15 is a [semi-untethered](https://theapplewiki.com/wiki/Semi-tethered_jailbreak) iOS jailbreak.** It was released on **December 7th, 2022** and supports every **A12 to M1** device that is running **iOS 15.0 to 15.4.1.** XinaA15 held the title as the first and only [rootless](https://theapplewiki.com/wiki/Rootless) iOS 15 jailbreak to release for A12+ devices, _then [Dopamine](https://github.com/opa334/Dopamine) released._
 
 #### What is jailbreaking?
 _"Jailbreaking an iPhone means gaining unauthorized root access to the operating system by modifying the iOS. Jailbreaking the iPhone doesn't change its hardware or modify its features. But it does allow users to: Personalize the iPhone more." - [Google](https://www.google.com/search?q=what+is+iOS+jailbreaking)_
