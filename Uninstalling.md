@@ -14,12 +14,12 @@ Upon uninstalling, you acknowledge that:
 ### Uninstalling XinaA15
 - Open XinaA15 and make sure you're jailbroken.
 
-  ‎  ‎1. Make sure the console says: [`Currently in jailbreak status...`](https://user-images.githubusercontent.com/73033672/222778350-fd08071e-26ef-4a39-be00-c3467e39cb25.PNG) <br>
-  ‎  ‎2. Make sure the button says: [`Re-Jailbreak`](https://user-images.githubusercontent.com/73033672/222778467-1da92a03-fe21-4cac-a570-b98d9fe2a9fd.PNG) <br>
+  ‎  ‎1. Make sure the console says: [`Currently in jailbreak status...`](https://github.com/NotDarkn/XinaA15/assets/73033672/d1d11ae8-0bac-4659-a0df-9f2d683026bb) <br>
+  ‎  ‎2. Make sure the button says: [`Jailbreak Status`](https://github.com/NotDarkn/XinaA15/assets/73033672/bb91d302-a5f8-47c6-8719-ef38e6b9a5a0) <br>
 
 - Go into Settings and uninstall the jailbreak. <br>
 
-  ‎  ‎1. Go into [Settings](https://user-images.githubusercontent.com/73033672/225799443-b3bf693c-83a8-4dd3-aae9-fa496ef64033.jpeg) <br>
+  ‎  ‎1. Go into [Settings](https://github.com/NotDarkn/XinaA15/assets/73033672/ba00fede-06bb-4988-9fb2-d7b9dd18ff10) <br>
   ‎  ‎2. Tap the trash icon on [`Unintall Xina Jailbreak`](https://user-images.githubusercontent.com/73033672/225799895-6dd6039a-624e-4061-b012-d959dd1a4d3b.jpeg) <br>
   ‎  ‎3. Tap `OK` on [`Uninstallation needs to be done in the jailbreak mode`](https://user-images.githubusercontent.com/73033672/230099009-ea61dc1f-b321-4b84-8952-1567da5c4914.jpeg)
 
