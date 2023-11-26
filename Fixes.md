@@ -1,3 +1,8 @@
+# THIS NO LONGER GETS UPDATED!
+If you want support, head to the following two servers:
+- **r/Jailbreak:** [.gg/jb](https://discord.gg/jb)
+- **The Jailbreak Hub:** [.gg/xina-a15](https://discord.gg/xina-a15)
+***
 # Fixes for XinaA15
 XinaA15 is a jailbreak that is in **public beta** and is still **in-development**. As with any in-development jailbreak, bugs are to be expected. You can use the fixes below to resolve the issue.
 
