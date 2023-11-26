@@ -76,6 +76,8 @@ When you install XinaA15 for the first time, there are things you need to do to 
 
 5. Let it install, then tap the respring button on the bottom.
 
+***
+
 ### Updating Packages
 1. Open your package manager: Sileo, Saily, and etc
 
