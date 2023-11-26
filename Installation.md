@@ -75,17 +75,6 @@ When you install XinaA15 for the first time, there are a couple things that you 
 4. Tap on `Queued: 1 Package` and tap `Confirm`
 
 5. Let it install, then respring your device through the XinaA15 app.
-***
-### Installing RocketBootstrap
-1. Open your package manager: Sileo, Saily, and etc.
-
-2. Go to your `Sources` tab and add: [`https://apt.xina.vip`](https://apt.xina.vip)
-
-3. Go to the repo, and install `RocketBootstrap`, this should be version `1.0.10~beta2`
-
-4. Tap on `Queued: 1 Package` and tap `Confirm`
-
-5. Let it install, then respring your device through the XinaA15 app.
 
 ***
 #### Need to update XinaA15? Go to the [Update Guide](https://github.com/NotDarkn/XinaA15/wiki/Updating)
