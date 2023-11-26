@@ -60,9 +60,9 @@ You can follow the guide on how to install TrollStore from here: <br>
        ‎  ‎  ‎  ‎  ‎- **If it doesn't state either of that:** <br>
        ‎  ‎  ‎  ‎  ‎  ‎  ‎Repeat the jailbreak process again by tapping [`OpenJailbreak`](https://github.com/NotDarkn/XinaA15/assets/73033672/ede03f1c-c20c-4870-9e28-9cea4d9dd708). <br>
 
-- After you've successfully jailbroken, you may continue to [**Installing Post-Install Tweaks**](https://github.com/NotDarkn/XinaA15/wiki/Installation#installing-post-install-tweaks)
+- After you've successfully jailbroken, you may continue to [**Installing Post-Install Tweaks**](https://github.com/NotDarkn/XinaA15/wiki/Installation#post-install-configuration)
 
-# Installing Post-Install Tweaks
+# Post-Install Configuration
 When you install XinaA15 for the first time, there are a couple things that you must do to have a smoother experience. This includes stuff such as a new PreferenceLoader, RocketBootstrap, and more.
 
 ### Installing PreferenceLoader
@@ -74,7 +74,18 @@ When you install XinaA15 for the first time, there are a couple things that you 
 
 4. Tap on `Queued: 1 Package` and tap `Confirm`
 
-5. Let it install, then respring your device through the XinaA15 app.
+5. Let it install, then tap the respring button on the bottom.
+
+### Updating Packages
+1. Open your package manager: Sileo, Saily, and etc
+
+2. Go to your `Packages` tab.
+
+3. Tap `Upgrade All` in the top right.
+
+4. Tap on `Queued: # Packagess` and tap `Confirm`
+
+5. Let it install, then tap the respring (or Reboot Device) button on the bottom.
 
 ***
 #### Need to update XinaA15? Go to the [Update Guide](https://github.com/NotDarkn/XinaA15/wiki/Updating)
