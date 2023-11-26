@@ -2,10 +2,10 @@
 XinaA15 will only work on a select amount of devices and iOS versions. If your device isn't supported, please use another jailbreak or keep waiting for a compatibility update.
 
 ### iOS Compatibility
-- [**iOS + iPadOS 15.0**](https://support.apple.com/en-us/HT212788#15) to [**iOS + iPadOS 15.1.1**](https://support.apple.com/en-us/HT212788#1511)
+- [**iOS + iPadOS 15.0**](https://support.apple.com/en-us/HT212788#15) to [**iOS + iPadOS 15.1.1**](https://support.apple.com/en-us/HT212788#1511)<br />
 This is with normal XinaA15 support.
 
-- [**iOS + iPadOS 15.2**](https://support.apple.com/en-us/HT212788#152) to [**iOS + iPadOS 15.4.1**](https://support.apple.com/en-us/HT212788#1541)
+- [**iOS + iPadOS 15.2**](https://support.apple.com/en-us/HT212788#152) to [**iOS + iPadOS 15.4.1**](https://support.apple.com/en-us/HT212788#1541)<br />
 This is with Fugu15 and kfd support.
 
 ***
