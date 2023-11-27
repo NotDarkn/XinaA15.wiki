@@ -65,16 +65,18 @@ You can follow the guide on how to install TrollStore from here: <br>
 # Post-Install Configuration
 When you install XinaA15 for the first time, there are things you need to do to have a smoother and more pleasant experience. Follow the instructions below on how to do that!
 
-### Installing PreferenceLoader
+### Installing XinaBlackList & PreferenceLoader
 1. Open your package manager: Sileo, Saily, and etc.
 
-2. Go to your `Sources` tab and add: [`https://artikushg.github.io`](https://artikushg.github.io)
+2. Go to your `Sources` tab and add: [`https://apt.xina.vip`](https://apt.xina.vip)
 
 3. Go to the repo, and install `PreferenceLoader`.
 
-4. Tap on `Queued: 1 Package` and tap `Confirm`
+4. Go back a page, and install `XinaBlackList`.
 
-5. Let it install, then tap the respring button on the bottom.
+5. Tap on `Queued: 2 Packages` and tap `Confirm`
+
+6. Let it install, then tap the respring button on the bottom.
 
 ***
 
