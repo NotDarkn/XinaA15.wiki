@@ -49,7 +49,7 @@ If you download tweaks from unknown repos, piracy repos, or anywhere else that i
 XinaA15 is a rootless jailbreak so it's always best to check the <a href="https://docs.google.com/spreadsheets/d/1-VPAvqYYFdiRd2V8iXUNxz7gd9p4UcWsChNwuAU9zcI/htmlview">Tweak Compatibility List</a> to make sure what tweaks work with XinaA15 and what don't. </details>
 
 <details><summary><b><a href=https://www.reddit.com/r/jailbreak/comments/146e770/>Do not install the Legacy arm64e Support tweak.</a></b></summary>
-XinaA15 does <b>NOT</b> support the Legacy arm64e Support tweak, especially on version `2.0.8` and later. This will give you a black screen.</details>
+XinaA15 does <b>NOT</b> support the Legacy arm64e Support tweak, especially on version <kbd>2.0.8</kbd> and later. This will give you a black screen.</details>
 
 ***
 ### Accepted the risks? Start reading the [Installation Guide](https://github.com/NotDarkn/XinaA15/wiki/Installation)
