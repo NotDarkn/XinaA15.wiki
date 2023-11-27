@@ -4,7 +4,7 @@
 **XinaA15 is a [semi-untethered](https://theapplewiki.com/wiki/Semi-tethered_jailbreak) iOS jailbreak.** It was released on **December 7th, 2022** and supports every **A12 to M1** device that is running **iOS 15.0 to 15.4.1.** XinaA15 held the title as the first and only [rootless](https://theapplewiki.com/wiki/Rootless) iOS 15 jailbreak to release for A12+ devices, _then [Dopamine](https://github.com/opa334/Dopamine) released._
 
 #### What is jailbreaking?
-_"Jailbreaking an iPhone means gaining unauthorized root access to the operating system by modifying the iOS. Jailbreaking the iPhone doesn't change its hardware or modify its features. But it does allow users to: Personalize the iPhone more." - [Google](https://www.google.com/search?q=what+is+iOS+jailbreaking)_
+_"Jailbreaking your device will allow you to break those restrictions and customize your device to how you like it. Jailbreaking gives you the ability to install custom applications and "tweaks" (modifications) from a package manager to customize and enhance the user experience.." - [iOS Guide](https://ios.cfw.guide/#what-is-jailbreaking)_
 
 ##### Is jailbreaking legal?
 _"Jailbreaking in the US is perfectly legal. In 2010, the US Copyright Office declared jailbreaking to be an exception to the Digital Millennium Copyright Act. They can be considered similar to the iOS App Store, where you can install both free and paid software." - [iOS Guide](https://ios.cfw.guide/#is-jailbreaking-legal)_
